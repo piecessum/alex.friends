@@ -20,7 +20,12 @@
       "type": "image",
       "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-019-12893-0/MediaObjects/41467_2019_12893_Fig1_HTML.png",
       "caption": "На панели e показана подмена. Белый шум занимает середину записи. Серым отмечено продолжение фона, которое может слышать участник.",
-      "source": "McWalter и McDermott, Nature Communications, 2019, рис. 1, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      "source": "McWalter и McDermott, Nature Communications, 2019, рис. 1, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)",
+      "src": "/research/figures/illusory-sound-texture-1-90236f8c.webp",
+      "size": [
+        1200,
+        431
+      ]
     },
     {
       "type": "text",
@@ -38,7 +43,12 @@
       "type": "image",
       "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-019-12893-0/MediaObjects/41467_2019_12893_Fig4_HTML.png",
       "caption": "На панели a видно, как участники отмечали конец звука ползунком. На панели d каждый столбик показывает, сколько секунд конкретная запись в среднем ещё слышалась после начала белого шума.",
-      "source": "McWalter и McDermott, Nature Communications, 2019, рис. 4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      "source": "McWalter и McDermott, Nature Communications, 2019, рис. 4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)",
+      "src": "/research/figures/illusory-sound-texture-2-4fae4dce.webp",
+      "size": [
+        685,
+        370
+      ]
     },
     {
       "type": "quote",
@@ -61,7 +71,12 @@
       "type": "image",
       "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-019-12893-0/MediaObjects/41467_2019_12893_Fig7_HTML.png",
       "caption": "На панели b показаны четыре версии записи для сравнения с образцом. На панели e видно, как предыдущий кусок повлиял на оценку конца записи в каждой версии.",
-      "source": "McWalter и McDermott, Nature Communications, 2019, рис. 7, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      "source": "McWalter и McDermott, Nature Communications, 2019, рис. 7, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)",
+      "src": "/research/figures/illusory-sound-texture-3-c86525bc.webp",
+      "size": [
+        1200,
+        1331
+      ]
     },
     {
       "type": "quote",
@@ -73,5 +88,12 @@
       "md": "По объяснению авторов, слух достраивает общие свойства фона, например характер колебаний громкости. Поэтому после подмены следующий звук может восприниматься так, словно прежний фон всё ещё звучал. Опыты оставляют открытым вопрос, достраивает ли слух заодно отдельные хлопки или другие детали. [Оригинал исследования в Nature Communications](https://www.nature.com/articles/s41467-019-12893-0?error=cookies_not_supported)."
     }
   ],
-  "date": "2026-11-30T08:00:00+03:00"
+  "date": "2026-11-30T08:00:00+03:00",
+  "coverSubjectPrompt": "ai:black studio headphones with padded earcups and a curved headband, three-quarter view, fully in frame",
+  "cover": "/research/illusory-sound-texture-dbb82341.webp",
+  "coverSize": [
+    1024,
+    684
+  ],
+  "coverStyle": "collage-5"
 }
