@@ -95,5 +95,10 @@
     1024,
     684
   ],
-  "coverStyle": "collage-5"
+  "coverStyle": "collage-5",
+  "telegram": {
+    "messageId": 55,
+    "postedAt": "2026-11-30T05:00:17.301Z",
+    "cover": "/research/illusory-sound-texture-dbb82341.webp"
+  }
 }
