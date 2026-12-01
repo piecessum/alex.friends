@@ -2,6 +2,7 @@
   "kind": "article",
   "day": "2026-12-01",
   "slug": "vr-mirror-typing",
-  "state": "sending",
-  "at": "2026-12-01T05:00:14.187Z"
+  "state": "sent",
+  "at": "2026-12-01T05:00:14.187Z",
+  "messageId": 56
 }
