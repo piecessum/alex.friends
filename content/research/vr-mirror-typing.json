@@ -113,5 +113,10 @@
     1024,
     684
   ],
-  "coverStyle": "collage-5"
+  "coverStyle": "collage-5",
+  "telegram": {
+    "messageId": 56,
+    "postedAt": "2026-12-01T05:00:17.943Z",
+    "cover": "/research/vr-mirror-typing-bb7c27f0.webp"
+  }
 }
