@@ -28,7 +28,12 @@
       "type": "image",
       "url": "https://mdpi-res.com/wevj/wevj-17-00168/article_deploy/html/images/wevj-17-00168-g001.png",
       "caption": "Model 3 2020 года на роликовом стенде. Перед машиной стоит вентилятор с регулируемой скоростью.",
-      "source": "Humphries и Loiselle-Lapointe, 2026, рис. 1, CC BY 4.0"
+      "source": "Humphries и Loiselle-Lapointe, 2026, рис. 1, CC BY 4.0",
+      "src": "/research/figures/tesla-model-3-cold-heat-pump-1-d0abd74f.webp",
+      "size": [
+        1600,
+        857
+      ]
     },
     {
       "type": "heading",
@@ -47,7 +52,12 @@
       "type": "image",
       "url": "https://mdpi-res.com/wevj/wevj-17-00168/article_deploy/html/images/wevj-17-00168-g005.png",
       "caption": "Средняя мощность отопления по порядку заездов. Первые два столбца для каждой машины при −10 °C показывают период, когда насос потреблял больше печки.",
-      "source": "Humphries и Loiselle-Lapointe, 2026, рис. 5, CC BY 4.0"
+      "source": "Humphries и Loiselle-Lapointe, 2026, рис. 5, CC BY 4.0",
+      "src": "/research/figures/tesla-model-3-cold-heat-pump-2-1701df76.webp",
+      "size": [
+        1600,
+        1571
+      ]
     },
     {
       "type": "heading",
@@ -66,7 +76,12 @@
       "type": "image",
       "url": "https://mdpi-res.com/wevj/wevj-17-00168/article_deploy/html/images/wevj-17-00168-g013.png",
       "caption": "Сколько процентов от своего запаса хода при +25 °C сохранила каждая машина. UDDS — город, HWFET — трасса, US06 — заезд с резкими разгонами.",
-      "source": "Humphries и Loiselle-Lapointe, 2026, рис. 13, CC BY 4.0"
+      "source": "Humphries и Loiselle-Lapointe, 2026, рис. 13, CC BY 4.0",
+      "src": "/research/figures/tesla-model-3-cold-heat-pump-3-c23c0953.webp",
+      "size": [
+        1600,
+        672
+      ]
     },
     {
       "type": "text",
@@ -81,5 +96,18 @@
     "license": "CC BY 4.0",
     "source": "World Electric Vehicle Journal, 2026, рис. 1",
     "mode": "full"
-  }
+  },
+  "coverCredit": {
+    "source": "World Electric Vehicle Journal, 2026, рис. 1",
+    "author": "Kieran Humphries, Aaron Loiselle-Lapointe. © His Majesty, the King in Right of Canada, as represented by the Minister of the Environment",
+    "url": "https://www.mdpi.com/2032-6653/17/4/168#fig_body_display_wevj-17-00168-f001",
+    "license": "CC BY 4.0"
+  },
+  "coverSubjectPrompt": "image:https://mdpi-res.com/wevj/wevj-17-00168/article_deploy/html/images/wevj-17-00168-g001.png#full",
+  "cover": "/research/tesla-model-3-cold-heat-pump-4be80d19.webp",
+  "coverSize": [
+    1024,
+    684
+  ],
+  "coverStyle": "collage-5"
 }
