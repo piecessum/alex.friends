@@ -20,7 +20,12 @@
       "type": "image",
       "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-026-36884-6/MediaObjects/41598_2026_36884_Fig1_HTML.png",
       "caption": "Слева показаны серии сигналов. A обозначает писк, V — вспышку, AV — вспышку с писком. В среднем столбце модель объединяет звук и свет. Оранжевым отмечена лишняя вспышка, синим — пропущенная. Справа модель обрабатывает звук и свет раздельно.",
-      "source": "Günaydın и соавторы, Scientific Reports, 2026, рис. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      "source": "Günaydın и соавторы, Scientific Reports, 2026, рис. 1. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)",
+      "src": "/research/figures/sound-flash-illusions-1-b99fffb8.webp",
+      "size": [
+        1279,
+        1237
+      ]
     },
     {
       "type": "heading",
@@ -89,5 +94,12 @@
       "md": "По версии авторов, последняя вспышка с писком может усилить впечатление, что звук и свет исходили из одного источника. В модели это меняет то, как воспринимается уже прошедшее среднее событие. Одинокий писк может дать ощущение вспышки, а полоска без писка может остаться незамеченной. Авторы подгоняли одну модель сразу под обе иллюзии. По их оценке, из-за этого модель могла хуже описать разницу между случаями, когда первым шёл звук и когда первым шёл свет. Какие участки мозга участвуют в пересмотре уже увиденного, остаётся открытым вопросом. [Полный текст статьи Scientific Reports](https://publica-rest.fraunhofer.de/server/api/core/bitstreams/5076520b-d777-4f4c-857e-d0cae43fece7/content#page=1)"
     }
   ],
-  "date": "2026-12-03T08:00:00+03:00"
+  "date": "2026-12-03T08:00:00+03:00",
+  "coverSubjectPrompt": "ai:a black laboratory monitor showing two narrow amber bars, three-quarter view, entire monitor visible",
+  "cover": "/research/sound-flash-illusions-ef92229b.webp",
+  "coverSize": [
+    1024,
+    684
+  ],
+  "coverStyle": "collage-5"
 }
