@@ -109,5 +109,10 @@
     1024,
     684
   ],
-  "coverStyle": "collage-5"
+  "coverStyle": "collage-5",
+  "telegram": {
+    "messageId": 57,
+    "postedAt": "2026-12-02T05:00:17.349Z",
+    "cover": "/research/tesla-model-3-cold-heat-pump-4be80d19.webp"
+  }
 }
