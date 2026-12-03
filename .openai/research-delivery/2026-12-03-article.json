@@ -2,6 +2,7 @@
   "kind": "article",
   "day": "2026-12-03",
   "slug": "sound-flash-illusions",
-  "state": "sending",
-  "at": "2026-12-03T05:00:14.123Z"
+  "state": "sent",
+  "at": "2026-12-03T05:00:14.123Z",
+  "messageId": 58
 }
