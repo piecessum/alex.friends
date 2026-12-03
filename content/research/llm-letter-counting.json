@@ -24,7 +24,12 @@
       "type": "image",
       "url": "https://arxiv.org/html/2412.18626v1/Figures/CountErrors_Models.png",
       "caption": "Доля слов, в которых модель ошиблась хотя бы с одной буквой. Чем ниже столбик, тем больше слов модель посчитала целиком.",
-      "source": "Фу и соавторы, arXiv, 2024, рис. 1, CC BY 4.0"
+      "source": "Фу и соавторы, arXiv, 2024, рис. 1, CC BY 4.0",
+      "src": "/research/figures/llm-letter-counting-1-226337d2.webp",
+      "size": [
+        1600,
+        797
+      ]
     },
     {
       "type": "heading",
@@ -38,7 +43,12 @@
       "type": "image",
       "url": "https://arxiv.org/html/2412.18626v1/Figures/LettersVsMultiplicity.png",
       "caption": "По горизонтали — сколько раз буква на самом деле встречается в слове. По вертикали — доля неверных ответов при подсчёте такой буквы. Цвета обозначают восемь моделей.",
-      "source": "Фу и соавторы, arXiv, 2024, рис. 9, CC BY 4.0"
+      "source": "Фу и соавторы, arXiv, 2024, рис. 9, CC BY 4.0",
+      "src": "/research/figures/llm-letter-counting-2-436fae87.webp",
+      "size": [
+        1575,
+        824
+      ]
     },
     {
       "type": "quote",
@@ -61,7 +71,12 @@
       "type": "image",
       "url": "https://arxiv.org/html/2412.18626v1/Figures/One-Two_tokens.png",
       "caption": "Для каждой модели показаны две доли ошибок при подсчёте буквы, которая встречается ровно дважды. Сравниваются случаи, когда обе буквы попали в один фрагмент слова и когда они оказались в разных.",
-      "source": "Фу и соавторы, arXiv, 2024, рис. 10, CC BY 4.0"
+      "source": "Фу и соавторы, arXiv, 2024, рис. 10, CC BY 4.0",
+      "src": "/research/figures/llm-letter-counting-3-72d64ed2.webp",
+      "size": [
+        1576,
+        827
+      ]
     },
     {
       "type": "quote",
@@ -85,5 +100,18 @@
     "license": "Public domain",
     "source": "Wikimedia Commons",
     "mode": "cutout"
-  }
+  },
+  "coverCredit": {
+    "source": "Wikimedia Commons",
+    "author": "Paolo Neo",
+    "url": "https://commons.wikimedia.org/wiki/File:Strawberry_fruit.jpg",
+    "license": "Public domain"
+  },
+  "coverSubjectPrompt": "image:https://upload.wikimedia.org/wikipedia/commons/c/c4/Strawberry_fruit.jpg#cutout",
+  "cover": "/research/llm-letter-counting-f001ebe0.webp",
+  "coverSize": [
+    1024,
+    684
+  ],
+  "coverStyle": "collage-5"
 }
