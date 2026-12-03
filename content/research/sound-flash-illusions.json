@@ -101,5 +101,10 @@
     1024,
     684
   ],
-  "coverStyle": "collage-5"
+  "coverStyle": "collage-5",
+  "telegram": {
+    "messageId": 58,
+    "postedAt": "2026-12-03T05:00:17.487Z",
+    "cover": "/research/sound-flash-illusions-ef92229b.webp"
+  }
 }
