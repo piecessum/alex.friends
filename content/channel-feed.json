@@ -1,5 +1,57 @@
 [
   {
+    "id": "878",
+    "url": "https://t.me/ux_review/878",
+    "date": "2026-12-04T19:29:40+00:00",
+    "html": "<a href=\"?q=%23%D1%86%D0%B8%D1%82%D0%B0%D1%82%D0%B0\" target=\"_blank\" rel=\"noopener noreferrer\">#цитата</a>",
+    "photos": [
+      "/channel/ed6d331284850c63.webp",
+      "/channel/300ef09af2fc2358.webp"
+    ],
+    "videos": [],
+    "reply": {
+      "id": "877",
+      "text": "Итоги канала, такие, чисто технические, сырые. С формулировки про дизайнера выпал конечно 🤣 #хорошо"
+    },
+    "views": "5",
+    "tags": [
+      "цитата"
+    ],
+    "sizes": {
+      "/channel/ed6d331284850c63.webp": [
+        571,
+        800
+      ],
+      "/channel/300ef09af2fc2358.webp": [
+        574,
+        800
+      ]
+    }
+  },
+  {
+    "id": "877",
+    "url": "https://t.me/ux_review/877",
+    "date": "2026-12-04T19:28:21+00:00",
+    "html": "Итоги канала, такие, чисто технические, сырые. \n\nС формулировки про дизайнера выпал конечно <img class=\"emoji\" src=\"/api/tg-emoji/6032991160253811631\" alt=\"🤣\" />\n\n<a href=\"?q=%23%D1%85%D0%BE%D1%80%D0%BE%D1%88%D0%BE\" target=\"_blank\" rel=\"noopener noreferrer\">#хорошо</a>",
+    "photos": [],
+    "videos": [
+      {
+        "thumb": "/channel/32e882b5d8504a7c.webp",
+        "duration": "1:15"
+      }
+    ],
+    "views": "5",
+    "tags": [
+      "хорошо"
+    ],
+    "sizes": {
+      "/channel/32e882b5d8504a7c.webp": [
+        148,
+        320
+      ]
+    }
+  },
+  {
     "id": "876",
     "url": "https://t.me/ux_review/876",
     "date": "2026-11-15T18:19:53+00:00",
@@ -11,7 +63,7 @@
         "duration": "0:54"
       }
     ],
-    "views": "34",
+    "views": "39",
     "tags": [
       "хорошо",
       "видео"
@@ -30,7 +82,7 @@
     "html": "Кароч! Сделал себе на сайте <a href=\"https://alex-friends.vercel.app/research\" target=\"_blank\" rel=\"noopener noreferrer\">утреннюю газету с исследованиями</a>, накидал интересных для меня тем там интерфейсы, психология, нейросети, гаджеты, как устроен мозг... всё в кучу. Короткий пересказ научного исследования, ну или не научного, с фактами и заключениями, которые заставляют задуматься <img class=\"emoji\" src=\"/api/tg-emoji/5463304095362193956\" alt=\"🧠\" />. Утром открываешь Telegram и читаешь по дороге на работу.\n\nНаклодкодил свою дичь: облачный агент готовил статьи, собирал картинку, дальше статья автоматически появлялись на сайте и через бота в тг-канале: <a href=\"https://t.me/chto_issled\" target=\"_blank\" rel=\"noopener noreferrer\">@chto_issled</a>. Потом <img class=\"emoji\" src=\"/api/tg-emoji/5262999696988742863\" alt=\"💬\" />контора пидорасов всех православных исключила из чата.\n\nРешил попробовать родоначальников —  <img class=\"emoji\" src=\"/api/tg-emoji/5262535526988165767\" alt=\"💬\" />Codex. Попросил починить. Он первым делом собрал решение через платный API и отправил меня подключать биллинг <img class=\"emoji\" src=\"/api/tg-emoji/5458602772620384357\" alt=\"👃\" />.\n\nЯ давай его поносить, мол, я и так подписку уже оплатил, шевели своими ии-шными шестернями и давай верни как было.\n\nИ удивительно, вонять не стал, нашёл вариант через подписку. Правда, с постоянно включённым Mac. Пришлось подрубать навыки написания промптинга, профессионально, инженерно, точно и без двойных трактовок написал: <i>фсьо должно работать само, давай делай мне </i><i><s>b2b saas</s> статейки</i> <i>на сайт, читать хачюю.\n</i>\nВ итоге перенесли запуск в облако GitHub. Работает через уже оплаченную подписку, отдельный API не нужен, вечно включеный Mac тоже. Сейчас тестирую, насколько стабильно всё будет выходить.\n\nНу пока статью выпустил норм →  <a href=\"https://t.me/chto_issled/36\" target=\"_blank\" rel=\"noopener noreferrer\">про приложения на старом iPad</a>\n\nС ии-агентами уже переговоры надо вести и торговаться, так-то интересно, но неужели их этому научили, чтоб в случае чего:\n<blockquote>запусти навык: $$требовать_бабки;</blockquote>\nИли они так обучились самостоятельно, учитывая в каком мире мы живём..? как обычно вопрос риторический<a href=\"https://t.me/chto_issled/36\" target=\"_blank\" rel=\"noopener noreferrer\">\n</a>\n<a href=\"https://t.me/s/ux_review?q=%23%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82\" target=\"_blank\" rel=\"noopener noreferrer\">#проект</a> <a href=\"https://t.me/s/ux_review?q=%23%D0%BC%D1%8B%D1%81%D0%BB%D1%8C\" target=\"_blank\" rel=\"noopener noreferrer\">#мысль</a>",
     "photos": [],
     "videos": [],
-    "views": "62",
+    "views": "67",
     "tags": [
       "проект",
       "мысль"
@@ -54,7 +106,7 @@
       "url": "https://1in8b.life/",
       "image": "/channel/4e45487ddc6c7b72.webp"
     },
-    "views": "64",
+    "views": "65",
     "tags": [],
     "sizes": {
       "/channel/4e45487ddc6c7b72.webp": [
@@ -122,7 +174,7 @@
       "/channel/870-r0.webp"
     ],
     "videos": [],
-    "views": "77",
+    "views": "78",
     "tags": [
       "красиво",
       "проект"
@@ -184,7 +236,7 @@
       {
         "thumb": "/channel/ba9ce5be92f95791.webp",
         "duration": "0:21",
-        "src": "https://cdn4.telesco.pe/file/80ed13f83a.mp4?token=socU7JrVR7ytbIKXzIbA5ajGQz5aj1HzftXq6PQhI-i77xmbLt2Uf8DU__G0sGxRYqQ7bFF4so66XkX2oEhvSuSDv93Hj81bxwuIBnmaeD-EpGmOKele7NAm7spxJblYevE3x57OgWqeoJffb8a8q9ws7e87pJrr4C2h_lLrpEfJBQ5yxhltMdehyfCMFrAJhlBge52WlMq92UkIYwqk8WvUIDZKkgA0eU546xqOhsHot0KqCDpkhIt6TdTvtAcH9pP6678ltJH_g9kTBeqUh5BXRlT0UEX-ttafHGyBoOo84m2C5tPOxp7NNOKdbZJmJ6yZEaJetKrUtaxbl6mX0w"
+        "src": "https://cdn4.telesco.pe/file/80ed13f83a.mp4?token=an-Pu2QPZcxSQSL3ysbM0U1ttkiHGDlkEM_aaYanp-m-OMtiTYTsU-qd7JDiyNUl4eToODNlQ0jYYSD6PcT0cBCUwaHer9DzRwUhJ2AH1j9F1P8qIVD6BYSN4idqrx2qyNnyG5J58CRKxjvp8R0HwadF03Npql0TBtn_XFu0ZQv6rkff7dlcbZiyXA9SgGlgMMyFPI_DORqjo7Um2csZn3ZGjrrmzJW4CDJSXCnlT67SY-RbnlkTNU3DWyOLp1MvWs6amid8dDA06IMUNImigSyxN1oJXR3-4CRpFUBhQJAUx44gGJf9z1Whc2gzqBwcU6cfCPi5UqepR0KD8k32sg"
       }
     ],
     "forward": {
@@ -220,7 +272,7 @@
       "id": "864",
       "text": ""
     },
-    "views": "95",
+    "views": "97",
     "tags": [
       "плохо"
     ],
@@ -257,7 +309,7 @@
       "/channel/864-r1.webp"
     ],
     "videos": [],
-    "views": "109",
+    "views": "110",
     "tags": [
       "красиво",
       "плохо"
@@ -6413,7 +6465,7 @@
     "html": "Я ввёл систему хештегов на этом канале, чтобы проще было искать заметки. \n\nВот какие категории (хештеги) я выделил:\n• <a href=\"?q=%23ux\" target=\"_blank\" rel=\"noopener noreferrer\"><b>#ux</b></a> — занятные интерфейсы, крутые решения, очень удобное использование. <i>Сейчас на канале <b>18 крутых</b></i> <i>ux постов</i> \n\n• <a href=\"?q=%23%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82\" target=\"_blank\" rel=\"noopener noreferrer\"><b>#проект</b></a> — это работы, которые я выполнял либо по работе, либо просто хотелось что-то воплотить, чаще всего это творческая деятельность. <i>Сейчас <b>32 проекта</b> на канале</i>\n\n• <a href=\"?q=%23%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE\" target=\"_blank\" rel=\"noopener noreferrer\"><b>#видео</b></a><b> </b>— это мои работы по оживлению интерфейса, монтаж, скорее пробовал для себя, было интересно получится или нет. Не знаю, буду ли продолжать, но в целом мне это нравится. <i>Сейчас <b>6 видосов</b> на канале</i>\n\n• <a href=\"?q=%23%D1%85%D0%BE%D1%80%D0%BE%D1%88%D0%BE\" target=\"_blank\" rel=\"noopener noreferrer\"><b>#хорошо</b></a> —  это хорошие дизайнерские решения. <i>Сейчас на канале <b>21 хорошее решение</b></i>\n\n• <a href=\"?q=%23%D0%BF%D0%BB%D0%BE%D1%85%D0%BE\" target=\"_blank\" rel=\"noopener noreferrer\"><b>#плохо</b></a> — это плохие дизайнерские решения. <i>Сейчас на канале <b>19 плохих решений</b></i>\n\n• <a href=\"?q=%23%D0%BD%D0%B0%D1%81%D0%BA%D1%80%D1%83%D0%B3%D0%BB%D1%8F%D0%BB%D0%B8\" target=\"_blank\" rel=\"noopener noreferrer\"><b>#наскругляли</b></a> — отдельная рубрика плохого ui. Мания многих дизайнеров экстремально сильно и плохо скруглять всё в интерфейсе. (Скруглять хорошо, но надо правильно). <i>На канале сейчас <b>7 наскругляний</b></i>\n\n• <a href=\"?q=%23%D0%B8%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB\" target=\"_blank\" rel=\"noopener noreferrer\"><b>#исправил</b></a> — это мои исправления в интерфейсах различных компаний. <i>На данный момент я <b>исправил 31 плохую реализацию </b></i>\n\n<b>• </b><a href=\"?q=%23%D0%BC%D1%8B%D1%81%D0%BB%D1%8C\" target=\"_blank\" rel=\"noopener noreferrer\"><b>#мысль</b></a>  — это интересные мысли на счет интерфейсов, ux-идей, дизайна в целом, а иногда вообще что-то филосовское. Эти мысли либо приходят мне в голову и я пишу их сюда, либо я вычитал их у кого-то где-то. <i>Сейчас на канале <b>37 интересных мыслей</b></i>\n\n<b>• </b><a href=\"?q=%23%D1%86%D0%B8%D1%82%D0%B0%D1%82%D0%B0\" target=\"_blank\" rel=\"noopener noreferrer\"><b>#цитата</b></a> — это цитаты на тему ux и технологий в целом.\n\n<b>• </b><a href=\"?q=%23%D1%83%D1%80%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE\" target=\"_blank\" rel=\"noopener noreferrer\"><b>#уродство</b></a> — коллекция вырвиглазного интерфейсного хрючего, иногда добро приправленное рекламными вставками, баннерами, стикерами и прочей лабудой.\n\n<a href=\"?q=%23%D0%B8%D1%82%D0%BE%D0%B3%D0%B8\" target=\"_blank\" rel=\"noopener noreferrer\">#итоги</a>",
     "photos": [],
     "videos": [],
-    "views": "187",
+    "views": "188",
     "tags": [
       "ux",
       "проект",
