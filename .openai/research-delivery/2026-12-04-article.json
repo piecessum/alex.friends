@@ -2,6 +2,7 @@
   "kind": "article",
   "day": "2026-12-04",
   "slug": "llm-letter-counting",
-  "state": "sending",
-  "at": "2026-12-04T05:00:14.562Z"
+  "state": "sent",
+  "at": "2026-12-04T05:00:14.562Z",
+  "messageId": 59
 }
