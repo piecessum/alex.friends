@@ -113,5 +113,10 @@
     1024,
     684
   ],
-  "coverStyle": "collage-5"
+  "coverStyle": "collage-5",
+  "telegram": {
+    "messageId": 59,
+    "postedAt": "2026-12-04T05:00:17.717Z",
+    "cover": "/research/llm-letter-counting-f001ebe0.webp"
+  }
 }
