@@ -24,5 +24,20 @@
   ],
   "slug": "2026-12-05",
   "date": "2026-12-05T08:00:00+03:00",
-  "title": "Неделя в исследованиях: 30 ноября — 4 декабря"
+  "title": "Неделя в исследованиях: 30 ноября — 4 декабря",
+  "cover": "/research/week-2026-12-05-05a4f0cc.webp",
+  "coverSize": [
+    1024,
+    684
+  ],
+  "coverFrom": [
+    "/research/illusory-sound-texture-dbb82341.webp",
+    "/research/vr-mirror-typing-bb7c27f0.webp",
+    "/research/tesla-model-3-cold-heat-pump-4be80d19.webp",
+    "/research/sound-flash-illusions-ef92229b.webp",
+    "/research/llm-letter-counting-f001ebe0.webp"
+  ],
+  "coverStyle": "pile-1",
+  "poster": "/research/digest-2026-12-05-844b2ce8.webp",
+  "posterKey": "number-corner-1#8#brain"
 }
