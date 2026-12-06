@@ -91,5 +91,12 @@
       "text": "Схема замеров и график по пяти радиусам доступны в статье по ссылкам выше. Загрузку отдельных файлов рисунков подтвердить не удалось."
     }
   ],
-  "date": "2026-12-07T08:00:00+03:00"
+  "date": "2026-12-07T08:00:00+03:00",
+  "coverSubjectPrompt": "ai:A round black automotive speedometer with a red needle, three-quarter view, entire gauge visible",
+  "cover": "/research/curve-speed-estimates-4c0694a2.webp",
+  "coverSize": [
+    1024,
+    684
+  ],
+  "coverStyle": "collage-5"
 }
