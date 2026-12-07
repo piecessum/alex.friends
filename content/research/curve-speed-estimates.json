@@ -98,5 +98,10 @@
     1024,
     684
   ],
-  "coverStyle": "collage-5"
+  "coverStyle": "collage-5",
+  "telegram": {
+    "messageId": 61,
+    "postedAt": "2026-12-07T05:00:17.731Z",
+    "cover": "/research/curve-speed-estimates-4c0694a2.webp"
+  }
 }
