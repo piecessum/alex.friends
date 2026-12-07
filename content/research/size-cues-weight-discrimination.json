@@ -95,5 +95,18 @@
     "license": "CC BY 3.0",
     "source": "Wikimedia Commons",
     "mode": "full"
-  }
+  },
+  "coverCredit": {
+    "source": "Wikimedia Commons",
+    "author": "Carl Davies, CSIRO",
+    "url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_6846_Specimen_containers.jpg",
+    "license": "CC BY 3.0"
+  },
+  "coverSubjectPrompt": "image:https://upload.wikimedia.org/wikipedia/commons/1/11/CSIRO_ScienceImage_6846_Specimen_containers.jpg#full",
+  "cover": "/research/size-cues-weight-discrimination-7bba3ab7.webp",
+  "coverSize": [
+    1024,
+    684
+  ],
+  "coverStyle": "collage-5"
 }
