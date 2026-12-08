@@ -28,7 +28,12 @@
       "type": "image",
       "url": "https://mdpi-res.com/sensors/sensors-20-01275/article_deploy/html/images/sensors-20-01275-g004-550.jpg",
       "caption": "Слева инженеры показывают, как сдвигать лицевую часть часов несколькими пальцами. Справа те же движения на макете, в котором джойстик уже стоит под дисплеем.",
-      "source": "Юн и Пак, Sensors, 2020, рис. 4, CC BY 4.0"
+      "source": "Юн и Пак, Sensors, 2020, рис. 4, CC BY 4.0",
+      "src": "/research/figures/smartwatch-joystick-1-1a5c37ef.webp",
+      "size": [
+        550,
+        227
+      ]
     },
     {
       "type": "text",
@@ -47,7 +52,12 @@
       "type": "image",
       "url": "https://mdpi-res.com/sensors/sensors-20-01275/article_deploy/html/images/sensors-20-01275-g007.png",
       "caption": "Чертёж корпуса. Цифры в кружках отмечают крепление ремешка (1), кнопки питания, сброса и обновления (2–4), разъём USB (5), дисплей (6) и прозрачную акриловую накладку (7).",
-      "source": "Юн и Пак, Sensors, 2020, рис. 7, CC BY 4.0"
+      "source": "Юн и Пак, Sensors, 2020, рис. 7, CC BY 4.0",
+      "src": "/research/figures/smartwatch-joystick-2-bc666328.webp",
+      "size": [
+        1600,
+        865
+      ]
     },
     {
       "type": "heading",
@@ -105,7 +115,12 @@
       "type": "image",
       "url": "https://mdpi-res.com/sensors/sensors-20-01275/article_deploy/html/images/sensors-20-01275-g013.png",
       "caption": "Набор корейского текста на прототипе. Кадры идут слева направо, сверху вниз. В центре дисплея видны символы на разных шагах ввода.",
-      "source": "Юн и Пак, Sensors, 2020, рис. 13, CC BY 4.0"
+      "source": "Юн и Пак, Sensors, 2020, рис. 13, CC BY 4.0",
+      "src": "/research/figures/smartwatch-joystick-3-c59027e2.webp",
+      "size": [
+        1600,
+        920
+      ]
     },
     {
       "type": "quote",
@@ -125,5 +140,18 @@
     "license": "CC BY 4.0",
     "source": "Sensors (MDPI)",
     "mode": "full"
-  }
+  },
+  "coverCredit": {
+    "source": "Sensors (MDPI)",
+    "author": "Hyoseok Yoon, Se-Ho Park",
+    "url": "https://www.mdpi.com/1424-8220/20/5/1275#fig_body_display_sensors-20-01275-f008",
+    "license": "CC BY 4.0"
+  },
+  "coverSubjectPrompt": "image:https://mdpi-res.com/sensors/sensors-20-01275/article_deploy/html/images/sensors-20-01275-g008.png#full",
+  "cover": "/research/smartwatch-joystick-7c790152.webp",
+  "coverSize": [
+    1024,
+    684
+  ],
+  "coverStyle": "collage-5"
 }
