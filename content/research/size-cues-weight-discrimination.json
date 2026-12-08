@@ -108,5 +108,10 @@
     1024,
     684
   ],
-  "coverStyle": "collage-5"
+  "coverStyle": "collage-5",
+  "telegram": {
+    "messageId": 62,
+    "postedAt": "2026-12-08T05:00:17.738Z",
+    "cover": "/research/size-cues-weight-discrimination-7bba3ab7.webp"
+  }
 }
