@@ -20,7 +20,12 @@
       "type": "image",
       "url": "https://mdpi-res.com/applsci/applsci-11-03392/article_deploy/html/images/applsci-11-03392-g004.png",
       "caption": "Слева камера соединена с телефоном гибким шлейфом. В центре держатель с оптикой, справа вся установка с подсветкой образца снизу.",
-      "source": "Вань и Тао, Applied Sciences, 2021, рис. 4, CC BY 4.0"
+      "source": "Вань и Тао, Applied Sciences, 2021, рис. 4, CC BY 4.0",
+      "src": "/research/figures/phone-camera-microscope-1-4837a1c6.webp",
+      "size": [
+        1600,
+        431
+      ]
     },
     {
       "type": "heading",
@@ -71,7 +76,12 @@
       "type": "image",
       "url": "https://mdpi-res.com/applsci/applsci-11-03392/article_deploy/html/images/applsci-11-03392-g007.png",
       "caption": "Срезы верхушечной почки растения, почки и соединительной ткани. Авторы сняли их с объективами от P20 Pro и LG G5 при разных увеличениях.",
-      "source": "Вань и Тао, Applied Sciences, 2021, рис. 7, CC BY 4.0"
+      "source": "Вань и Тао, Applied Sciences, 2021, рис. 7, CC BY 4.0",
+      "src": "/research/figures/phone-camera-microscope-2-56eb86ae.webp",
+      "size": [
+        1600,
+        1468
+      ]
     },
     {
       "type": "text",
@@ -86,7 +96,12 @@
       "type": "image",
       "url": "https://mdpi-res.com/applsci/applsci-11-03392/article_deploy/html/images/applsci-11-03392-g009.png",
       "caption": "Одну и ту же группу полос сняли в центре кадра (A), дальше от центра (B) и в углу (C). В углу полосы почти сливаются.",
-      "source": "Вань и Тао, Applied Sciences, 2021, рис. 9, CC BY 4.0"
+      "source": "Вань и Тао, Applied Sciences, 2021, рис. 9, CC BY 4.0",
+      "src": "/research/figures/phone-camera-microscope-3-1b6e68cb.webp",
+      "size": [
+        1600,
+        2038
+      ]
     },
     {
       "type": "text",
@@ -101,5 +116,18 @@
     "license": "CC BY 4.0",
     "source": "Applied Sciences",
     "mode": "full"
-  }
+  },
+  "coverCredit": {
+    "source": "Applied Sciences",
+    "author": "Xinjun Wan, Xuechen Tao",
+    "url": "https://www.mdpi.com/2076-3417/11/8/3392#fig4",
+    "license": "CC BY 4.0"
+  },
+  "coverSubjectPrompt": "image:https://mdpi-res.com/applsci/applsci-11-03392/article_deploy/html/images/applsci-11-03392-g004.png#full",
+  "cover": "/research/phone-camera-microscope-34d965d6.webp",
+  "coverSize": [
+    1024,
+    684
+  ],
+  "coverStyle": "collage-5"
 }
