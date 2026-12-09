@@ -153,5 +153,10 @@
     1024,
     684
   ],
-  "coverStyle": "collage-5"
+  "coverStyle": "collage-5",
+  "telegram": {
+    "messageId": 63,
+    "postedAt": "2026-12-09T05:00:17.563Z",
+    "cover": "/research/smartwatch-joystick-7c790152.webp"
+  }
 }
