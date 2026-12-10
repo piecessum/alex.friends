@@ -129,5 +129,10 @@
     1024,
     684
   ],
-  "coverStyle": "collage-5"
+  "coverStyle": "collage-5",
+  "telegram": {
+    "messageId": 64,
+    "postedAt": "2026-12-10T05:00:18.458Z",
+    "cover": "/research/phone-camera-microscope-34d965d6.webp"
+  }
 }
