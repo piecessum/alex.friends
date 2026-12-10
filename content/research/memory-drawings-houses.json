@@ -45,7 +45,12 @@
       "type": "image",
       "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-025-33833-7/MediaObjects/41598_2025_33833_Fig4_HTML.png",
       "caption": "Схема второго опыта. Слева доброволец рассматривает фигуру и называет ассоциацию. Затем он оценивает абстрактные картины. Справа — задание нарисовать исходную фигуру по памяти.",
-      "source": "Мириана Мильяччо и соавторы, Scientific Reports, 2026, рис. 4. [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)"
+      "source": "Мириана Мильяччо и соавторы, Scientific Reports, 2026, рис. 4. [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)",
+      "src": "/research/figures/memory-drawings-houses-1-fde5fd43.webp",
+      "size": [
+        685,
+        447
+      ]
     },
     {
       "type": "text",
@@ -69,5 +74,18 @@
     "license": "CC0",
     "source": "Wikimedia Commons",
     "mode": "cutout"
-  }
+  },
+  "coverCredit": {
+    "source": "Wikimedia Commons",
+    "author": "Ziongarage",
+    "url": "https://commons.wikimedia.org/wiki/File:No._2_pencil.jpg",
+    "license": "CC0"
+  },
+  "coverSubjectPrompt": "image:https://upload.wikimedia.org/wikipedia/commons/5/52/No._2_pencil.jpg#cutout",
+  "cover": "/research/memory-drawings-houses-bceb1868.webp",
+  "coverSize": [
+    1024,
+    684
+  ],
+  "coverStyle": "collage-5"
 }
