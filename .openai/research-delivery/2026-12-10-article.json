@@ -2,6 +2,7 @@
   "kind": "article",
   "day": "2026-12-10",
   "slug": "phone-camera-microscope",
-  "state": "sending",
-  "at": "2026-12-10T05:00:14.304Z"
+  "state": "sent",
+  "at": "2026-12-10T05:00:14.304Z",
+  "messageId": 64
 }
