@@ -87,5 +87,10 @@
     1024,
     684
   ],
-  "coverStyle": "collage-5"
+  "coverStyle": "collage-5",
+  "telegram": {
+    "messageId": 65,
+    "postedAt": "2026-12-11T05:00:18.583Z",
+    "cover": "/research/memory-drawings-houses-bceb1868.webp"
+  }
 }
