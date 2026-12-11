@@ -24,5 +24,20 @@
   ],
   "slug": "2026-12-12",
   "date": "2026-12-12T08:00:00+03:00",
-  "title": "Неделя в исследованиях: 7–11 декабря"
+  "title": "Неделя в исследованиях: 7–11 декабря",
+  "cover": "/research/week-2026-12-12-a4a8dd95.webp",
+  "coverSize": [
+    1024,
+    684
+  ],
+  "coverFrom": [
+    "/research/curve-speed-estimates-4c0694a2.webp",
+    "/research/size-cues-weight-discrimination-7bba3ab7.webp",
+    "/research/smartwatch-joystick-7c790152.webp",
+    "/research/phone-camera-microscope-34d965d6.webp",
+    "/research/memory-drawings-houses-bceb1868.webp"
+  ],
+  "coverStyle": "pile-1",
+  "poster": "/research/digest-2026-12-12-4e068d1f.webp",
+  "posterKey": "number-corner-1#9#cars"
 }
