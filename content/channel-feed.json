@@ -1,5 +1,33 @@
 [
   {
+    "id": "884",
+    "url": "https://t.me/ux_review/884",
+    "date": "2026-12-11T11:59:23+00:00",
+    "html": "Маркетологи способны обосрать и испортить буквально любую хорошую идею, способны превратить в рекламную помойку любую поверхность контакта с человеком",
+    "photos": [
+      "/channel/9a09bcaffb954c7d.webp"
+    ],
+    "videos": [],
+    "forward": {
+      "url": "https://t.me/uxfromhell/12828",
+      "name": "Адовый UX"
+    },
+    "views": "12",
+    "tags": [
+      "плохо"
+    ],
+    "comment": "<a href=\"?q=%23%D0%BF%D0%BB%D0%BE%D1%85%D0%BE\" target=\"_blank\" rel=\"noopener noreferrer\">#плохо</a>",
+    "aliasIds": [
+      "883"
+    ],
+    "sizes": {
+      "/channel/9a09bcaffb954c7d.webp": [
+        477,
+        800
+      ]
+    }
+  },
+  {
     "id": "882",
     "url": "https://t.me/ux_review/882",
     "date": "2026-12-08T15:55:13+00:00",
@@ -9,9 +37,10 @@
     ],
     "videos": [],
     "forward": {
-      "name": ""
+      "url": "https://t.me/chillhousetech/1366",
+      "name": "ChillHouse"
     },
-    "views": "10",
+    "views": "14",
     "tags": [],
     "sizes": {
       "/channel/397082141d69a909.webp": [
@@ -31,7 +60,7 @@
       "id": "880",
       "text": "Channel photo updated"
     },
-    "views": "32",
+    "views": "36",
     "tags": [
       "хорошо"
     ],
@@ -66,7 +95,7 @@
       "id": "877",
       "text": "Итоги канала, такие, чисто технические, сырые. С формулировки про дизайнера выпал конечно 🤣 #хорошо"
     },
-    "views": "27",
+    "views": "33",
     "tags": [
       "цитата"
     ],
@@ -93,7 +122,7 @@
         "duration": "1:15"
       }
     ],
-    "views": "26",
+    "views": "31",
     "tags": [
       "хорошо"
     ],
@@ -116,7 +145,7 @@
         "duration": "0:54"
       }
     ],
-    "views": "50",
+    "views": "53",
     "tags": [
       "хорошо",
       "видео"
@@ -135,7 +164,7 @@
     "html": "Кароч! Сделал себе на сайте <a href=\"https://alex-friends.vercel.app/research\" target=\"_blank\" rel=\"noopener noreferrer\">утреннюю газету с исследованиями</a>, накидал интересных для меня тем там интерфейсы, психология, нейросети, гаджеты, как устроен мозг... всё в кучу. Короткий пересказ научного исследования, ну или не научного, с фактами и заключениями, которые заставляют задуматься <img class=\"emoji\" src=\"/api/tg-emoji/5463304095362193956\" alt=\"🧠\" />. Утром открываешь Telegram и читаешь по дороге на работу.\n\nНаклодкодил свою дичь: облачный агент готовил статьи, собирал картинку, дальше статья автоматически появлялись на сайте и через бота в тг-канале: <a href=\"https://t.me/chto_issled\" target=\"_blank\" rel=\"noopener noreferrer\">@chto_issled</a>. Потом <img class=\"emoji\" src=\"/api/tg-emoji/5262999696988742863\" alt=\"💬\" />контора пидорасов всех православных исключила из чата.\n\nРешил попробовать родоначальников —  <img class=\"emoji\" src=\"/api/tg-emoji/5262535526988165767\" alt=\"💬\" />Codex. Попросил починить. Он первым делом собрал решение через платный API и отправил меня подключать биллинг <img class=\"emoji\" src=\"/api/tg-emoji/5458602772620384357\" alt=\"👃\" />.\n\nЯ давай его поносить, мол, я и так подписку уже оплатил, шевели своими ии-шными шестернями и давай верни как было.\n\nИ удивительно, вонять не стал, нашёл вариант через подписку. Правда, с постоянно включённым Mac. Пришлось подрубать навыки написания промптинга, профессионально, инженерно, точно и без двойных трактовок написал: <i>фсьо должно работать само, давай делай мне </i><i><s>b2b saas</s> статейки</i> <i>на сайт, читать хачюю.\n</i>\nВ итоге перенесли запуск в облако GitHub. Работает через уже оплаченную подписку, отдельный API не нужен, вечно включеный Mac тоже. Сейчас тестирую, насколько стабильно всё будет выходить.\n\nНу пока статью выпустил норм →  <a href=\"https://t.me/chto_issled/36\" target=\"_blank\" rel=\"noopener noreferrer\">про приложения на старом iPad</a>\n\nС ии-агентами уже переговоры надо вести и торговаться, так-то интересно, но неужели их этому научили, чтоб в случае чего:\n<blockquote>запусти навык: $$требовать_бабки;</blockquote>\nИли они так обучились самостоятельно, учитывая в каком мире мы живём..? как обычно вопрос риторический<a href=\"https://t.me/chto_issled/36\" target=\"_blank\" rel=\"noopener noreferrer\">\n</a>\n<a href=\"https://t.me/s/ux_review?q=%23%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82\" target=\"_blank\" rel=\"noopener noreferrer\">#проект</a> <a href=\"https://t.me/s/ux_review?q=%23%D0%BC%D1%8B%D1%81%D0%BB%D1%8C\" target=\"_blank\" rel=\"noopener noreferrer\">#мысль</a>",
     "photos": [],
     "videos": [],
-    "views": "74",
+    "views": "77",
     "tags": [
       "проект",
       "мысль"
@@ -159,7 +188,7 @@
       "url": "https://1in8b.life/",
       "image": "/channel/4e45487ddc6c7b72.webp"
     },
-    "views": "70",
+    "views": "73",
     "tags": [],
     "sizes": {
       "/channel/4e45487ddc6c7b72.webp": [
@@ -178,15 +207,15 @@
       {
         "thumb": "/channel/7b461106690b2c38.webp",
         "duration": "0:16",
-        "src": "https://cdn4.telesco.pe/file/d60f22fccf.mp4?token=cHrCbJgHViE3HPxRD3pbN5I1iCnrC7Q8WYx62rDwuExg1htYlIlMTxAEE18PRwh_68NulSHtn7t0G4wejJZRRFSt0tHyHPE1rEBdRdE3e4H6wqKR7FnZLEN6Fx57axlhsJnqnIIpVZX1sGhdxPua64a6amhsfHPPaYss-eqvH3PmZ4q0E8EZrJwAI_-i0ki98etr6ZtIrkf6MpxZXzCj-MnW2NdvpbGkQmKxYset5G32mkiKAafEkqA1qWZIxyZsHvjK7Zv11omBZbfYJ-6ZsD5wwp1bZ0C1ngkbhWjJ22GYt3bsVl-9uapcuK_P3tTgRarrTqTE7KsLKdgWOO-gYA"
+        "src": "https://cdn4.telesco.pe/file/d60f22fccf.mp4?token=JgsDWpWcHsEXxTOrEId0CxVdt-3mXQ00MtgPeZb_8OD8G6dCF3VlV7dIIi6fEiBy9WrpPruJmtQRoUvU3bmC23o0od-CQBd1zjbqteH1k5xtn80zyPTfFWNkFe82Tz3LOaQA4vYWwfDLe1TxHnxUaNqL6CAcmHr1PNuw7iUnXtylZqgLOuKx2ZxsBA5Zi-MY2oVoR8vfFGaqZbXlz5FuYW5vS1PBVynt6hMJef4Q7QpdOV5vWKvmsRjW3qh7CzSWIqU-RC1TZv99pCFezxmN_AIJIbNktbMm9HS9ms3I_pp5MFe8tlMw9l8a5qqJs3ONdSmPdgeI_jNBO22vzDAzdw"
       },
       {
         "thumb": "/channel/17eae78e6aebfb40.webp",
         "duration": "0:23",
-        "src": "https://cdn4.telesco.pe/file/fc81cdff6d.mp4?token=vJsLDK9CnpyTnsvoTS77NwzBxZwpkYiAiV_ORwxJRA41GkTW9v3y-MBEycSx1NLfpt-uC6P5Dy2dKjRT6cFnEgyNuDFlRcvYSzz-0IWYm7EmpO7s2Du1sz1JG9FjPp3aGxyAJGBuasfP73L4jhYNG-YuFhQ8e40pq7EvTjYFi5ypAMN5BfnShNAtzpfW0CWdAi_Nyv1vOgN82EhybdxgU2vnQbnwm6BZ1p4tX9D46y21fiHSEnFoNg36ix2dcNBoCs6xmJXaw8kZhsEXwjy7GQsxTBJ6CjOSe4zMiI4U12_FzTl10gi8YDEUHGzglq8uE4MuH8Ct4qrL8lnPjQIQuA"
+        "src": "https://cdn4.telesco.pe/file/fc81cdff6d.mp4?token=p-rc5NkleDmyGU-jggPneuhXjHXGnTWIC4-oLI7h7YDKwu-lLi_KN-JFxhKMc8VEeWOhKSwjIZFb2WKR_t1SJl5o-WTiKcMVrvpQ2F0XJeJTYdFbsUNqFF6yIEM408W7JLTEp_c4g9mhTq68z1NeC3cCgVGBAEz0emAfwiX0zbEjQqYeE7bmW7MYpcPmgvDeGs-gqCArbK_Ou6UyEBZ4xddoNxR9XEe7PGxTY4EHwTVDCftAtNNdHMK18L0mGI0E9XNY3v5A1kilxh0VJs5_KNizBiHa6Hgh3fV9ZgmFkKxgxmRLt83t4BKX1RLCLMXe6qSo0iBzFHk8soLJ-V_dSw"
       }
     ],
-    "views": "85",
+    "views": "87",
     "tags": [
       "плохо",
       "видео"
@@ -213,7 +242,7 @@
       "id": "851",
       "text": "Короче альтернатив мало, а их должно быть больше"
     },
-    "views": "82",
+    "views": "85",
     "tags": [
       "мысль"
     ]
@@ -227,7 +256,7 @@
       "/channel/870-r0.webp"
     ],
     "videos": [],
-    "views": "83",
+    "views": "86",
     "tags": [
       "красиво",
       "проект"
@@ -261,9 +290,10 @@
     ],
     "videos": [],
     "forward": {
-      "name": ""
+      "url": "https://t.me/rationalnumbers/9629",
+      "name": "Рациональные числа"
     },
-    "views": "56",
+    "views": "57",
     "tags": [
       "циферки"
     ],
@@ -288,11 +318,12 @@
       {
         "thumb": "/channel/ba9ce5be92f95791.webp",
         "duration": "0:21",
-        "src": "https://cdn4.telesco.pe/file/80ed13f83a.mp4?token=V0h4iOOhly9sofsiwHXf0c7c00MwbGbNzit1nFJf76alr1TIX4Nn5aivloSy5EAqduiH0hhOh4tFGMQDP4dl35t5XJYx5F6h2dckbiHf7uykbcHqekkNeJX-zMR1nzAG64d_Bd_phyA2nQAEP0cWzE9Kfm9MqbcrbOVcr0O6RYZaD0HIemJjepX3ncI8A39r1g1Wp3jMVMg2TJV3yZGVa1jzHSyvopcjj-jXjpjtzbdpUPwRLo_jxCtw5Waj1d3MPsDAR54utAVObVTxPL9ECXQcdh31XdCtPTuIRhZrHW2yzzL5AJUHxE5m13L9PaDkGjaCtSSOEYYEQhEJH0STfw"
+        "src": "https://cdn4.telesco.pe/file/80ed13f83a.mp4?token=YaEe5QjwPn54K7MWkSZRcB50YhKIiyw5DRmNBHkuT5LxzV_62opA9_un7dqgTK_nQ4aMlWBPOfpBaFPpaqFKbnjvPRzAp450PG9K8V_qAjTlo-S5Sxn2WMJO7okO2H5kJJ0Wx6jngT85XlEHa2LT9MlbL-as11PcdlqJczRB2CEG61ePJalecD8nHfPJKtQeeSDsd7L0sjuZIURUQH-3er0EwE_4eb-3q6X8YzU3DBJtPtTyJB-S75kEP_pVxu_4d4FVzxbLrMoCAj1QgiI2hfA0Y32_a09jYG7HKBNVlp3AS7xTmbm5vW_hZ3YW7KR1dunEKhWU6CsMBocorcEDBw"
       }
     ],
     "forward": {
-      "name": ""
+      "url": "https://t.me/retra/36123",
+      "name": "r/ретранслятор"
     },
     "views": "74",
     "tags": [
