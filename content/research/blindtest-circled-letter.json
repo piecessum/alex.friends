@@ -20,7 +20,12 @@
       "type": "image",
       "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs44488-026-00020-0/MediaObjects/44488_2026_20_Fig4_HTML.png",
       "caption": "Слева красный овал по очереди обводит разные буквы одного слова. Справа собраны ответы четырёх моделей. На диагонали стоят верные ответы, рядом с ней видны ошибки на соседних буквах.",
-      "source": "Rahmanzadehgervi и соавторы, 2026, рис. 4 · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)"
+      "source": "Rahmanzadehgervi и соавторы, 2026, рис. 4 · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)",
+      "src": "/research/figures/blindtest-circled-letter-1-30339f86.webp",
+      "size": [
+        685,
+        333
+      ]
     },
     {
       "type": "quote",
@@ -39,7 +44,12 @@
       "type": "image",
       "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs44488-026-00020-0/MediaObjects/44488_2026_20_Fig5_HTML.png",
       "caption": "Слева показано, как менялась картинка с каждым добавленным пробелом. Справа строки обозначают число пробелов между буквами, столбцы — модели. Число 0,96 означает 96% верных ответов.",
-      "source": "Rahmanzadehgervi и соавторы, 2026, рис. 5 · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)"
+      "source": "Rahmanzadehgervi и соавторы, 2026, рис. 5 · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)",
+      "src": "/research/figures/blindtest-circled-letter-2-ae1e6989.webp",
+      "size": [
+        685,
+        194
+      ]
     },
     {
       "type": "text",
@@ -57,7 +67,12 @@
       "type": "image",
       "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs44488-026-00020-0/MediaObjects/44488_2026_20_Fig1_HTML.png",
       "caption": "Семь заданий BlindTest. На схеме метро нужно посчитать одноцветные пути между указанными станциями. На рисунке с наложенными фигурами нужно посчитать целые круги или пятиугольники по их контурам.",
-      "source": "Rahmanzadehgervi и соавторы, 2026, рис. 1 · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)"
+      "source": "Rahmanzadehgervi и соавторы, 2026, рис. 1 · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)",
+      "src": "/research/figures/blindtest-circled-letter-3-8083654b.webp",
+      "size": [
+        685,
+        239
+      ]
     },
     {
       "type": "text",
@@ -89,5 +104,18 @@
     "license": "CC0",
     "source": "Wikimedia Commons",
     "mode": "cutout"
-  }
+  },
+  "coverCredit": {
+    "source": "Wikimedia Commons",
+    "author": "The Metropolitan Museum of Art",
+    "url": "https://commons.wikimedia.org/wiki/File:Magnifying_Glass_MET_255262.jpg",
+    "license": "CC0"
+  },
+  "coverSubjectPrompt": "image:https://upload.wikimedia.org/wikipedia/commons/5/5e/Magnifying_Glass_MET_255262.jpg#cutout",
+  "cover": "/research/blindtest-circled-letter-02153b89.webp",
+  "coverSize": [
+    1024,
+    684
+  ],
+  "coverStyle": "collage-5"
 }
