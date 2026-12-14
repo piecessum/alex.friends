@@ -117,5 +117,10 @@
     1024,
     684
   ],
-  "coverStyle": "collage-5"
+  "coverStyle": "collage-5",
+  "telegram": {
+    "messageId": 67,
+    "postedAt": "2026-12-14T05:00:17.274Z",
+    "cover": "/research/blindtest-circled-letter-02153b89.webp"
+  }
 }
