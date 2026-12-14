@@ -91,5 +91,12 @@
       "text": "Ссылки на рисунки ведут к оригиналу статьи. Отдельные файлы изображений издателя при проверке не открылись."
     }
   ],
-  "date": "2026-12-15T08:00:00+03:00"
+  "date": "2026-12-15T08:00:00+03:00",
+  "coverSubjectPrompt": "ai:A dark gray aircraft touchscreen showing a terrain map, three-quarter view, fully in frame",
+  "cover": "/research/cockpit-touchscreen-console-405a4c1a.webp",
+  "coverSize": [
+    1024,
+    684
+  ],
+  "coverStyle": "collage-5"
 }
