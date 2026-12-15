@@ -98,5 +98,10 @@
     1024,
     684
   ],
-  "coverStyle": "collage-5"
+  "coverStyle": "collage-5",
+  "telegram": {
+    "messageId": 68,
+    "postedAt": "2026-12-15T05:00:17.287Z",
+    "cover": "/research/cockpit-touchscreen-console-405a4c1a.webp"
+  }
 }
