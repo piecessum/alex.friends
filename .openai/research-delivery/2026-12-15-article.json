@@ -2,6 +2,7 @@
   "kind": "article",
   "day": "2026-12-15",
   "slug": "cockpit-touchscreen-console",
-  "state": "sending",
-  "at": "2026-12-15T05:00:14.075Z"
+  "state": "sent",
+  "at": "2026-12-15T05:00:14.075Z",
+  "messageId": 68
 }
