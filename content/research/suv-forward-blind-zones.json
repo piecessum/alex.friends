@@ -36,7 +36,12 @@
       "type": "image",
       "url": "https://www.iihs.org/media/0439a1e1-0e1b-4a29-a888-6549a88cbbe3/YGA72g/News/2025/062525-IMG_4159-16x9.jpg",
       "caption": "Измерение обзора с водительского места. Для съёмки по методике IIHS машину можно оставить прямо на стоянке у дилера.",
-      "source": "IIHS, 2025"
+      "source": "IIHS, 2025",
+      "src": "/research/figures/suv-forward-blind-zones-1-76e9bde1.webp",
+      "size": [
+        1120,
+        630
+      ]
     },
     {
       "type": "text",
@@ -137,5 +142,12 @@
       "md": "Исследователи измеряли, где водитель видит поверхность дороги. Сколько пешеходов он заметит на том же участке, в этом опыте не проверяли. Связь между размером слепых зон и авариями с пешеходами в IIHS решили изучить отдельно. Для этого институт начал собирать карты обзора примерно для 150 моделей."
     }
   ],
-  "date": "2026-12-17T08:00:00+03:00"
+  "date": "2026-12-17T08:00:00+03:00",
+  "coverSubjectPrompt": "ai:a dark blue 2022 Honda CR-V crossover, front three-quarter view, entire vehicle visible",
+  "cover": "/research/suv-forward-blind-zones-d54a40f9.webp",
+  "coverSize": [
+    1024,
+    684
+  ],
+  "coverStyle": "collage-5"
 }
