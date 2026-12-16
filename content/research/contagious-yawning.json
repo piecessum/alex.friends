@@ -110,5 +110,10 @@
     1024,
     684
   ],
-  "coverStyle": "collage-5"
+  "coverStyle": "collage-5",
+  "telegram": {
+    "messageId": 69,
+    "postedAt": "2026-12-16T05:00:16.809Z",
+    "cover": "/research/contagious-yawning-e29b1095.webp"
+  }
 }
