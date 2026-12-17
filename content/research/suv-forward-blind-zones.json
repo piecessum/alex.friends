@@ -149,5 +149,10 @@
     1024,
     684
   ],
-  "coverStyle": "collage-5"
+  "coverStyle": "collage-5",
+  "telegram": {
+    "messageId": 70,
+    "postedAt": "2026-12-17T05:00:16.963Z",
+    "cover": "/research/suv-forward-blind-zones-d54a40f9.webp"
+  }
 }
