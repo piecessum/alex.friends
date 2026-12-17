@@ -99,5 +99,12 @@
       "md": "В истории браузера остались адреса страниц и сами запросы. Чтобы узнать, какие ссылки Google показывал людям, исследователи повторили мартовские запросы с 7 по 17 апреля. Сохранили первую страницу выдачи и до трёх ссылок из каждого ответа ИИ.\n\nАвторы [исследования](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/) оговаривают, что со временем Google может поменять ответ на один и тот же вопрос. В марте участники могли видеть другие ссылки. Одинаковые запросы с ответом ИИ и без него одним и тем же людям не показывали."
     }
   ],
-  "date": "2026-12-18T08:00:00+03:00"
+  "date": "2026-12-18T08:00:00+03:00",
+  "coverSubjectPrompt": "ai:a graphite laptop with a blue illuminated screen and silver keyboard, three-quarter view, entire laptop visible",
+  "cover": "/research/google-ai-search-clicks-b6034b0f.webp",
+  "coverSize": [
+    1024,
+    684
+  ],
+  "coverStyle": "collage-5"
 }
