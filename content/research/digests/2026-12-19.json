@@ -24,5 +24,20 @@
   ],
   "slug": "2026-12-19",
   "date": "2026-12-19T08:00:00+03:00",
-  "title": "Неделя в исследованиях: 14–18 декабря"
+  "title": "Неделя в исследованиях: 14–18 декабря",
+  "cover": "/research/week-2026-12-19-1ff0ebba.webp",
+  "coverSize": [
+    1024,
+    684
+  ],
+  "coverFrom": [
+    "/research/blindtest-circled-letter-02153b89.webp",
+    "/research/cockpit-touchscreen-console-405a4c1a.webp",
+    "/research/contagious-yawning-e29b1095.webp",
+    "/research/suv-forward-blind-zones-d54a40f9.webp",
+    "/research/google-ai-search-clicks-b6034b0f.webp"
+  ],
+  "coverStyle": "pile-1",
+  "poster": "/research/digest-2026-12-19-a2cb4704.webp",
+  "posterKey": "number-corner-1#10#ai"
 }
