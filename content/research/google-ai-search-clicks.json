@@ -106,5 +106,10 @@
     1024,
     684
   ],
-  "coverStyle": "collage-5"
+  "coverStyle": "collage-5",
+  "telegram": {
+    "messageId": 71,
+    "postedAt": "2026-12-18T05:00:17.214Z",
+    "cover": "/research/google-ai-search-clicks-b6034b0f.webp"
+  }
 }
