@@ -39,5 +39,10 @@
   ],
   "coverStyle": "pile-1",
   "poster": "/research/digest-2026-12-19-a2cb4704.webp",
-  "posterKey": "number-corner-1#10#ai"
+  "posterKey": "number-corner-1#10#ai",
+  "telegram": {
+    "messageId": 72,
+    "postedAt": "2026-12-19T05:00:16.370Z",
+    "cover": "/research/digest-2026-12-19-a2cb4704.webp"
+  }
 }
