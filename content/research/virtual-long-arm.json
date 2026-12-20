@@ -127,5 +127,12 @@
       "md": "По величине ошибки нельзя было предсказать, насколько своей человеку казалась виртуальная рука. Авторы предполагают, что за ощущение принадлежности руки и за определение её положения в пространстве отвечают разные механизмы."
     }
   ],
-  "date": "2026-12-21T08:00:00+03:00"
+  "date": "2026-12-21T08:00:00+03:00",
+  "coverSubjectPrompt": "ai:a dark blue virtual reality headset with adjustable straps, three-quarter view, entire headset visible",
+  "cover": "/research/virtual-long-arm-a76e32b5.webp",
+  "coverSize": [
+    1024,
+    684
+  ],
+  "coverStyle": "collage-5"
 }
