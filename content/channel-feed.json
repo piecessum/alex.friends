@@ -9,7 +9,7 @@
     "link": {
       "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah"
     },
-    "views": "24",
+    "views": "25",
     "tags": [
       "хорошо"
     ]
@@ -27,7 +27,7 @@
       "url": "https://t.me/uxfromhell/12828",
       "name": "Адовый UX"
     },
-    "views": "34",
+    "views": "35",
     "tags": [
       "плохо"
     ],
@@ -55,7 +55,7 @@
       "url": "https://t.me/chillhousetech/1366",
       "name": "ChillHouse"
     },
-    "views": "30",
+    "views": "31",
     "tags": [],
     "sizes": {
       "/channel/397082141d69a909.webp": [
@@ -75,7 +75,7 @@
       "id": "880",
       "text": "Channel photo updated"
     },
-    "views": "52",
+    "views": "53",
     "tags": [
       "хорошо"
     ],
@@ -110,7 +110,7 @@
       "id": "877",
       "text": "Итоги канала, такие, чисто технические, сырые. С формулировки про дизайнера выпал конечно 🤣 #хорошо"
     },
-    "views": "45",
+    "views": "46",
     "tags": [
       "цитата"
     ],
@@ -129,7 +129,7 @@
     "id": "877",
     "url": "https://t.me/ux_review/877",
     "date": "2026-12-04T19:28:21+00:00",
-    "html": "Итоги канала, такие, чисто технические, сырые. \n\nС формулировки про дизайнера выпал конечно 🤣\n\n<a href=\"?q=%23%D1%85%D0%BE%D1%80%D0%BE%D1%88%D0%BE\" target=\"_blank\" rel=\"noopener noreferrer\">#хорошо</a>",
+    "html": "Итоги канала, такие, чисто технические, сырые. \n\nС формулировки про дизайнера выпал конечно <img class=\"emoji\" src=\"/api/tg-emoji/6032991160253811631\" alt=\"🤣\" />\n\n<a href=\"?q=%23%D1%85%D0%BE%D1%80%D0%BE%D1%88%D0%BE\" target=\"_blank\" rel=\"noopener noreferrer\">#хорошо</a>",
     "photos": [],
     "videos": [
       {
@@ -137,7 +137,7 @@
         "duration": "1:15"
       }
     ],
-    "views": "40",
+    "views": "41",
     "tags": [
       "хорошо"
     ],
@@ -179,7 +179,7 @@
     "html": "Кароч! Сделал себе на сайте <a href=\"https://alex-friends.vercel.app/research\" target=\"_blank\" rel=\"noopener noreferrer\">утреннюю газету с исследованиями</a>, накидал интересных для меня тем там интерфейсы, психология, нейросети, гаджеты, как устроен мозг... всё в кучу. Короткий пересказ научного исследования, ну или не научного, с фактами и заключениями, которые заставляют задуматься <img class=\"emoji\" src=\"/api/tg-emoji/5463304095362193956\" alt=\"🧠\" />. Утром открываешь Telegram и читаешь по дороге на работу.\n\nНаклодкодил свою дичь: облачный агент готовил статьи, собирал картинку, дальше статья автоматически появлялись на сайте и через бота в тг-канале: <a href=\"https://t.me/chto_issled\" target=\"_blank\" rel=\"noopener noreferrer\">@chto_issled</a>. Потом <img class=\"emoji\" src=\"/api/tg-emoji/5262999696988742863\" alt=\"💬\" />контора пидорасов всех православных исключила из чата.\n\nРешил попробовать родоначальников —  <img class=\"emoji\" src=\"/api/tg-emoji/5262535526988165767\" alt=\"💬\" />Codex. Попросил починить. Он первым делом собрал решение через платный API и отправил меня подключать биллинг <img class=\"emoji\" src=\"/api/tg-emoji/5458602772620384357\" alt=\"👃\" />.\n\nЯ давай его поносить, мол, я и так подписку уже оплатил, шевели своими ии-шными шестернями и давай верни как было.\n\nИ удивительно, вонять не стал, нашёл вариант через подписку. Правда, с постоянно включённым Mac. Пришлось подрубать навыки написания промптинга, профессионально, инженерно, точно и без двойных трактовок написал: <i>фсьо должно работать само, давай делай мне </i><i><s>b2b saas</s> статейки</i> <i>на сайт, читать хачюю.\n</i>\nВ итоге перенесли запуск в облако GitHub. Работает через уже оплаченную подписку, отдельный API не нужен, вечно включеный Mac тоже. Сейчас тестирую, насколько стабильно всё будет выходить.\n\nНу пока статью выпустил норм →  <a href=\"https://t.me/chto_issled/36\" target=\"_blank\" rel=\"noopener noreferrer\">про приложения на старом iPad</a>\n\nС ии-агентами уже переговоры надо вести и торговаться, так-то интересно, но неужели их этому научили, чтоб в случае чего:\n<blockquote>запусти навык: $$требовать_бабки;</blockquote>\nИли они так обучились самостоятельно, учитывая в каком мире мы живём..? как обычно вопрос риторический<a href=\"https://t.me/chto_issled/36\" target=\"_blank\" rel=\"noopener noreferrer\">\n</a>\n<a href=\"https://t.me/s/ux_review?q=%23%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82\" target=\"_blank\" rel=\"noopener noreferrer\">#проект</a> <a href=\"https://t.me/s/ux_review?q=%23%D0%BC%D1%8B%D1%81%D0%BB%D1%8C\" target=\"_blank\" rel=\"noopener noreferrer\">#мысль</a>",
     "photos": [],
     "videos": [],
-    "views": "81",
+    "views": "82",
     "tags": [
       "проект",
       "мысль"
@@ -798,7 +798,7 @@
     "id": "824",
     "url": "https://t.me/ux_review/824",
     "date": "2026-06-03T05:50:39+00:00",
-    "html": "Коротко о том, как вайбкодингом пытаешься добиться нужного результата <tg-spoiler>(руками уже не вариант править чи шо </tg-spoiler><tg-spoiler>🙅‍♂️</tg-spoiler><tg-spoiler>)</tg-spoiler>\n<a href=\"?q=%23%D0%BC%D0%B5%D0%BC%D0%BD%D0%BE\" target=\"_blank\" rel=\"noopener noreferrer\">#мемно</a>",
+    "html": "Коротко о том, как вайбкодингом пытаешься добиться нужного результата <tg-spoiler>(руками уже не вариант править чи шо </tg-spoiler><tg-spoiler><img class=\"emoji\" src=\"/api/tg-emoji/5460921887456500362\" alt=\"🙅‍♂️\" /></tg-spoiler><tg-spoiler>)</tg-spoiler>\n<a href=\"?q=%23%D0%BC%D0%B5%D0%BC%D0%BD%D0%BE\" target=\"_blank\" rel=\"noopener noreferrer\">#мемно</a>",
     "photos": [],
     "videos": [
       {
@@ -846,7 +846,7 @@
     "id": "819",
     "url": "https://t.me/ux_review/819",
     "date": "2026-05-29T11:36:16+00:00",
-    "html": "<b>Феррари</b> — мой любимый спорткар, не знаю с чего именно я так влюбился, но я считаю, что самые красивые тачки это Феррари.\n\nНа днях выпустили обновление Феррари — первая электричка ⚡.\n\nИ тут столько говна вылилось:\n• «фу электрокар — не канон»\n• «чё за цвет гейский»\n• «обмылок»\n• «Джони Айв зачем тачки портишь иди айфоны собирай дальше»\n\nДжони Айв разработал дизайн для культовых айфонов — он руководствовался удобством, внешний вид формировался чисто из потребностей. Не было фич ради фич, деталей ради красивого вида. Поэтому всегда его продукт выглядит самобытно (<a href=\"https://www.reddit.com/r/LinusTechTips/comments/1gff673/dont_worry_guys_making_a_mouse_thats_unusable/?tl=ru\" target=\"_blank\" rel=\"noopener noreferrer\">мышку</a> он дизайнил по пьяне, это исключение 😰). Столько внимания выделено мелочам внутри машины, физические контролы — опять же, <a href=\"https://t.me/ux_review/306\" target=\"_blank\" rel=\"noopener noreferrer\">они удобнее чем тыкать в сенсор</a>. Китайцы в этом плане напихали в сенсор ВСЁ управление кроме педалей и руля — потому что дешевле. Сделать реально удобную физическую вертелку, тыкалку, кнопку — дорого, тут и материал и эргономика, все набивает цену. Но платишь по итогу за комфорт и удобство.\n\nПо поводу обмылка — на фоне всех новых машин с агрессивным дизайном, с острыми формами, злыми фарами... Феррари выделяется.\n\nЦвет не каноничный. Не красный, не желтый... голубой? Я тут вижу ассоциацию с электричеством, с чистой энергией и в целом это способ выйти за рамки привычной Феррари.  \n\nА то, что это электричка — я не дрочер того что настоящие машины должны быть исключительно на ДВС, понятное дело что любую электричку я нафиг не возьму потому что хрен ее зарядишь где и на дальняк не укатишься особо, слишком ограничены электротачки сейчас, но где-нибудь в загнивающей Европе уже сильно развиты зарядные станции, там уже не так критично как у нас.\n\nМне кажется это один из самых удобных электроспорткаров, если не самый удобный. Офигено выглядит.  Такого хейта, из-за которого акции Феррари упали на 7% я не понимаю. \n\n<a href=\"?q=%23%D0%BC%D1%8B%D1%81%D0%BB%D1%8C\" target=\"_blank\" rel=\"noopener noreferrer\">#мысль</a>",
+    "html": "<b>Феррари</b> — мой любимый спорткар, не знаю с чего именно я так влюбился, но я считаю, что самые красивые тачки это Феррари.\n\nНа днях выпустили обновление Феррари — первая электричка <img class=\"emoji\" src=\"/api/tg-emoji/5884428842780594914\" alt=\"⚡\" />.\n\nИ тут столько говна вылилось:\n• «фу электрокар — не канон»\n• «чё за цвет гейский»\n• «обмылок»\n• «Джони Айв зачем тачки портишь иди айфоны собирай дальше»\n\nДжони Айв разработал дизайн для культовых айфонов — он руководствовался удобством, внешний вид формировался чисто из потребностей. Не было фич ради фич, деталей ради красивого вида. Поэтому всегда его продукт выглядит самобытно (<a href=\"https://www.reddit.com/r/LinusTechTips/comments/1gff673/dont_worry_guys_making_a_mouse_thats_unusable/?tl=ru\" target=\"_blank\" rel=\"noopener noreferrer\">мышку</a> он дизайнил по пьяне, это исключение <img class=\"emoji\" src=\"/api/tg-emoji/6035241907800509597\" alt=\"😰\" />). Столько внимания выделено мелочам внутри машины, физические контролы — опять же, <a href=\"https://t.me/ux_review/306\" target=\"_blank\" rel=\"noopener noreferrer\">они удобнее чем тыкать в сенсор</a>. Китайцы в этом плане напихали в сенсор ВСЁ управление кроме педалей и руля — потому что дешевле. Сделать реально удобную физическую вертелку, тыкалку, кнопку — дорого, тут и материал и эргономика, все набивает цену. Но платишь по итогу за комфорт и удобство.\n\nПо поводу обмылка — на фоне всех новых машин с агрессивным дизайном, с острыми формами, злыми фарами... Феррари выделяется.\n\nЦвет не каноничный. Не красный, не желтый... голубой? Я тут вижу ассоциацию с электричеством, с чистой энергией и в целом это способ выйти за рамки привычной Феррари.  \n\nА то, что это электричка — я не дрочер того что настоящие машины должны быть исключительно на ДВС, понятное дело что любую электричку я нафиг не возьму потому что хрен ее зарядишь где и на дальняк не укатишься особо, слишком ограничены электротачки сейчас, но где-нибудь в загнивающей Европе уже сильно развиты зарядные станции, там уже не так критично как у нас.\n\nМне кажется это один из самых удобных электроспорткаров, если не самый удобный. Офигено выглядит.  Такого хейта, из-за которого акции Феррари упали на 7% я не понимаю. \n\n<a href=\"?q=%23%D0%BC%D1%8B%D1%81%D0%BB%D1%8C\" target=\"_blank\" rel=\"noopener noreferrer\">#мысль</a>",
     "photos": [
       "/channel/d6c3f52efd332699.webp",
       "/channel/4601dbc1871a3da4.webp",
@@ -856,7 +856,7 @@
       {
         "thumb": "/channel/4e05e5b312beb558.webp",
         "duration": "0:48",
-        "src": "https://cdn4.telesco.pe/file/277c5f194b.mp4?token=RKZprgh0HSpfhHN1R4vXv27NuWkfY3oEDc-b9Ll5M5WDOzVgZq5fonlZkG_y-MG0OdERoDCta4gYOfuGhDprCR9TXnjqwL7Ozl224ZcpgErIQRnKaUUfQmQskQflW-CKy44iyFVSAWw0G8VNlcW7RQrqyDE7qY9oCzr4B_0nSvYo52sFROHm3kRug65fIwYaDUifW7Y7GBevVucfCC7ZC9L0yQJuOWCgSdhb27DYmAhdEpGX1tBMW2adAtySGsD1jAqrNvvUsYGSQAgAWVyLKNeOdj02mI4798iUpzsz870Jod7xBko1nKuxxAk9Qta99qiQ-4YdnNxTHvsrc0hL-wVn9j3kaAhqlWDNCd-qT-WibVAoMjIiiDfK6KOFFIWdk6r10ub5fCTnpIa4pVhLLdWkMyWirbRBDY4Cyk3_pOFWPMVpztr5IhdrwPwyA2lhOZZK2F3Zuuk04aVpIv3MQ0wRN5ttfvdbzk6NIMAOXEa-i6xYnUWrmRDJ5oYCjbWdE9DwSCE6lxqnD1IUM5A_kPxPpG5kWwcDgEL-lNs6i3OeY1cdau5qzDExKzmFN2Emy5ksZClIlM3PY_cbT0j_UNbDPouCPJUqdv2BqYs7ocG--LhzLTS4zc2Jyscc_vcOnI3GkVa6TNgH4yYDMxKJogUxaFKBRi9BYSDddtRTAXo"
+        "src": "https://cdn4.telesco.pe/file/277c5f194b.mp4?token=UZ8cM7tWG7zpRKPN-PNs1PJrIC9ySSlnFCnE7ELWEpV3m9izy_aybqy8IvLgSkw8n2EhjKjMcXjW0td8o4rNc8sh7KXrD9Z6Tt3Z04AhTD7KESpc2FNWQKDiPtKc0-88XEhrnOJARAGXkXkQsn7JVdkUVSSsIKkmb2N_aNIEIn8wjO4kLNumGNX2tcnSinpcqrRlryWnFkZ9i7ooJ4wlr0yISBDsO0q1oJad0Pnsl0MjoL-Nmctx4ytpaQsKYrbfsjE0Nd68huH_N021pI7xJJb24BZqaiaUwSSlKRxMZ6mmyNd6es8T1wekIg54EpN14aeczE61aCp3AaWNO2i2tiJRKM7JHfvsIeav0kgpH_gIC4BJMuJR4PEuIEcnOPpkLeICC9rE83t5UFO7129tZzuqs6ccp65MX24GBFkmbpJ2GkNKDUWIoUfT7CO6aR-VJPNaV8qTKDxRaOJeC-DIjSJF0XsxOHilEdUvU43OB6IA8_xBaDj5DyNODlHWg6g2r6N-P2U0yd_ftWP9m4edtpWk4VoU2dE7Qzmq_FSACsTeL-3grk30nsTsD8PJk6IXHVJAUtrDJqCnNG-U6ApZTGPJdq2m7uSlaDoQZaIEQkbGQSQjsB0ggOoHvUojczTZh7SZLzdPMob-DcFoELwRG1D0ruV42heiCVp7gF46AUc"
       }
     ],
     "views": "100",
@@ -963,7 +963,7 @@
       {
         "thumb": "/channel/b39edbc33339ea56.webp",
         "duration": "0:58",
-        "src": "https://cdn4.telesco.pe/file/4ec079bbdf.mp4?token=vUujyD8Qmi0tL6_ZOs8DOJ1duP43HKJJ0m4Re10i9NcOgAp6nzqIZdrkp294tnrXFghVKqCZswcRgZahZc7XQvWOhVdya5OgwnA7HR7ri66NZgBauSHcAWCx1XIsdKOyT30sWr_WYI_0jYoBUyMzrFRa-yFhUKf2TYg9bcY95_VvAV16ZSEp2Zgj-HkPKkWqDMYZ7V-8Kyv88bcBZyRcJCG0fVQDhUE8xTjq5kNkHf0v4ShEw5hdgSkXnNjLOG1kVNAfyi02qPi_bvLujrjSWi8yxk8jWIz5xZMzDPZX-5mRFYQHxFBxO2sm_YW3ZWOeBRL_FGNHIVsfHi_mC88PSw"
+        "src": "https://cdn4.telesco.pe/file/4ec079bbdf.mp4?token=hRSF190p3dVJQkYya26unBeobEQ7OG15I90I4WD5FweiT5v8EEEv4IoQAy0cY-kw9p1UPUWQ6HAJJ_A-aiY0Ho-FeMiQIkFDAG96uSMNNjlIwIL0vbNbJs_Yxa3r6zKLUTa8503Qf4qjFu6qPSBRjdyBGINb1aUAM2T-MBjLCpH28B0L4milr7zHjefjVodj7U2T_ftQdTdxHdcKDpbXqHff6ZIYQRlkJli22D9lrDpvjJvbeOnw6N8NjTWQ1dS5hOZszg2osLWvGhu6DJsNSxvHbgs3c7t2RrG7PHo7lUfnus216gjbTt8rLXV6zKg13GmNrMWRJzr6rDSRLySEKA"
       }
     ],
     "forward": {
@@ -1000,13 +1000,13 @@
     "id": "813",
     "url": "https://t.me/ux_review/813",
     "date": "2026-03-26T09:35:43+00:00",
-    "html": "<b>Ну и впечатляющий зум</b> <b>шизозаписей</b> 😳<b>\n</b>\nПостепенно привел в порядок остальные записи.\n<b>\n</b>Конечно в таком графе практической пользы не так много, зато красиво 🤡 В целом тут скорее обзорный фокус на то, как собраны заметки, соблюдается ли подход, сохраняется ли порядок.\n\n<a href=\"?q=%23%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82\" target=\"_blank\" rel=\"noopener noreferrer\">#проект</a>",
+    "html": "<b>Ну и впечатляющий зум</b> <b>шизозаписей</b> <img class=\"emoji\" src=\"/api/tg-emoji/5285044183571111273\" alt=\"😳\" /><b>\n</b>\nПостепенно привел в порядок остальные записи.\n<b>\n</b>Конечно в таком графе практической пользы не так много, зато красиво <img class=\"emoji\" src=\"/api/tg-emoji/5454219509386736079\" alt=\"🤡\" /> В целом тут скорее обзорный фокус на то, как собраны заметки, соблюдается ли подход, сохраняется ли порядок.\n\n<a href=\"?q=%23%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82\" target=\"_blank\" rel=\"noopener noreferrer\">#проект</a>",
     "photos": [],
     "videos": [
       {
         "thumb": "/channel/3898648268b09185.webp",
         "duration": "0:11",
-        "src": "https://cdn4.telesco.pe/file/1d5f3bb03b.mp4?token=kTDTSiLhsA8Ls3m29LzAWaBIUou621Gtw9tyNNbvIsqUBqwqHkWdYTuE-PQm46DrwDbbO6I14_Q3syjybxdBK--XP5e3Ukro9M76PBnr1xTCjjeq2bv6_fhumTPn0XLOUxjLn0jH0-T7rmx0JSyVGNyTfQjXZkmc0gIon67uJyj4keoS0hTTtFMQ-1n0gCFaMOqERl1giZftX00-517VvT2K_mHsN7I1Xj4sFtnMiZMRv8T5q_tMp73h_KyN2L8Owa5s4A8z7x6Rl1CNbP_0yVJQMV3KHKDVsXD7Cr9INKPLKrbCoIojsDB94xd2icgl9uN1Rhv1kAysedfS_wgYiQ"
+        "src": "https://cdn4.telesco.pe/file/1d5f3bb03b.mp4?token=GLtKFTV-hTBi8i6HKjU2Ix0abtW1DJ_9Bw3uTefQA_q7N2OTvQLDRJ6l98JU76REJeMNR9H6GRznMJG0tjo4wIsD29HCoysLn4vS67-XHhQJVtMHL-Py0o0HqugK_GHYw-g6VQs5Bpekd6IPqWsNzlUcbgpAMbhKFsn0OQVo2IanuIpVCTJNYR6ahzhCPbnD_KPAY4uk-sGGYcBnN0Hh_eaIthq0PXxPqOIzLxYoI33C94cyp3ladq_Uw3XlQjmDbf3Ttnxi0jFGI4htU2giUDwdjQoBNaCV4MDPjv94rWcyda_O3WJj0mIIvk9iWCHHwpshdVLL6KFbnxBkQhrMdg"
       }
     ],
     "reply": {
@@ -1098,7 +1098,7 @@
     "id": "809",
     "url": "https://t.me/ux_review/809",
     "date": "2026-03-11T09:50:16+00:00",
-    "html": "<blockquote>поприветствуй подписчиков канала, расскажи, что теперь можно в любом чате ТГ через бот задавать вопросы ИИ</blockquote>\n\nСори ИИ стесняется в канальчик писать 👻",
+    "html": "<blockquote>поприветствуй подписчиков канала, расскажи, что теперь можно в любом чате ТГ через бот задавать вопросы ИИ</blockquote>\n\nСори ИИ стесняется в канальчик писать <img class=\"emoji\" src=\"/api/tg-emoji/5460806099433167781\" alt=\"👻\" />",
     "photos": [],
     "videos": [],
     "views": "106",
@@ -1144,7 +1144,7 @@
     },
     "views": "92",
     "tags": [],
-    "comment": "Вот как добиться того, чтобы услышали Илью? Че там, письмо может написать или чего там надо управлению?\n\nВ Питере метро полный отстой, я не про архитектуру и общее удобство, я про то, что всё залеплено рекламой, рекламинизированное нечто, завешанное баннерами рекламы, с рекламными вставками, доходит до тупого — на месте, где глаз ищет карту метро, висит вырвиглазное: АААА СКАЧАЙ ВК ЧО ТЫ БЕЗ ВК, ВОН <code>[очередной_селебрити]</code> В ВК И ТЫ ДАВАЙ ТОЖЭЭ&#33;&#33;&#33;  Или я смотрю в окно пару станций видно цвет ветки и название, потом доезжаешь на узловую, а там ЭЭЭЭ ОБУВЬ КАРИ ПОКУПАЙ И С КАЙФОМ В ЛУЖУ НАСТУПАЙ ЭЭЭ.\n\nНавигация выглядит так, будто школьник в Паинти рисовал, причем рисовал в 2010-м. \n\nЧекните по ссылкам, какая может быть навигация в Питере, если делать прямыми руками. ⬇️",
+    "comment": "Вот как добиться того, чтобы услышали Илью? Че там, письмо может написать или чего там надо управлению?\n\nВ Питере метро полный отстой, я не про архитектуру и общее удобство, я про то, что всё залеплено рекламой, рекламинизированное нечто, завешанное баннерами рекламы, с рекламными вставками, доходит до тупого — на месте, где глаз ищет карту метро, висит вырвиглазное: АААА СКАЧАЙ ВК ЧО ТЫ БЕЗ ВК, ВОН <code>[очередной_селебрити]</code> В ВК И ТЫ ДАВАЙ ТОЖЭЭ&#33;&#33;&#33;  Или я смотрю в окно пару станций видно цвет ветки и название, потом доезжаешь на узловую, а там ЭЭЭЭ ОБУВЬ КАРИ ПОКУПАЙ И С КАЙФОМ В ЛУЖУ НАСТУПАЙ ЭЭЭ.\n\nНавигация выглядит так, будто школьник в Паинти рисовал, причем рисовал в 2010-м. \n\nЧекните по ссылкам, какая может быть навигация в Питере, если делать прямыми руками. <img class=\"emoji\" src=\"/api/tg-emoji/6037157012242960559\" alt=\"⬇️\" />",
     "aliasIds": [
       "806"
     ],
@@ -1238,7 +1238,7 @@
     "id": "794",
     "url": "https://t.me/ux_review/794",
     "date": "2026-01-04T10:37:41+00:00",
-    "html": "Так, ну теперь полноценно тележка перешла на жидкое стекло. <i>Вышло жидко</i> 🤡\n\n<b>1 и 2.</b> Два поиска на странице в разделах чаты и контакты. Зачем? Потому что.\n\n<b>3 и 4. </b>Если в разделе Чаты нажать на поиск внизу, строка поиска будет внизу, если вверху нажать, будет вверху. Логично. Зачем? Потому что.\n\n<b>5.</b> Табы внизу и вверху теперь выглядят одинаково. Одни перемещают пользователя в разделы приложения, вторые сёрфят между папками. Одинаковая анимация переключения при нажатии на таб. Но разная логика, небольшое различие в UI — размер и активный таб внизу светится праймари, а вверху нет.\n\n<b>6.</b> Дырявые шапка и подбородок с мельтешащим контентом под ними при скроле.\nUPD: <a href=\"https://t.me/uxfromhell/10392\" target=\"_blank\" rel=\"noopener noreferrer\">зацените дизайн</a>\n\n<a href=\"?q=%23%D0%BF%D0%BB%D0%BE%D1%85%D0%BE\" target=\"_blank\" rel=\"noopener noreferrer\">#плохо</a>",
+    "html": "Так, ну теперь полноценно тележка перешла на жидкое стекло. <i>Вышло жидко</i> <img class=\"emoji\" src=\"/api/tg-emoji/5773678137481105504\" alt=\"🤡\" />\n\n<b>1 и 2.</b> Два поиска на странице в разделах чаты и контакты. Зачем? Потому что.\n\n<b>3 и 4. </b>Если в разделе Чаты нажать на поиск внизу, строка поиска будет внизу, если вверху нажать, будет вверху. Логично. Зачем? Потому что.\n\n<b>5.</b> Табы внизу и вверху теперь выглядят одинаково. Одни перемещают пользователя в разделы приложения, вторые сёрфят между папками. Одинаковая анимация переключения при нажатии на таб. Но разная логика, небольшое различие в UI — размер и активный таб внизу светится праймари, а вверху нет.\n\n<b>6.</b> Дырявые шапка и подбородок с мельтешащим контентом под ними при скроле.\nUPD: <a href=\"https://t.me/uxfromhell/10392\" target=\"_blank\" rel=\"noopener noreferrer\">зацените дизайн</a>\n\n<a href=\"?q=%23%D0%BF%D0%BB%D0%BE%D1%85%D0%BE\" target=\"_blank\" rel=\"noopener noreferrer\">#плохо</a>",
     "photos": [
       "/channel/bedc204305a25156.webp",
       "/channel/b1b3e1e30b7c3172.webp",
@@ -1250,7 +1250,7 @@
       {
         "thumb": "/channel/eb3dab6c29540ff6.webp",
         "duration": "0:14",
-        "src": "https://cdn4.telesco.pe/file/4322443b22.mp4?token=SjDOUUdaIykmuom1LZ1iBhjMIXcIHHW5JlTJCzXsPdDTTg1u5wkfLbBNbgeVIYLI-wPVP0c3uizUB8l6pgOKEuoTt-sP0a7USauJ_tMQrP7n_U_TE2rvFXzPWpTN4HAKW_GV1hRdfrhZu7UlST41PifhyOyNNswsVqDijZGutQ3Hf3JunMuYR38JrwWO2x2mcy3eof5uKq6bsrhHkRr55A3xstcQG5GSw_SDhD3SIcafFyoy9skGr0GzTGZf65XtDSuB57a3XsRAROVbjmMl4ETY-DHD4jjS46bmBFz1DIdaiNEzvhQh3-Kri9kH8pO7uzbZb2exNlbZusJvCGgcJw"
+        "src": "https://cdn4.telesco.pe/file/4322443b22.mp4?token=r0Z0YE8p5-IMZx9Cf9faJDSKQN09KAO1OGveBUcKroQ3V9oi_HawDPb81Y31TQdQdfa3VVm6cCk5pkqj2jAO-OpY5ANWexRurQifyrD-CHMHkXn5Y56pksUmLi_quVYolx5klJ2QTHwcE9OMmKhbTaVURwyk89UaZmrkT5S3aQoJ-1whTHG6Chl2L08GGpYn6bKMuFDnpFYJ_01M35qp8bs5yyXcelFCAkQKa5n213rUhuEx6yuCQUBJVHQAwS3CdFvd7UPFM5xdynjbXPsIgPJxH4me3UmPAIYIPV6FdTo42t5YGjgcgJryMS6_yf4kbJRR2mIJhQ_0kFvlJP9YTw"
       }
     ],
     "reply": {
@@ -1387,12 +1387,12 @@
       {
         "thumb": "/channel/4834f922920add1b.webp",
         "duration": "0:13",
-        "src": "https://cdn4.telesco.pe/file/1be94a5b8c.mp4?token=G71Iem_3dteMMOUFoRHnj-nFjH4xjwSD1PmJz8uMFksxhmi1FcgRNFoouyw-BQHTpJRheM1jF0bhLS5nVAGqukqO5cVxEdKQC9jxHXMzGpQ6eRihTzjDuAPgrlzHTTpl5QKG4dEx8udpcyc1CkGG89R48J9Xi6QC9vWnKRknMezzVOD5fK8Mv--qq2Q6OhCz6kkbb8J50wN-csgH1TA_Ce1pvsJkIYckskJ790733z5RiGzrKD59avzKU2Y1ycsrRhItFaMJn-WCsnTA47Gg3BbiOkV6rAUXUIBi3rxvvPOBtyg8q5bVJlk_S64KksdHVvTd6XeH-lsLrvLW6ntYlg"
+        "src": "https://cdn4.telesco.pe/file/1be94a5b8c.mp4?token=C-ib9vFHqZqGu-pWNMEKy4cLhXjqnatumIsswGIna1uThMw_wXQGwDTky1ClQU3xGqZkWZAkpfu0jxsZLGp310Rr1X-sGnLA2e_bMwMlFUOb9QECQU9-keAoXODT6_VyCkZ_WiwFNNKWk0RNQfSXuMh8WcNXtZZKk7IQi4UW30fNEU-x9pjRPCttqLxFBENDU2ubSmbZCHQxQ7BF1bXi-58IHIJ1dShXd-_h4b63yunzs6neuQUwOukZ6kJWxwn2hNT6SEb3204RAYgmiDigA9cB7IXFlQ0K_CxYy47UHk8kB52ZW09a4dyvLGSYWMzSeV8TuheTTGS-oW0UkmMFMQ"
       },
       {
         "thumb": "/channel/209e4159f6af5c63.webp",
         "duration": "0:12",
-        "src": "https://cdn4.telesco.pe/file/4f38f9edbc.mp4?token=R94JknjjGSezc9UiZAkRO3yeyuvzjhNa4Io3wTogRgKd_OgnFjZtgk4Lm6S1IOh0X8Dwdsi0WQJRXMxImQovsz3QySPkReiJzhQ0ekpRVBBaxc5Ai24k5Hs9Y3NYVwaLpoC6wKK1qzYei1uaKU_MlQpVVdAbThyFBy9dtmlv_eI-ShDa6MefKyT03MdZmQoX50BKdjW6mF2hcjXnmQlyDw6FChsC2HYUrct4OOKJtQvYLwous-NtBWDr47K-p7l4dirl9FrMqrWeYE_F4T2Fds5R-egANd6owZ2fyPv5i88ogGRDDRFCJAvPIeIjnEo3_WlmzgdUKkBPLVENOUyNUg"
+        "src": "https://cdn4.telesco.pe/file/4f38f9edbc.mp4?token=EWaRiZYgVweCkmdgva9-bDw7XR8qYYJe6ksphPnNrnxVJE76cnsVlPJ23qrEGdpd7SrPtVqRziESPKzpHWfuRr-nRaJr9uqFW1p_Sf_Os4zFCM8zHcHkWOZXCb0hRtRDhp3HnOuUcaS487_bxvExbInxrk2x8AQpvbr8iG9O5YhedPKq1NRJTPYp9y75ienuK28_pTyaswvc6SghFTNiZN-Wtf2Bfq6TheGlbeSHRlIlpBSTFYclu85jUoP-7Ivq0_ZL7A11keND2iz-a2MwwhsEvrKMD9Y--SKiTpprLuYSNvJC1CEPhL3uJexxJ5oNb-lLi2QjIZoKz2xyMoAt9w"
       }
     ],
     "reply": {
@@ -1599,12 +1599,12 @@
       {
         "thumb": "/channel/79a3a694b7df3c08.webp",
         "duration": "0:03",
-        "src": "https://cdn4.telesco.pe/file/3a4438dcbe.mp4?token=DdC_eFAHCLhKeWe3iaBOiTXBesKSnplK-lfaoBEtb0F69kgS6TVo5BTC7Esa-c7jMpbrEJDXzq9FzamOn1o_I1BWI_o2eIlQ6wvvZzWrcYINLThsmrwXVhmjhU4uN4dbh5b1ofKIwI8wqT_2MWZU-noFYtyL6SyOGqKalNC4q2peZ9eksye5J1TSmLAAJ1kxfEceRVQ_NBXZYkLpxHT3hqJ3sEO6XGk29Wrj5mfw7Dd8_EDN4hmwjPipniRWQBMURrgNK0nRctz9CjQ_2u4WjzNMmuZUCq-DSeFeIJh7I7ZI7NyoH4d63NL0tA8Y9wVjyNKrbbBRt3B1Cvwx70_bHQ"
+        "src": "https://cdn4.telesco.pe/file/3a4438dcbe.mp4?token=qyT52ciTNGXEbtIDb4twzpnIPFvcFxJqkz5FNRmDYOsgH0k9cjFC1xrI96tM-MEEXinBkCO_T5EDXWZxN-hieMvkCSw_YR7pLyM-RtexyKCj83YI5IqR-ly7FPQa9i9cAA55a2FDVsaw_3szZebghw9aZjmzbo4_GYBPTI91rDC24q7hoMh7TrcQVcA4S-NIpbcMRyGBw6L_npcYPyEuDCOfJX9tG_chFNxdx_8aMMFECs5bZbaQRfs9Mz9j4NuFqBUCwL3r9_Hw2Feja5w1wzhzz2CVa5ETn83ysdFGeISnqAFqG098muejk4EiAReXQjTzhNeSPnsLMKLI1ncw8Q"
       },
       {
         "thumb": "/channel/ea2a103716eca68c.webp",
         "duration": "0:02",
-        "src": "https://cdn4.telesco.pe/file/aca5dc19cc.mp4?token=aVCdTFTbJs1N0kymB2h6t92nselPUdwy5Owrgn2a5C2FWU1tGPKY-r_SfCyVwh4J5oz7PGxPz7-A5QVb3SWiB6i0qb5Clg-Rp2D2sp0ReyeG3Y_U4W50e-jYWfX2z00l12-qsKAFEn-Mocz8q1aqvbhTRhaT9aEL_Jjq2Vrdo91DmCxNyYgFF5HbpCq-eAXM7RcbfQDC5bI8gw66luK7urftZLcMSLnleKq90jM9TeDaHjdgUOSc_hwe0WE_7DzH9XlrqkiHU8_qmCY4nCMNoFWVszW24xiJ-QjRI-0DqYkM6VnoloBGRenhmul9AsBbDmlBtnEVRsFJlcmC95Td3A"
+        "src": "https://cdn4.telesco.pe/file/aca5dc19cc.mp4?token=lyrvn2JjVVxriu25Yb4stDAxk-RgXunX0kiO-qVSSVnZHvhuLkJ1Ul5zjjfUfrhdDsk2_Yg0dAZ8HHuzFAQzCU0-gsyiRG5S_Rm170Iqj6icfltaScEywqdgCakVBOZv8O8qF5KqG2a2o79YrnylkA3KoqeLWVlGERAXj0mQ28FtZLv9XR2gzPcTXoK2hpinPxhmnJx5ke-Bw4H6bHvxf2plVtSCI-K1hANmijJJ24ybxsLvqg9PT6eRHuCK8gV6Vss2m7b2Naplz5bpzo3YIGgzlmcsMnc2OqNF6f-3EMoNZ-hCTWytByhluQ_Yt2-7RKVU8Y2SSSU4PMKsmZM_gQ"
       }
     ],
     "views": "67",
@@ -1799,7 +1799,7 @@
       {
         "thumb": "/channel/fc096949534c95d2.webp",
         "duration": "0:08",
-        "src": "https://cdn4.telesco.pe/file/b3af0c2bdb.mp4?token=J1k9YBfzXc8_yd06TPWx_r-LRyDPhTgom3kDmWqHmGJBmYpGEce-nN7Zepyt1oapBMyUDepF4Aq99M6hDnBBor9Nfqh9ww4ndnXrPbVd_epj1ZN9hg-39UA0-jHF1hVzWsRRO4SnaLLNRAlS6n-OGjKeaD2ti3VS_BgeuerBxkOgI7xJLzHq4xQ-Jf_iNry7ylnzkMrO-Kz2JqOZswqHyGTlz-_zPqHmnbQUIu3AeAZiT0L-VExO17ca-5Z5a8P8yFJAUnnNoL7Be6SnVS1GBh7xdSgET_pih68g3Uqgms_UP37OORrhrQYM-HSVTN0iirpmbp4J1SHSVp_kjLakEQ"
+        "src": "https://cdn4.telesco.pe/file/b3af0c2bdb.mp4?token=q7iY8Mheb4TnifqsWt9YiwoVqgT0v6IZ4r7r0fouMblq3_50FvNk392fa8UCqPXLqJya_Orxrnkzy1c0hOnPAoAL5aPRpjXoSfZD_oVfhAVmz4t1h7S1vYfXyo6gJbswGgntADkzMDqgLgAMUBZQqEMf5SuwDWgfPAOYKCfJAly2McGIGg5ar3166L5bgCnGCTwarTq3tTC2endoYFF_V9qZUkT2PUunLOsKDpI-xwiuJ4eMplCvMHvt-puyq1LY5eG8Cpht62mrIQgGGM2NFiDTxq2wUdTDHh8cbUNDMyHP2DVzR462MQXW2fQAljsoAURSUgye5dhoWs4fEWoRpA"
       }
     ],
     "views": "124",
@@ -1927,7 +1927,7 @@
     "id": "755",
     "url": "https://t.me/ux_review/755",
     "date": "2025-07-11T16:06:29+00:00",
-    "html": "<b>Гугл карты на уважаемом телефоне.\n</b>\nВот парадокс, экраны стали больше, а информативность меньше) <tg-spoiler>мне интересно в какое место Яндекс пихнули бы рекламу при таком раскладе…</tg-spoiler><tg-spoiler>😳</tg-spoiler>\n\n<a href=\"?q=%23%D1%85%D0%BE%D1%80%D0%BE%D1%88%D0%BE\" target=\"_blank\" rel=\"noopener noreferrer\">#хорошо</a>",
+    "html": "<b>Гугл карты на уважаемом телефоне.\n</b>\nВот парадокс, экраны стали больше, а информативность меньше) <tg-spoiler>мне интересно в какое место Яндекс пихнули бы рекламу при таком раскладе…</tg-spoiler><tg-spoiler><img class=\"emoji\" src=\"/api/tg-emoji/6032596207946173331\" alt=\"😳\" /></tg-spoiler>\n\n<a href=\"?q=%23%D1%85%D0%BE%D1%80%D0%BE%D1%88%D0%BE\" target=\"_blank\" rel=\"noopener noreferrer\">#хорошо</a>",
     "photos": [],
     "videos": [
       {
@@ -2094,7 +2094,7 @@
       {
         "thumb": "/channel/79d5cefb8ffdda60.webp",
         "duration": "0:11",
-        "src": "https://cdn4.telesco.pe/file/472c0b706a.mp4?token=eWfCYKbYqj_AZpgpDEt0oLZKg2OsbVd1rRG2Q2zQ0v-sHeJ8vm_twSMeD0NHpYYwVKgmN24ndBYbOozPO6FQhDo2zm22FpGkjYCF4hWMHmSoFM0wfwBP8DwDdFbbHFyG3DOm0iGAvjmZblmaR4EzQ-Md_ufPCtIKqUx5PLnl5d_b2h89c2qzX6vb1J4AfQ3uVatqa_PR0wfbXztnKEXPTlmzQfYjb4GiRoH9ZSuBd4eBCvki7-zvnKb2vCzFnC5iOoi2fE3olLb-eXfPOpnc-F9LUr4kipzWKuGrX3fDhMe1bnnJ-pKINBV9guQVr5mznxikXuv6hFtJLn_AdhL-VQ"
+        "src": "https://cdn4.telesco.pe/file/472c0b706a.mp4?token=Yp3Gnsy1Nl-BR1NFp_CAZkSCY1BJtfYInt-TpBA0C5RfW8KMRHJwyFh_tNlq4TXivcW97XeYuh8-ENYjjxC6iMW_4f5hM7nsD1r76lsncrkjqb21B2-MEpQuFM2KjtLjJhrVGdYizevmWqwGow5hRw8OS6ZNou3uECiqkAoy03Tdt7wDVhs-YM03XCPE_eOciuUROoIZV4Rw5KQ6FNf4ILuos1NyVIsw7o2TcMmS2tM8heaxMm5nbfQ0jhY1v4i4DuoqyTMR2jicgx0N_fnmRHIifcMtKt42IRIZbGKmbqvWDdnOMaMO2mLuiEe6E9fxD-SB_Aiu5aIZgkD8MDFMBg"
       }
     ],
     "reply": {
@@ -2135,7 +2135,7 @@
       {
         "thumb": "/channel/7966e4a28daa75d4.webp",
         "duration": "0:58",
-        "src": "https://cdn4.telesco.pe/file/60993e52ee.mp4?token=BvX_qFX6kdcNRlpaB-e1-GSOzUSXADjU-mdDeJ1WDskyiFHGvOgvcJBqYoQnOC0YTB_lCDpOMpWG-STJ2noybd50iC0bRdwqaj_Zt0lkqekJoERHD9ptvGRvaDVj9ylqEWxJMFsegtA8ybpewxMCuU8sck9VfaWiCr2x6mbh6UjFK22YFhyjXH6G7lROc4cU_eXti4nQZt73P8akg5ivywi6_DvLW7lY3Yr74BHbCj7nIyQPN1SHcNFtuAFYFkhzRhFIpZBGf49oQ4nVyfUQaohV8b7nK0FIoZcr4Rv-lmZwdSC4PyiF5t8Jr88eFN38JUYkoGKxRACymR3l3jtWJA"
+        "src": "https://cdn4.telesco.pe/file/60993e52ee.mp4?token=QxptTQ2y5kKYtcOOVHMN6EaTY2RypF14PLjx61fytBRNyf1FegpOFSMWZxrF39zgsDuBIyhnsdBTwq-xKsAFXnRnLrpVLak42NgNHFRp5UqyZ_r8_wnzVo79ScRHjpkSFHCD-4_QBfoD_zkryCJGkUH_sKP6ckG2bT185RTm1d72CXf8sfWY7LSU3lPkN2Q8YyUH234oWWJlW4L9iiwCmMQpwRBD_JI-AlUGrF5m5OE3qEJe6Zk2IhVnrp8o1W-kZunt8vvpIeKdtZLdLKkHMmz6dYhObJKdb8zqRdVmn0SBdwxKilHPvDPCslfvdlI52xXsH8l1eDH5PFSTt9oYkg"
       }
     ],
     "views": "103",
@@ -2179,7 +2179,7 @@
       {
         "thumb": "/channel/a910c5a9eafb9ffc.webp",
         "duration": "0:25",
-        "src": "https://cdn4.telesco.pe/file/a0762113d7.mp4?token=t61JTf43Z0pK_YgYsP6FuiwLYdwgeV8Pqlc4P1JR99GXANTIZGxCzmBPIpR-tlcytNFukIKfqnCqsiBq4ZavMSTdUPE8OKt8S-7fooRr1sGg9A7aYzdhTpQPbqddg6txLhPeKAzW3jxwzHmN2zqN3auM84vSFesXrRbc3luhL4WDoUPxNEEDBJjH9yr-99fak2ThWGxFM7CzBkj6_gbQJnVIcjB0-kIBjX3z1B3keqGyqZz0l30MFQptodpXZIymGJhjbqRnz4WA2DIBi0wV6155SbIKEHJ6vbR06J94q7yl0TY1czAm5oHUVIoPwYz4L-YXDr04mwvigBkHY8ZSjDPahPMye_2xm0ot9XqCDcxNyILvuFPJD7YwenehCMKJU6RIOYFTvNqnUJjFrEmrRf7EKSy39yh79BohsG6A3usmrFVkSjIzZ_gPiavyPfjSX77OiHqp9gDP_0DN4CEZQBTzNXwJwGll9wFuexIlimge_wGrlIYDeMcxX4vGSbGNFpgOPYdFD0CWRdT1Rzm8lfYa_CODfHaDsOMziKg6NK635YJYotO34AXDyld1rq7fVoTIbG4xxk_kUaPfFC7gS4zdO2YiIHM073A50LqY_ZYc8uo9SVyGqXBcXgAml2nlzR-hyy7fNUGjdqa9pCYYAMsv6bx7oefs70iN_CLPe_M"
+        "src": "https://cdn4.telesco.pe/file/a0762113d7.mp4?token=UW2sdw653KPVW7YEN5Ol6UKosuthyNbnnQkoJKE718I_g71BCO1D5u6_sXCZ3B6ZSlgT5kDZnYjdYgxhaNqw5NKWPqziAw5el5EMa-FqfBWofqPk_Q3oegZ-Ap3g21GDVmVa9flJbYQwTd27YxXcu_7r7_isOTZpmn4h95NOB8rGNYGw703H4nV1k0Dlnz4Ayd14pxHwFA_LxdGZp_ThA5XqMwl9OSKctbJuOhSPxS5to83MvhyTROVPYbjBGfqvbBqvDMfbEAV0BZ2XdIst2dE6egP9ui_A3PCo5DvvY88Izq5pbtpfMAAZD0UEkeHYIj7SzxmvSnWhvyGg0lTtyCiFh-r_96I4PNCtsjtaUj37XKpaFSGhKSVrTSirMpzQDWK19KDKyuU0tyJiWr8UrJLWAgFNUBkYjvP2N8vtZN9pd90heHhpIMC51BpH3IF3NSxLhwUpJ4mtE8UhkVizCe-3fiIiAXKPScyIRD5ypheGllH2OE81FBmxApZ1p7T1ZqGydPDkrym8V1Qg6pQo6TV1VsCFe_pXahy81ebckrRr2bx1oY4DX_rLP9NRTGACm72_jGcz52SLH2EjbzBR-LWVrTW0a1LQgA8p5ZxiTCyfMKeI2Nr9-48-AuqOwtyi6KAyAnDagprL-UJQ40_VhdK3J3-uTuLjZgmLMGPv1tE"
       }
     ],
     "views": "145",
@@ -2312,7 +2312,7 @@
     "id": "736",
     "url": "https://t.me/ux_review/736",
     "date": "2025-03-27T06:58:32+00:00",
-    "html": "<b>Современные маркетплейсы.</b>\n\nПрактически все магазины на ВБ, Озоне, Яндексе, Сбере продают товары, которые закупают в Китае.\n\nУ Китая есть <a href=\"https://t.me/ux_review/440\" target=\"_blank\" rel=\"noopener noreferrer\">своя визуальная культура,</a> которая нашему глазу кажется чуждой. Я могу это описать так: перегруженное цветами, шрифтами, жирностью и контрастностью пространство. В их культуре это выглядит колоритно, самобытно, ни на что не похоже, выделяющееся пятно среди всего веб-пространства, это родилось и развилось у них. \n\nПродавцы закупаются в Китае, видят, как это работает у них. И потом просто пытаются повторить у нас.\n\nНаши маркетплейсы это вырвиглазное нечто, дизайнерский ад. Если кричащий ужас на китайских маркетплейсах выглядит нативно, особенно в связке с иероглифами в аккуратной интерфейсной обложке, то у нас это просто сплошной шум. \n\nНаша кириллица в целом заточена под что-то аккуратное. Но каждый продавец считает обязательным сделать «эмоциональный» дизайн своего продукта на витрине. Не учитывая то, что каждый конкурент делает то же самое и уже вся эта эмоциональность перемешивается в шум.\n\nИльяхов:\n<blockquote>«Дизайнерски» оформленные карточки — говнище</blockquote>\n\n<blockquote>Красивая морда с красивыми товарами — всегда конфетно, всегда очень аккуратно, всегда очень приятный пром.дизайн. Это офигенно.</blockquote>\n\n\nВ коменте оставлю метафору в виде красивой квартиры выполненной в стиле «Рашн шоп оф зе Маркетплэйз&#33;»😲\n<a href=\"?q=%23%D0%BF%D0%BB%D0%BE%D1%85%D0%BE\" target=\"_blank\" rel=\"noopener noreferrer\">#плохо</a> <a href=\"?q=%23%D1%86%D0%B8%D1%82%D0%B0%D1%82%D0%B0\" target=\"_blank\" rel=\"noopener noreferrer\">#цитата</a> <a href=\"?q=%23%D1%83%D1%80%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE\" target=\"_blank\" rel=\"noopener noreferrer\">#уродство</a>",
+    "html": "<b>Современные маркетплейсы.</b>\n\nПрактически все магазины на ВБ, Озоне, Яндексе, Сбере продают товары, которые закупают в Китае.\n\nУ Китая есть <a href=\"https://t.me/ux_review/440\" target=\"_blank\" rel=\"noopener noreferrer\">своя визуальная культура,</a> которая нашему глазу кажется чуждой. Я могу это описать так: перегруженное цветами, шрифтами, жирностью и контрастностью пространство. В их культуре это выглядит колоритно, самобытно, ни на что не похоже, выделяющееся пятно среди всего веб-пространства, это родилось и развилось у них. \n\nПродавцы закупаются в Китае, видят, как это работает у них. И потом просто пытаются повторить у нас.\n\nНаши маркетплейсы это вырвиглазное нечто, дизайнерский ад. Если кричащий ужас на китайских маркетплейсах выглядит нативно, особенно в связке с иероглифами в аккуратной интерфейсной обложке, то у нас это просто сплошной шум. \n\nНаша кириллица в целом заточена под что-то аккуратное. Но каждый продавец считает обязательным сделать «эмоциональный» дизайн своего продукта на витрине. Не учитывая то, что каждый конкурент делает то же самое и уже вся эта эмоциональность перемешивается в шум.\n\nИльяхов:\n<blockquote>«Дизайнерски» оформленные карточки — говнище</blockquote>\n\n<blockquote>Красивая морда с красивыми товарами — всегда конфетно, всегда очень аккуратно, всегда очень приятный пром.дизайн. Это офигенно.</blockquote>\n\n\nВ коменте оставлю метафору в виде красивой квартиры выполненной в стиле «Рашн шоп оф зе Маркетплэйз&#33;»<img class=\"emoji\" src=\"/api/tg-emoji/6033035857978461038\" alt=\"😲\" />\n<a href=\"?q=%23%D0%BF%D0%BB%D0%BE%D1%85%D0%BE\" target=\"_blank\" rel=\"noopener noreferrer\">#плохо</a> <a href=\"?q=%23%D1%86%D0%B8%D1%82%D0%B0%D1%82%D0%B0\" target=\"_blank\" rel=\"noopener noreferrer\">#цитата</a> <a href=\"?q=%23%D1%83%D1%80%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE\" target=\"_blank\" rel=\"noopener noreferrer\">#уродство</a>",
     "photos": [
       "/channel/254709f4c8eabc54.webp",
       "/channel/d02728462968e1b5.webp"
@@ -2321,7 +2321,7 @@
       {
         "thumb": "/channel/a647b7995d9ae760.webp",
         "duration": "0:38",
-        "src": "https://cdn4.telesco.pe/file/b355eb9682.mp4?token=H-q-PncDvZfEZ72L5BMKDEuax5PW0x669OL9NwYNXUAzH-ZTk7rCkUvVg67KA0GO18fDlmG95pylAAXfF9YgFmpLWfsdJfh29mUlm1aB1wxUUy7sTyD7I4Fp0lEV1RRNBq1PQlXbJaS4AwICzjJj8Kytl-6CTWrOFPpKoMxtfpCYIBj1blY_MQ1WNn_puxpep-deAKAk1vM_SotbrUvtBZGGbqv3YHz_KOGSZHVeHwvUKfpOxd_0uZuNIgC7cFrfuI8ZgOkz81gZJOPv_XdGNCK_fkE-h0l9oz5zG2pFaYMAQEfARrXTbVxPID_2-OKMuxwX7o14DLoC3TzTQj4zT17VHcI5XJFOqfbrSdDMefUqhQpMW2bmhaalqAKgUCcRKidVsOpDl8vWBxKveUfku9lkvkEGPZk9y29S0YkWvZIh7SmWTUZXTQPPWvK_pqkwH7I6_D6VpTUB9dK_UygWtJgxjMYW1T-6bcIxZbAnV3JMlhU-_P3FerU9A1gG8o0skrQc6fgkvd6oP1iBJhPapKYO_MVKwtb7bby2O2NUO0l_YDY8h68KpUGw171BZutZYmiYzpPP6Q-46hoRMdHerzhvS3AuGB0DauYr35yp7JXxNRvi7F3QMT9tnYu7FUbKOvSAeq55il9-GFRbCMrCxiCFBSvEE23Ncq6NPsQ7r4Q"
+        "src": "https://cdn4.telesco.pe/file/b355eb9682.mp4?token=GkMDK5CGMxqz4fJQ9juSDGGFac8qMatMmZ3B51D30bNiD2dts3zzysjNems6nhXdX1e8-HH-kEG_OctbWLnwuK7AgOGUayAePN5kK1M29UmH0Ot4OW0kQrMvEpEKqskCMlms1Gr_MPLVBQiZ7e-bcxHSspZ7Upxwl1kemlt_7bln_DwD8_Jhc5uQM9Pb2D2ztWEbo_mLoRfRYScQUGyR5fbNowm_nZkahtZynFFOoyISmE3b0lejw_gebYvvdVjcbixegEZ1Kfa6s9-UD9w1MKbNXXDa6x73nXDaWrnsJ6_WU_rGccwjwU8xUliTXAXqcPrBjJRqOj880XK_LW2454qmOS-DQuAXbvnZDTnTHNUqsbKCqMIewQSmqYCJLMAjh28QLbCBQ5ciBjl_7_cVNpmUTannpit1oFGSRxm74COWPKk72-3pLVG5K1BE-uPHK_4vyFkr6NofjeKOoWHHWDX4RjT-pjw3hg86A64xswlIlDSXL2i2ZAwcBz4YvX9pd_suXiVtGB4wh55SmHAB2l6emHiXBqMoc-vplC9ncpxoLWeoMnMJ_hZmIlbVj6cJz_dBpeAfgxohd4p5daYa3l7u9_byQj1cm_YxqA5Gq9OjhhnzsNIrZSv1IQMEABGJRSUPYf3WTSL2ZeKjgvYhAuh2ptf7-lXzxKGgUOnxG_s"
       }
     ],
     "views": "148",
@@ -3014,7 +3014,7 @@
       {
         "thumb": "/channel/cc35d78072c88de2.webp",
         "duration": "0:14",
-        "src": "https://cdn4.telesco.pe/file/dca042974f.mp4?token=ir2TcHaulitV833I5fGlcZF-mYCdIHF9r-ZX6DbQSw_fk9JzXrQ9HEr6tVfEalw9HltK0km8-eexLP_02bywY5a2rJR8NOuAo73gi7NaTJRSveJlrl76RXfD4tmu1c8JhkhxhirLiYCRXZkVYBhMlTOintbiQoWdsjy7NMIDivQMUPSEXtyBLlwanvSv9f8_H_6VbFtQ6StAmCMWsXs655g7dFf4u19rKadS8zg4rFOh0Snj_ssXuiLrV1qborwQZtjLGdvDMBOMx67SsH087uZQjtSuHpDIjZ-3C4bPAEtw2AHzZn-b0lk3hg2Ikfhccplh_ajGMkFrCl-6f8-LCw"
+        "src": "https://cdn4.telesco.pe/file/dca042974f.mp4?token=BsVoWMp1YTuo8myVNLH145hdyTkweDfezgjLVIOdNHr6ATJNnZdvb3wNgkxKyOOadLxQCAdpMyispH4y6yfQyIT_wrogrXUSuncbQqnTl4UJ32VbLLn-1swIF6UN8x_EYJT9wvbQL599Axr3zHwzsDvZAdSxBZ-nNmLFODDRXftCcVEhGSWHjUTympl9LWh6dtHIS89GTRmKERq1IEFIXHa3wXlamUGtf4W3Ickydz42vhGmiVaif-Wic15aEQEo8jcf_IHexmc730RtBF014XtxzoxEBRtJ4_0mL-FI6lYaevMtcsI-11lch8Xx6574R_DmaSpFD2pECgowN1ICzg"
       }
     ],
     "views": "118",
@@ -3604,7 +3604,7 @@
       {
         "thumb": "/channel/fbb67cf82aacd141.webp",
         "duration": "0:01",
-        "src": "https://cdn4.telesco.pe/file/7776d1e7cd.mp4?token=Pk0sjUZ1GhL6Pl3-3YmUx6fP3gFy4WPcmo2YHe4Izoz99tD9a_ifxXGEYR5m6Aj_EoWXX8mSBQePW00xjSVUoF0lx-zkU2FHUxXpgoFL5i54QgynxIuM4QV0vvlI2noPq0hMvs_yNXy_Rc2sQN9Nu_BCoKmOusdD751Pi9Rwfb05rcR2thH80uI-fOwp09JKT3Vp4_HzgcGhDqXpothyAJJdggxEHc2oi5zrdwVBW8xTPkCqNb8P4PggjzE42nYHP_5RcbIJcduKmIpvYNzXQ2JDl2MbU8_qa9jAJnezc9YRBvQXTL5g8g-0sRnPT8ovE5YOGE9NtBdZmQlbgR3vyQ"
+        "src": "https://cdn4.telesco.pe/file/7776d1e7cd.mp4?token=awRD07Dqxaw1Qrt729zAmx9iXoA-2XcT5-6FbciEetepUVkG47WbaEM15ocT8GNbJ-P2jDrmsB-bgECOZtFW6r9tPVcNij1LZn6-T_gN9AJUOfQGdOK21RHr0AFgQf8qDHh4iFF6Q268VQBfs25AZhUJy2zPYASL5XPKC88ClONumn5bYCK3DvQAslwbO0g8dcJ0qkDoiUbRLTkpggDompotHaoknR_LwKTrr4VxmC4Z441dD2kLUaOF9oIcTDRRh2ESIkClY3OLwK1pJX2RpG9AK4MfXbgh9UNs2IHGmYJesB1qB09WI3T_2q_WCdmnHL5XDod-tyrRyHzZsavZww"
       }
     ],
     "reply": {
@@ -3707,32 +3707,32 @@
       {
         "thumb": "/channel/5d0adb2399597f8a.webp",
         "duration": "0:12",
-        "src": "https://cdn4.telesco.pe/file/67fd363423.mp4?token=SS7niHd8v_p3Jrm-me3XOdV0eJQraJfQEiDj7M8D4fseSa321ruBBNdT9ep-o6VSc5n2p3bQzmCaR2J37h4B_KPGrlv_U1hhds0Fe_EGemoYtbDfLI1tjDBQ4OMNMFjckARD9vu9G1imTm4uo2BbWzkCEjladudkL5kAk8WQtDIHIUpX9xqzIgQa6aY-NEKDXlnVZB5l2uynqMgJm2v7OBmgWJwWcDfml-Mlv1QplMoJvcbdaO4ngKqxTkIeYt8-GNptnQNW7q3O5rIcReAfOZPmdXZWJ1vPjEFoPq3EBjfTKlEIg4nTrpcg5q-dkFwER2ozurqgMDBiuiU_9T6dUg"
+        "src": "https://cdn4.telesco.pe/file/67fd363423.mp4?token=MLP8CXqbhMJW5FIIY7iDJwkJq-hXAZjxKGF8gsTt2Ai10mwZ-VgVUkrEIV1R5L3buqGPOXnyQ2rXZfBfIF8PKnQyJwPsidHau49rGvAzyKD1MWk5MQiVaXIdx1cBYVREwPYyOdLMvpHpABeDfObj8QtEtJkcHPqy-sH5ZWGpXTM2H0v67_CWkAQMtOx3m1ZnzbLcrcU9vorSTs0RZAe594ArKRYiJQOUN7zpanR-AtTFpagWE_iq1PUQzNdgoJj_L4wT2nsZkDBpydzyVUlcVnzEuEeSDb1EKzrwRTbF83R0lpbj_uG5mqB-8rs3PiMMbps4i9xRnPRCLVlsOjqpyw"
       },
       {
         "thumb": "/channel/1eee5f536a355270.webp",
         "duration": "0:08",
-        "src": "https://cdn4.telesco.pe/file/deab048300.mp4?token=aawm4GJuJEqY5CQ2VpeyVsOqFL7F9H1Xw5mKZCBlnpE8-kw273vGIE_sYEN1mphj7u6KBj1VInqK9nMwA7FLiiwoErTn1vhmfk1ONVnNCdZE-mq4oIT43aLyMAOyG2QI7rnWEk5GFYTfiwGjseC1W9BXkHivYk2134sWHceOPDIzJSul7VbyfrT9JqRFPZjYPEssejKcYc5_8U2xgpB4z_JM7QwZZm_1dSdYmKxbdpKTUj-kHGE2_rgTCWS8Q2Q5k3RC-HSJrnPi9arqHt1i4OWqoAMDaIor_YwHVftONrw98VhXZ15JkMDAhTknFasNL7eeYRxAcqtGZUR4wSqpBQ"
+        "src": "https://cdn4.telesco.pe/file/deab048300.mp4?token=CChVhmtpMUpO0ifInnQblDiVu-q5nKAboHh9O0dUVDjVjHqQc3mdRXXPvcq2C2VeEbimyiihuN1sZwTkg9axmce3nDbpC5b8-7ajX49bTqHiXEzz77ny_vMN3kyy0mEja1sOHahiib73FM_tqaJHAbUS9NTysSY51g6MZz6REQUaHFVdpgEqsuj3N0TwQJpfqDdnPWQhKzm72EK2xApJSj_BkR177-p3KNP3uUs60dm_GKVpc1cdsrBLszDS0U4OOjzZSO49rU2F5Ac9GuAd-ameHjLEFHzLW-9UulovhMbZSP3550xWn_xMAKfM6wMhdbDfXS54Id1rfqJqSua1QA"
       },
       {
         "thumb": "/channel/6ac14ede0440be53.webp",
         "duration": "0:04",
-        "src": "https://cdn4.telesco.pe/file/bca63996ef.mp4?token=KkMyOudM2F9iLNJUiZQ3QgAXzVLO1MHBCd_02tqckVr1hD--OVWsNei2AdDpbayYBlNQn3sDSHvUpvtZAYRVlQq9HSo6v5g-QlkLsBppZ3LIy2xvfCM1Wv62qY-sNxg0AXWhqObRbYahIFodBRNzhg0FgZflhvQQmqpwPR2lTudiuYTKI9XRyPXYZNS_CZiU5gMYP7z8fYb1vmz-klEOr1C6h-g5LAscKRy2HmOOw52tAdA2VHXZPwmo4JtAW2q80o7IzxcQwrOunV3b85ouI2kSCDGZf38C2_mxov5fFtTtIFA03oivSmu9gqNHhv75EsYso9Nu8_pT7b5ZsDNsUw"
+        "src": "https://cdn4.telesco.pe/file/bca63996ef.mp4?token=TPJ24HfonHMYSUASUe5oMC4TXuFlAua5keAPVUkxpvEtAgt3SlBJYHN5a5-wLg96jMDZwTpCrVvyFIJPTzWjTQ6uEZxi6Kp-ZWcslz0cPVuTQha2mShmP7BsdMb1PG84F4Q3dr4-rYaq7k367X2zNO77Kz9SEwlVuzduqfk3eGxp_waP6kccJomDmz4EW-ziXD7SqaAnJTcKZE1YVBXvBduUd3Dob_fYtAKvgxn7nfA3jeggrtWzRasqrf6r8ys1iS1JxKn-XMuuqAMFdz3QXxu7BHZ1n4_nHV80yRJZcDk4Ik0P7wF5ZFWA5AIqRrv6RUhf1T9M8mHkLG4JGN3yqQ"
       },
       {
         "thumb": "/channel/1aac7e8c958956d7.webp",
         "duration": "0:05",
-        "src": "https://cdn4.telesco.pe/file/ed15725e98.mp4?token=k46Hib7TBocsWcTKWER1tQgZDIrF8fKy2mPdfdN3Y_1svRQrRy76HwIuDYX7O7VbJ7cv5Lzl3Tsf_QJTIfiYgPGLwfQ-FNT-zIV5S7bZjg2w0K7kz9RojqWrUHSYx4kt46EnljDe9vS4Utoy62L6BHCvMDUPM45t2oUkzVuGp3UVflVJ1pX6zbgFdSB5LjxGXqCl48bXaCG-MAWMzVhOxG_wX7oYsfluq2RoOM5ZJx2ltHXi0herbZk7agnZ7fxS8IWRIopNn7uu8Y8U1MSMvSTG6CX7CP0PDlnc_5aqo9wv4hnFpkoKcJNFPS95I-9QSlb6XKgHCXNrEQA5n8FRzw"
+        "src": "https://cdn4.telesco.pe/file/ed15725e98.mp4?token=SJvku7KwJLXLvkyucny-XXfUo2_GGnAfK48R4wv8ff-nU12M6VAySSpXbEaESaEoZN5dWwjB6RTLLsC2iErvqGQOxqdC2HOhgJjzMF4c7L3JUzelwSHGEWGUz82TO-OV4Rj14cTz0aStY58mJKgsyaxtJROuK0IKbiUdwlHQ0__Mq1vwL1qUGNgrlwI0pJ3yQDDQlnCCX12aSF8uv0818eyS27mbvhLNfKsYZjrVwwGxhVVq6VJq6Pn3ocFMn1h70FZ0lUnuPL68tr6D5lvR_22iRoPL-MjcsmnGmBjS4mroiuq0VosV2E1hA2Zmq25C0BS-AumWRfCqsahSKwpVKA"
       },
       {
         "thumb": "/channel/9c111115ff8e3a30.webp",
         "duration": "0:11",
-        "src": "https://cdn4.telesco.pe/file/a252466e90.mp4?token=Bkoa5WHpgOGyWEiEn76fQB6QCMXIqb89Kol8_VnawIF4lFalZEtQkqFek-_hj3snFjcuYwrA5LEAdvgQFyevEKRDEeqMPupxPpNRMlzduCkg3k5vZqWOlrye8m-JAsJOfhFOinLhMRIe4F_-1cGak0HHhGL6wfqjH5k5nkFcrPbaYCCX2Ra17_bcbGsf3DnsIdT9gQiK7eHECez3u1j7cyRqC6G5snjC5WJ_1pdB7ruqW12AxStwxfoheSOmwAp7zwP6Pc7qu3hdTyM6JRcI542PBxqCq_FbT8d5-IPeeQbROqeRS4188Keuh2CAMzsKkpNfniACkb__52KaRFoKSA"
+        "src": "https://cdn4.telesco.pe/file/a252466e90.mp4?token=Q5UpD6kiM5LoOKQRwb1_H8Y9mLcGmRPSAunTBECY2RyRQ1XMCVDsPlW9s3lHJ50gx8js79pfbgNe6aYr3MwAa6CwLJOFHdHfVIJWRGy-OcvYdhO32MyJLQw1C2g0iziV14iAwGqywE6px8lHUxvIqhe7p0N1iO3Q1rDWTZgT3LyTmjJkpFB43PXw92LSyNJwBfWAafmJK7FGlsa1krW4yTaxIPioT7VElP_bvH6QNMWosgoZVe5Wd_LUslWj2mzq5k92zcqALHFRPT5A55oYniD1N-hvddL_ifTUQ-H_63UujIhoT5TmyF8juPcfFlFqlsI1ANIB_a2g5EfNN45V_w"
       },
       {
         "thumb": "/channel/dc0dafa41b864ccd.webp",
         "duration": "0:07",
-        "src": "https://cdn4.telesco.pe/file/b03d3a7454.mp4?token=LDJik0juMl2dCcCN632MptlwqztkDFFHKJXc23Q3-aIMeu3--dMmUEfMW1HIewAk9ydzRc7ETdC51e0_v0bd6DygStIVnC950pWb9AnIR85raErUMBI09h4W8bdzYeArupIRsxFsnhurnonnGVUOi6pTxpv7DRPqtrI0cAFfv4UFT1LwUBRrmWocjC-aw243ORu6LVhlvAsbs2k_ycIxDMmObqSWFUl5HotnlqkICV-y7DD1nko2ZlURwcrevPxzdGCKw-v7ocpFolkXpSn9DKI3c9NTfVxJaObcssaDyeaJjQ4QN492GW7RyXV7KuOpUW_Woy4Nh2ujsiv1bdNadg"
+        "src": "https://cdn4.telesco.pe/file/b03d3a7454.mp4?token=XLzk_PYauyRrBlUFSZU4NWIUTNjjdTLbktGktr_bqgN0X2xYOTmUSjvvvhHGKxC4vHR3HXKogDxsdrG5lRjLTFQWdtTJw_UCN5Y3QlbRNB4IyVZxxWVnD8D7iV7O7YWB9-L7G5xPyh1RJKZCDe6Q8HE6vaNvx0UMB3RHep0b2cq4zOru1_t2FnBnkxEjiKH_u-0D7OuSa_kMQDVmf76-EJvKKNGE3UJO8tEr7QaMWtFGa2q5oxlOGB4e2LSEsI3jWZZvxYMqH2QdfXYLJrmNnIeBjrQq707_7OF3Tex2TWCtaeC0yhLGqUlr01F5fggKLDihlFR_8Klas3fR6gJs6g"
       }
     ],
     "views": "77",
@@ -3798,7 +3798,7 @@
       {
         "thumb": "/channel/bf48f5fe7744d9cd.webp",
         "duration": "0:05",
-        "src": "https://cdn4.telesco.pe/file/e1817c6f2e.mp4?token=qGtETgC2JRjYlTYO_t7RmeUjnJzzQF6qmc1hpMF1jnnEeGfSUqH0qNf_VsubYo4SOmzZ3xeV1iYys-Q99pRFDC09yMTSVPtHu3COE9zA2JkABYQ_L_47XCvbS-c7xZfhwiqzGbUDWT-mKCLDeFJwVd2kMh08dv3Ohos_W7vkbLnohcyBHZEjG_qnLgBSASetEIyq9lqsE8rP9tX-1aMDV2j6lyJ8nkXRx5YlyI3Ea6kdfrBAgUJeekkNR2Zo0ikTbNSQk2G1ulv2KN0l2w8hNg8D5rXzrUBH19mxVwGPk096wQTwD4MXRaacaIeeW-Li3jN7cS-oo4x4w8MUOBqk_Q"
+        "src": "https://cdn4.telesco.pe/file/e1817c6f2e.mp4?token=mworo0nunvasBVky4fk3nZ09ZFfcCERrjiJfX0gzlU0IUKxLbisthFwrAfHS4lvMD-sofsXVqidYS6lFcpq904ICZEYzEILKFs96bkcSeVezAJGGnbd79w49vIOsQAlgXh18qnEcy5rXzCu5FNuXBNGSzMEr5gOA4AfVXPl7j6VXBxCRF9qPSz81vxcgjbpnYVWr3VDp1lPzluDg0YoPVuNdkbFGOcuTwdg82u9qCrtRufNC9bVrU4eHcO6Uka9exCHC0KWzlM05-2d8e1ukucQ545Q3pWEJByxZZHNPv6QglED6sGSp997X4LzUHGAharQzvHZGwFq15Gi_iB6kug"
       }
     ],
     "views": "60",
@@ -3849,7 +3849,7 @@
       {
         "thumb": "/channel/f1bb8ce1903b0bb0.webp",
         "duration": "0:07",
-        "src": "https://cdn4.telesco.pe/file/6de69957c5.mp4?token=NC427Sn8vHhkoqzKU2aw5RhK8jWtH8WFb08FvcWAw7HkMf-hPYnj1WP0oZw7w-GstRomMfy7jDdaA_H1grXlRtrOFK85M3tHBNOp-DvvnZJxJn3QVzQ7edjn6DgeboEreesM3aECqssojuqQcGZnPxLb-kXcLQpSVqh-z_jZEXPY43Pe77Tf1-cKSFVblTZYMWED07J_UFDXk1MY9JzPAVBdiv8TxHU9Ojg9myNN_-v80BSjJhbzaZqng1LX0Z8VyrKI6r39IkWE_6fPBovzZKvlRQWdGl9nwcxTHU_oYydzujGcBC_unenk6anoCl8CEpotEZmD1OmmGEAwwwFK5A"
+        "src": "https://cdn4.telesco.pe/file/6de69957c5.mp4?token=W59tzCohkEAlmx4wb87Xryctg6DnAS9w12YN0kx037HrUb94YA8-g3jxy4M8kHVJjKWN_6JD_cXgJiw0g5YKRZEP9gfKKjclI6EfhavitWWWLdKHwH_vdTpR9wqMwHvMJeU7VqX053biJYo0yAPraWsy7TjtJkZ8-Ch4TkU4W1nX4qm-V7_MPF_3LTPNGQVPes_EB47VjrC0beVmMBDLlm5IzeOdJL2ngspzkD7abaiAyEm8AO8-d8BOtVoEG4gj1d-tpSE0jmh9WMYETnuUPC8_qLqj7ygRe5aRhykVG7WQlfbklj6h4RbNlk2IX_NyEm4yvg_t3SkCZ4DDQVTnRg"
       }
     ],
     "views": "83",
@@ -4017,7 +4017,7 @@
       {
         "thumb": "/channel/b5550daf0eb4f7b5.webp",
         "duration": "0:04",
-        "src": "https://cdn4.telesco.pe/file/1e9572df7d.mp4?token=pGJUYauT2nPDSxyNHHBUflKgZfFrFLI5Q5XXJy3tLvYFnHSHQzp6migk5VymBjTorTLIQMXXxVy9DE7uDuTFXf56FIRwYTCG3WnWzailyBMh3ofwVx5wc1xUnJuSIHc_vBwse2LIBr7zafjb6B_zbIc0CBoQ8qDwhQVSfCXnRFaeNC1aYHQVj3ShOYIdwHhfOcJaJA4Ki2rmMFrycM-JQhoS3sOCwcvFmKka2pgNPWnS0LcCv7sInMEd7aqjeASOrySaFpeJNsgLjaIYahI94c5OazSlI-K9VH42RbWLSJw3upjqXeVesBeGGcVA2W8uHPO56RlKV164jHP637F5rg"
+        "src": "https://cdn4.telesco.pe/file/1e9572df7d.mp4?token=unQoQcHqOSWyA6eyNpqvIhNWA6n2b0Z618rGFjVdyPAbBYb9PYOx2g6B3RhlqCzrt3Xmt6Yc4HhaqFT9XUdC9ypLRZQFb3jpj8FUlfoiRKbN3H8Zv8uXMrXjawakPsgTdH-SEY_3EAnnCSwhnptxp2ByK1T9zNa0j0xKGOnoORpFSHsr-YySghcHRKrl88eBQuOnICqu26rlsmSW7xwJiSroFbts1XvBvzVHp-aKNvvECNXRXrDq9EUf382V-fIcJOmvGY6IwxqiEo5oYlF11UuNznUxhQWTs_Cw6M-2xq50Cktd9cOVlg-36WseLZh4GjfjVtL9nIDk1UB5HUV_Pw"
       }
     ],
     "views": "65",
@@ -4979,13 +4979,13 @@
     "id": "496",
     "url": "https://t.me/ux_review/496",
     "date": "2023-12-20T18:53:30+00:00",
-    "html": "Ещё вдогонку про Location. У ребят очень классное решение по изменению пермишенов в настройках приложения. \n\nПосле того, как они делают запрос на то, что им нужна «геолокация - всегда» они открывают обычные iOS настройки и запускают Picture in Picture видос, где показано как и где нужно выставить правильную настройку геолокации. \n\n<i class=\"emoji\" style=\"background-image:url('https://telegram.org/img/emoji/40/F09F94A5.png')\"><b>🔥</b></i>👍",
+    "html": "Ещё вдогонку про Location. У ребят очень классное решение по изменению пермишенов в настройках приложения. \n\nПосле того, как они делают запрос на то, что им нужна «геолокация - всегда» они открывают обычные iOS настройки и запускают Picture in Picture видос, где показано как и где нужно выставить правильную настройку геолокации. \n\n<i class=\"emoji\" style=\"background-image:url('https://telegram.org/img/emoji/40/F09F94A5.png')\"><b>🔥</b></i><img class=\"emoji\" src=\"/api/tg-emoji/5273794427272305619\" alt=\"👍\" />",
     "photos": [],
     "videos": [
       {
         "thumb": "/channel/bc756b532ffee170.webp",
         "duration": "0:06",
-        "src": "https://cdn4.telesco.pe/file/c701831695.mp4?token=rte1RZ93OMR8SvGD65E9X4Wh1fdIbqr4n8ngXZsl2NWkMfR6r4244sBeOmooEoRQUkh1bIOxbj5vljZavFhI8rzx9bbYyhL4S-_BNuerSoK1eMBjZABIkLPHgl5ufSp90Zjjei5FM9QGaiFbe9XBn_ELbtz37fPIUpfgWExKWiNe-z94KdIyjmin7JBYY2_Y0LWDI_phMbamNH1gWsZyLmTSZcJzKPMzVwE8q1spc1uGClaw57hX9MgutBbQ3FiQqT8O4av21tznTS-LqnuArvvn8HqLE-JELZtV0LFJeub5SdxDpMQdJoAJLWBazzkfyUpL-zE9OdTNvvhE4XfXqA"
+        "src": "https://cdn4.telesco.pe/file/c701831695.mp4?token=CCiP2Fofio9eg0W2mYyErSA1LNTdqSLEtoTXDrfD4d80UeLNngsKmpHenrvCb6r9rIQTjlYZj4GPGu0V9PhiSxbv87KmwWq3PWTNJfIh5VFF1v-5ljBQ2xEhF_UCy9_0eAg9U5nzKwp6G71ahatEWM0dsyANibzy9MHrMFEXJLjo8fdNP4slYIXPkj3AdL8r2awrG0IIF4KxOEmRqWD4EqmS9Lvi-BNJ5Az30CFSD2GNLbBz3uQgQsxtL2xacInkN3RA_jvg7n8Rw7YsiDeg4EKPr2KQ1sqgMjcXaZNBeiR_B2dSRyf21pzrCxO-P6W3Oqd_vRZO26lQGnxLeXO9cg"
       }
     ],
     "forward": {
@@ -5081,32 +5081,32 @@
       {
         "thumb": "/channel/e44d4716273835c8.webp",
         "duration": "0:10",
-        "src": "https://cdn4.telesco.pe/file/a59809ba89.mp4?token=Q0-DML_D6SEyILE_O8o37zCtLy2GNgqcUzRFukBlF07rGPXsunq_Yh9M7vNq4x6LZWv5xtZkjmcuKgyvEA_xQm5SIYspr5Xje_ecnLn-bUH3Xo-allWq0hfKtlTzeJs9ypltoS4SI7gIiLQ5pX-rrkGxF9unPKej97c-PfTQeAJgekrxXil2CmSeGiv-DVeeWF7BJB2_KP4sKC7wylN9ZXwsxtEMHdZqvIhGHtTFs73uNm8Lb96EONlUGXzL4OXahKKlLEafid4acHgcz770fBLmDL8v3Wz66P2ZtGT9XhgfUvF3RPDxx2mFc1L7ZUeV9lut1jTyKJhE6A5Fq4Pdvg"
+        "src": "https://cdn4.telesco.pe/file/a59809ba89.mp4?token=Zb1F6Npf3k1Tap20vjaq7V2ey-Ze-8y1mU-n5MuIjo5uS2tiAy-58WDN51hgK3Rh1PIqfX-R0V_sBSuo7lKS5nopvd7cQ7SKr6TryvhB08YZCrUlZ8UU9gNmRkBFJSYkIjblhDTfXCzkdclSfD5JoxIGflqmsgJTocU65oO7jxl_AJNbKQt348OiOAdJsj98siaSuoFMMTJvAxDsdR-1QfrhD660XZLqLTdD7-4odBoAWU3PvAURE3ghcJwFh8HxdYMRYA6EBm9wHo-U2FuEcP5aBcTrUDRjnCJzCwtD77yO0gomis70Z2awOPEAD1QJGIlhYD1m86eYidRnVB_DpQ"
       },
       {
         "thumb": "/channel/f11286e527975b5d.webp",
         "duration": "0:12",
-        "src": "https://cdn4.telesco.pe/file/b1418b8eb8.mp4?token=NQOcSAwzgs8sqjk-lrM8RftqOPIfmlyaUKu0dSfScNIUBEPQ1hPChO240Yzz8AhA8rViMTMfQDcduIH0151ajcR74T7nqT84Ura9iPAMVJPZE5b_1Bdgg8vUPiGwgAUfkXHtOyDuBN_aeAVL7CeF1C7jbbiWGLplvLjHWAnQfZax3MMmRja656ExkndhvaOptG0wr90qjz26FP4-UsNgjYM00HzNJEvY7DMcw6JNWFIwzbmnO3wGa2djYVio1A9K7GyU-lBV5wkhr6SEaqppUCkTd_DLKzTN0YYX7Fdne4J2D7ViAaI4nLV9hEw3yJ0fe7F-kkKoMMMC43J-ytXCUA"
+        "src": "https://cdn4.telesco.pe/file/b1418b8eb8.mp4?token=oK48Bn59jNm9R39aNIOfQRs5Hlzv5zaO91hWrepJls_5UQ7fTGMZ4Hg0Gkcr-H5_XrPd9t9TV2YMUTN7azHpT4nviZsupx5HkAzq7A7rBdLuAb0gxxfN93kozyb8A5Kw-O5DhYPAEVEcwnUmTaW5bvhQxcL9o-nxbHxQ94qkarZ36-8eEqtCIjKPieyhVSbEkVOvE-HENg_1mv9yJXIVGQoqk8D7FGsCNWNGxKhbwokoZSCUjSody3QO-fH44mnMnqSszwpHhbcpav69FyUc-50bHu_n_3SKszGDkfqhQSgU6-leqMOb5boDdCvpo2QEFk9o-SxTRR9jL7iKJBqi1g"
       },
       {
         "thumb": "/channel/d09c8049265ae0a6.webp",
         "duration": "0:08",
-        "src": "https://cdn4.telesco.pe/file/51a4543b9f.mp4?token=lBOo3FqwzGs1hl5YMfc0aH5U_Xqok8qzKdiJZCDIXr_7rssd_hO29xzLAVAQ6YEGwvxLl9fFdjNYSPSJp4eOzqXSZP5HwMPWbxUEZpRI7XVbqKs4c-h1vDGvhEok-dJ4og7hecm5JLXO8NzC89hxJWr2khZ3Xtq71WXPgh9CL4orqSASicAEgtegBNxLSa5OEGrBexihUniTeb_TNUdIPqxiVvDBcUsrUGIm7t29Hrm-5U6IWR7_HinNUg89FvYRp4jqnaDbjmQdWXUogP55NZeUxyhzGBtGNu2JS5UJJF7crVqg166Jll4EI_z3R16nHMnYSynf_QXmOqGE2-RT4A"
+        "src": "https://cdn4.telesco.pe/file/51a4543b9f.mp4?token=szuA0gNCLGHS9mh8pXioeKUYOfUwgpKXKmu1Agr51cvhnDItt-_mPKuicmkrju12qex7RNz5ZYxqcnB2dM8i1nAvR2GCng5lzH8gJ-Aw1blsgqX_5tZZIWUupv4_QHlaFj0qVMRIDeyWfGK0gkMNfNFjzaw-6Y4gGbhf0uzqbWthRsTrsgbYEVj_paKvAdcBYSMMmJqEjjjeVFPiVDNq7bEqsTMhai9vTzviOvZahI86NEvrEfOnivAwGovjcHZBM-cPGn5pI114q9cvlLf7HxxfCpMXNSdHdits-NZUe9-dOKXUYb5ftpip1MXTmOp0kPJP8281uFtSqfMu6K2wGw"
       },
       {
         "thumb": "/channel/33e08be2a5fff961.webp",
         "duration": "0:07",
-        "src": "https://cdn4.telesco.pe/file/dca993505f.mp4?token=KvEJOBblEdmql-oQ1fWLJCT4nTS2Iu0jMaMDt5RAAvN_L9Rs06S0YZH5f3ydIppyd5s46IXfIYRKcAlFYIXsAGPhtBqWPccNk-_yDKBCiJhMZB_11qztm2GWNo7coOWSDtzKliOMPTRH_0b8SDDfb5hQQ3FVtjnp6v6rRf0nzCusq-dvoq3A-IkKH0w7q7MWr45wlT0G_UtiKgIrSP4NxlP9GzNE0LZAxSIIoi_ELZWRpgKgmztB4pW-WRXbKVcnBEEmrHIJb0IsZTwIgq3t76dR2lMC0bBmTSJ4PuYiq-jNYbE-8K9TVR0TRoCqBIK6r7thn60GaYIhAZ3P_Lo71A"
+        "src": "https://cdn4.telesco.pe/file/dca993505f.mp4?token=l_rALMw3YORdRL9jNGISL2istbiL6q5dsJo-_d6fLbbVvkjw09tc16yaIE-b_GRngTSBf5gBjYemaFN4gOfv5JS0DuRtdPWFy14YgJa4dMm-Vrz7mhYWG_FGPPWWJ1YFC1P6DxnS3SSlmMDKvpdi2LcxYNSbFWWnK1rMHKZoq1wsbtokb6gswKC8aKjeMFmq364ndpXZ-pGKsj8saFIYVc4lqvE4ROCIMh5xO5TUsL-EOSTNTJgu9MdlP35XmtD-fUodCLw7jlbPHujskVg-TSn5H17c0WD6ZqZlzvbzDnmiVRE1tG6-xDoZBOy6a5AWYRZgibjQLIrVOpbqDWUbSw"
       },
       {
         "thumb": "/channel/e38b11aa4b8f66d1.webp",
         "duration": "0:07",
-        "src": "https://cdn4.telesco.pe/file/aa00bb9cd8.mp4?token=Y2lZ0S0qpjTdhpDfqrd3thv4IRtW002HIuKNgNAcJw9WmI8RM4AWm84mMglyajTGeGEK2g6piUhJ6ZArcg6rL0rtqbfYqfOQl95IKTFcdNxZRxSGQoeSSWAxZYhBGnOFf0WwQUpPKZ-iLGxepj2pepXq-fNV63Iv0wSBicWbZYnpnBGQzjqPmjHMfYm_hEMY6-mnjVLfJ57A8Ao2ikdpO55cmlFVbE5Zo3qWnRTAWw-bIjiT8A_bzcgqpF-aB5H_tqMgKtidSHa9zg1PSlg0-CU8akrCoQITopSdK9bahDnLur5g7y2AbChb9n-HbgEN0vrH3EXSyi5vLOaNlwuucA"
+        "src": "https://cdn4.telesco.pe/file/aa00bb9cd8.mp4?token=dcpQgzT3yFXimtzVZAsq55-435Kb0OTmiBpIkXZ2kqohHvCRPbHgB-s1cl35GsPDDo1eRaqmOYUD1QjCQxT3aVqoG58nKsSrmQ55d30gWRI5VzLzspu1vNFDAC_ts11WTermN1j7AT0VcseGcgh_FFcS8S9uPCczhMiuL1Z6u7RV0OrVaA00uhVFgUJFuhB7scOS4SCaXr_Gk2mZvShJYcK8LTQR5WFzStJQScIQtyvEx1wMexAO8nadR3oWZHbJAMns26YHj2NmiLNZ85ZZBFQ38kXurZhMNSPjyjPeIv7j47iJyjTZjxaHNlWBGY2RLADG2wFWMpz9vH3lOr7gfw"
       },
       {
         "thumb": "/channel/4774fceda5fc727b.webp",
         "duration": "0:06",
-        "src": "https://cdn4.telesco.pe/file/5a1c302e77.mp4?token=p00oT4sH7opwTdgATCihb91d1BI5az4KUQsb2Wu4k-b4ahxcCPwTd9E-Gmntkjo4vK_vbn1FiBZkjxr3J1V63ORQihzOR67tzrhH4jXKgeehGAa7HYsIMfYqjUzd6WGObO8tpQuCvpQGZ5JzQHLip96yigbMuP8IbyTifQZ8HnSM7PVMoNam8klUrp7ulweZm4eox9v3g2_yHyHyeIkYNUETzNX_LqTVJykpvHeJxBUHbSD1hdhsP5TTR97-VrwNPUngMmxXH64aqSxmBNZKqiRyvXicDEKs2Mw5vQ6iF7UIhCux11_VySAg6xfXyfwLoTWwl_UeWW7ILT_qCAakQw"
+        "src": "https://cdn4.telesco.pe/file/5a1c302e77.mp4?token=qBA3Wz2BdDIWy5hZfp0h2Abmd-vh0IrejhVZ4L-IUfURcdwpIvzeZ2ScBzunzaU5_dn4JbTDhRDwVfqzRDnaehasJWIrGOpD97LIeJGna4ag7KsafOcsKyhV0X-v3gWeLe-9GeEq4FNHn4QC1y1uOndUoSwkjJ2rUQwsXajKxy_NqWKkoW8m7ppsMzEzOpQZH1SlKQadVohPcbgg2BW8Yo9n5CaItb78Y9ZsvNPzZiJjyPvFwEuNceqKycvr3t9t86otb6kneXuxkX1VSS_Myrub9Ycj2GJWKKasNDbj5z5-K456DBYyMnlHAzX6-fUnnDmcXTWyZp4bX1q_cFkvIA"
       }
     ],
     "forward": {
@@ -5292,7 +5292,7 @@
     "videos": [
       {
         "thumb": "/channel/b575de324decf22e.webp",
-        "src": "https://cdn4.telesco.pe/file/0db4e82c61.mp4?token=DQ2QknfmEKKeWxRqs6RtyYZT3XnE22R6OmLfow_bju_IY4sbKUY2T3R8UQerKV6Ej5MUXdDWhed5UgpAogCmYK1nK9ujY7WxUrmBQZD5YdDqCCZ5m-Rzy4cJ5Kh3SmjIwzh2f40VB4J6KH9Tb9QtxhFe9WAnHZZIFNtH_rjcCWJIB2gwpoma3bg2SMf3WHnay8qd6XkCxGr_vPOTTKvT7KDaLCyz3NH8rWht_AaPSm1M-Rt--szKzv3xhXIaHqZ1K255avVYBsjNq0y3mM4_6IPhfT7mXDv-wVRNifBG4QJg8T0NNBEkaIO1ak5YBbiPwecSZY0zSsCOBY5VL0nYzg"
+        "src": "https://cdn4.telesco.pe/file/0db4e82c61.mp4?token=qowVbMZe3ZD2zAqpV5tKUhsQS9YpO_ONONIb9avcECBLVgic_5x4AP5n94hiURkYMvirTBOwSoz69-ImxHMHFuZGKEwOCgrhEXDHkT5TufXQQvhCdq_F4aACfCAOGzFLa_GI3SdSSzomo6HLIkZhlxhFpY1ehXxMrPV6DSq-mfTk1ynje66IzV9K7GWjyC-Z9oAFgmHfn5KdXsHUEh1SOgf3IoGR2CYI7aTQL5DuRt7gJiYE5rOcImRWX-Thw_9XbWo8TWRHtN1LmbMS4kWPPu5OIddQEO8hKkCEHb2hx8n9iL9-TitMed1O05VjaN6TUs7WM6WtApgGr8LBvjxfOQ"
       }
     ],
     "views": "71",
@@ -5339,7 +5339,7 @@
     "id": "471",
     "url": "https://t.me/ux_review/471",
     "date": "2023-11-22T05:49:00+00:00",
-    "html": "Telegram for VisionOS 😎",
+    "html": "Telegram for VisionOS <img class=\"emoji\" src=\"/api/tg-emoji/5303538132359067679\" alt=\"😎\" />",
     "photos": [],
     "videos": [
       {
@@ -5976,53 +5976,53 @@
     "id": "417",
     "url": "https://t.me/ux_review/417",
     "date": "2023-07-26T05:37:14+00:00",
-    "html": "😭<b>Худший в мире интерфейс&#33;</b>\n\nНа Reddit дизайнеры решили посоревноваться между собой, кто создаст самый худший UI (пользовательский интерфейс). <b>Собрали самые бредовые и гениальные идеи:</b>\n\n<i class=\"emoji\" style=\"background-image:url('https://telegram.org/img/emoji/40/F09F94B8.png')\"><b>🔸</b></i>Введите свой номер телефона\n<i class=\"emoji\" style=\"background-image:url('https://telegram.org/img/emoji/40/F09F94B8.png')\"><b>🔸</b></i>Удаление аккаунта\n<i class=\"emoji\" style=\"background-image:url('https://telegram.org/img/emoji/40/F09F94B8.png')\"><b>🔸</b></i>Ползунок громкости\n<i class=\"emoji\" style=\"background-image:url('https://telegram.org/img/emoji/40/F09F94B8.png')\"><b>🔸</b></i>Вентилятор и кнопка отписаться (выглядит очень полезно&#33;)\n<i class=\"emoji\" style=\"background-image:url('https://telegram.org/img/emoji/40/F09F94B8.png')\"><b>🔸</b></i>QR-пазл\n<i class=\"emoji\" style=\"background-image:url('https://telegram.org/img/emoji/40/F09F94B8.png')\"><b>🔸</b></i>Вентилятор для передвижения курсора\n<i class=\"emoji\" style=\"background-image:url('https://telegram.org/img/emoji/40/F09F94B8.png')\"><b>🔸</b></i>Вероятность 50 процентов\n<i class=\"emoji\" style=\"background-image:url('https://telegram.org/img/emoji/40/F09F94B8.png')\"><b>🔸</b></i>Настоящая тёмная тема&#33;\n<i class=\"emoji\" style=\"background-image:url('https://telegram.org/img/emoji/40/F09F94B8.png')\"><b>🔸</b></i>Идеальный загрузочный экран\n\n<b>Что понравилось больше всего?</b>\n\n<a href=\"https://t.me/droidergram\" target=\"_blank\" rel=\"noopener noreferrer\">@droidergram</a>",
+    "html": "<img class=\"emoji\" src=\"/api/tg-emoji/5416039998904345140\" alt=\"😭\" /><b>Худший в мире интерфейс&#33;</b>\n\nНа Reddit дизайнеры решили посоревноваться между собой, кто создаст самый худший UI (пользовательский интерфейс). <b>Собрали самые бредовые и гениальные идеи:</b>\n\n<i class=\"emoji\" style=\"background-image:url('https://telegram.org/img/emoji/40/F09F94B8.png')\"><b>🔸</b></i>Введите свой номер телефона\n<i class=\"emoji\" style=\"background-image:url('https://telegram.org/img/emoji/40/F09F94B8.png')\"><b>🔸</b></i>Удаление аккаунта\n<i class=\"emoji\" style=\"background-image:url('https://telegram.org/img/emoji/40/F09F94B8.png')\"><b>🔸</b></i>Ползунок громкости\n<i class=\"emoji\" style=\"background-image:url('https://telegram.org/img/emoji/40/F09F94B8.png')\"><b>🔸</b></i>Вентилятор и кнопка отписаться (выглядит очень полезно&#33;)\n<i class=\"emoji\" style=\"background-image:url('https://telegram.org/img/emoji/40/F09F94B8.png')\"><b>🔸</b></i>QR-пазл\n<i class=\"emoji\" style=\"background-image:url('https://telegram.org/img/emoji/40/F09F94B8.png')\"><b>🔸</b></i>Вентилятор для передвижения курсора\n<i class=\"emoji\" style=\"background-image:url('https://telegram.org/img/emoji/40/F09F94B8.png')\"><b>🔸</b></i>Вероятность 50 процентов\n<i class=\"emoji\" style=\"background-image:url('https://telegram.org/img/emoji/40/F09F94B8.png')\"><b>🔸</b></i>Настоящая тёмная тема&#33;\n<i class=\"emoji\" style=\"background-image:url('https://telegram.org/img/emoji/40/F09F94B8.png')\"><b>🔸</b></i>Идеальный загрузочный экран\n\n<b>Что понравилось больше всего?</b>\n\n<a href=\"https://t.me/droidergram\" target=\"_blank\" rel=\"noopener noreferrer\">@droidergram</a>",
     "photos": [],
     "videos": [
       {
         "thumb": "/channel/0be0159003d72e52.webp",
         "duration": "0:35",
-        "src": "https://cdn4.telesco.pe/file/0bf9f19e6c.mp4?token=g7iG3KIMYpIOghC1PiEA8R8-hysWKY7EPY1r_RYl95jegjlpok0o5Of0k4zhMd4xweJDEbr_HI-H38UZV5mM-l2l2LuzPW4RxPKYUP_NotYk1oe_t6aJDox3wJIQAq5V2kcQcoIsvqMUpWpVj9BixhIPEr062oeQPiWwl48VW-RclwCl_SyxENfTkELfM-FGaGwUARcIi3l0J08H5L9aVPJr4u_reUf4Rbg_4jAC_o9kQfeK2_z58nJge2EUvt92uCkktRGh-PYdEXudrrx_6Qxrl2yyKx70ImOxhWn6FILzbbzws_MzafmTHKch5wpQHWkstgjxrF8EPdRM2ihv6Q"
+        "src": "https://cdn4.telesco.pe/file/0bf9f19e6c.mp4?token=fn52NUTNIbOlnMVFgOT6AD1jDHbE1JcUZkIPsuMshR68PDkCrBsb8Jgh96YmX_OZxIloxTOOs0Cx3JHNJrk4EPBCuB7FTv78yFsUg1Xyk7fR5StAQO_VHRykxaJmw9myRxSc8tN725wtx4-Hat4_vMTJ21xb30awUELMei7yMMTzveTvuoiizcXFBkC5rLy2oLKyq65kTUHWfytWpfqYa4r23l7nTg-BSnarQA2Atr9ZpJzZ_hLF5Fr59CDYhXuI7LGvqu_V18q9LqPJ2Ky0TwxFjV7dHgSx4aDsGzZQU3kT8wGnS8JY-RksixC07d-V8AHb_ZkYWWNr2mC9Qy7KTQ"
       },
       {
         "thumb": "/channel/d60a0bf30b70cf5e.webp",
         "duration": "0:19",
-        "src": "https://cdn4.telesco.pe/file/56b923181d.mp4?token=mwHUjcOfiLv-Zu1m7iDdjb51znrrjMEDlofRZJ6-5L3H2UQakxOdRd12K120qSS0u2ns8vwHByYLEq_wgtT-mXjoJ8M2LAiC3JtSPYCmiQEg1ZrM318O43UhObIYktEZ9AKigoniAbWwJFtdOd2_FT7WJaIfb0FNAT0gA-6RiDGalAx9H2vB7g7IDpQeOC_aZ2euY8K43blPD5CAowkReS7vMvtZWjVv_RMBMPAE4yGruNbr281m8JjoG0hBMOzUv_iMX9O-Kf3s9B_7S5zsSBdRmr60KqSd4ZzBLoCVWVNwbcUuQzYIDjFTEBxDvhlN6x2-PsTVuvIibSTq88dFpg"
+        "src": "https://cdn4.telesco.pe/file/56b923181d.mp4?token=qmQyfqAnn9xl_dDHeJ_D_-29y14vNpMEVIFpcJ7tvJ9S_icMV7aybO-vCdM3TgVLE9bTiJne_KfKP7Q7D8RpXMGa1e695WuTet8SfdTZG9TcfCgUWz3J3DSFn6WGxfT43qBs4r7c18Otakw5vs3IoYuixJsoh80is1hzfn6Fn2SW23VeUehofumgcQVorEY6BSCek6NwyTEk60iviqLgg6jTB0vfi_t9q954PQ0n1h0AyhdMXF8JSiWR_oAlEiw4ISTyiEfT9XMzdu-iQ67NpTGnDHV35PxmYycOaxad_HNHJZk90sLFtNmTc07ynJHOsCM9AynYCCioS40Vd307pQ"
       },
       {
         "thumb": "/channel/5f4970f8e9a2a341.webp",
         "duration": "0:57",
-        "src": "https://cdn4.telesco.pe/file/766f445201.mp4?token=VBsTfsnb6S1GYWwzE09noZ6Z8SJ_AWZ2pZWig-k-H1zR3hSqdSwFPkyrfHz2l7FMSbyTaR3pU-s8Ljhpy8dRkp2lSWRTNG3mkefpO49Xzx0mUvtC68Ui75aMUiE_tqJxgCv5ZlThWwLfJ_FG9H6pBGmvZ4squ69r8oM5WNHReYAUgCnrSuf5fQ4uoLFbCGrYgeKeimvUesxltyEYnI6atNgiJven7ellf1qBjtTu-3b4MdwsS4ftQhQacAiXvAIlLwmKdbmGP7TBmAYjG1PAnl_eMF1_gCEPi9bedWoIBaginrL41FQ9ILhvezU9pDcXKeL9lDwaEW4DchjSCHBRJw"
+        "src": "https://cdn4.telesco.pe/file/766f445201.mp4?token=qvLr0NMPggd_Nae9gAdBVdho_kiP1bMf3yll0VHQm-5dgLoURo9azIzkGoKR32H_JWDZPym2pX_j6Wj2TMdsav-9gP_aWx1t2nU7h1pDIELtBMl86Ukwl8oyhpCfWklktCtm2nDxCnZ54erIn8DfNQ8v4X4o2WVtpkECETd0xgEq-NTg5MEnSH96gSt3MGsxstXgnaUtuMHsBOTAJf13X6XxP943NGAGNgm2yoUD1l3854E1jLc8qqRvwTm1YiUXlRD4rLx-sgncdX2kwVMeXT-Oyvbx_i9SW6s-5bWm5ESPqxMuE8rmAIsq2P4sloy4YRgpgYWu-ASGWKMT1ple_Q"
       },
       {
         "thumb": "/channel/7e1df6321bcc6429.webp",
         "duration": "0:16",
-        "src": "https://cdn4.telesco.pe/file/75f080d992.mp4?token=lxg1tcnDjEoqg6TGB2RSBH99KQ0He7f_rNPiNFFXmZx8y6mFx91w76HFEkNozq7_O6RvJxpnTMxN0UPmWYe4m2UxY67_kJRO0SC0eA_MeVN-fMG7YDov4tdIzMZPcPeMdE_GFuM9kFwuGajrGuK_auAuh_Xn92oWjJ95FYVr_hexcNf-LMNuRqSKmiHTgYmMSZYXrrX-SMBtL5j-jFwPdpjYYelFUjC7GJSBYQjplx4oK8rYvuk88aWImF7lJOOydhobdbr5oHPmZKNzwGY5n65-n6Bj7QBxYhJZzfnXMtHe-KaBR8agbwlzeklPI2lTELewK-R2e2IprBG0RjoFzQ"
+        "src": "https://cdn4.telesco.pe/file/75f080d992.mp4?token=EN8CzhoaKQKJ_34VUI1SKGMz5f70lco0HQYQQYDYQoEtHkCbmhncyIQUldAmiNA6KC41BIWAvlRTDuUIjP0KiE_55WNr5U-vapqmFTlrwg5BfEQPN9BL-vPwa6tf7AquslDjCDt1ISwo4Hyd8Xbck6Tx-FPTbDMpS-hTiuWzTJFpEXL-bxkre8tOepN92G7aojOcJC552sGk8Kbx3JzU-O_O4loqQBUoHuhl02_aOvdKesIry7bwUCKe22gybvq_UIRaOt_KOSreCr9SfzD1iJkIhrI1DREFjR5S0JCFIQOTVwdWW0fF8bqTPbdh5YNDpcUSW72OXMSFTKym77yZww"
       },
       {
         "thumb": "/channel/2fb6025919697afb.webp",
         "duration": "0:37",
-        "src": "https://cdn4.telesco.pe/file/5a97ba7755.mp4?token=MuCO_lNSR8K7rwvKSSi03-tfak53wzL_Bgmx3n6W-AERLo9yUaZfwo1mKzgJX9AerSDm6kgsxh1UTmPo3rHc2XOtkcJn21FXEmUQoQiczaaTjFkzIPITqQl8V-atgz6OwMnLX_ktqZ5v8f-wvryDMfujI5P1m3Ysc91Hekmq5JQ5cUCtfIy5EzID-7lCDZGmV9M3u99qZigZ4I5R1oO-5YH4fDcci11Qczxmv4ILlWFSaJekBrUWFJF-J4M6Teuj1vHjUMC7iNLxHqNqb_l6a2AMmHL5yycEiijHgi3JifzIOcGVAxcKTrFyesA73QY39ucgbhIYQNnipS_dgJfUUw"
+        "src": "https://cdn4.telesco.pe/file/5a97ba7755.mp4?token=gt9p21bwve7VlOoU_idaAkRviFK6qVE6b0fC-00X0RgG_M3PGDDv4rO6CPUpHgogDzxbCpmOaICHaKRp46ixlXanan0d5bfZmBXcg5EbkD4iPF3zl3-FNjDiSY2M_ku9_Ia-YtDaqAtbbCRx1ouWCa1O_FrJoi7qDCltahZtaU1g8XcuLverbqJh59N_Ob2hXPYGajx0IVQ9QHkK02wdnbRDp9cijEtk7Q2O2VSp5bkZjcX3gPCj_2iwJ_ejPBHkqsXSttYG3meSDbNMKVkfp5YIKHDzFafhZh5IhTolBXeXUU8Hudl0_yRY21YAd7wjhk3ZDEb9nWSjB9m7fxk2Gg"
       },
       {
         "thumb": "/channel/ba58f42cd0286c42.webp",
         "duration": "0:40",
-        "src": "https://cdn4.telesco.pe/file/d2408900f1.mp4?token=HlxsELXEOeO5mdIgNabMkWgewauyslq9l2avwEpovmGAXEds2iH3Se-HqMXhnYsWfiSO1u14EhW-ZDROtY-Wep8Wj1JfecZ7_TJ5EuWWrrHU9bquJfxL49Dxvyg42jdAvmAK0RF-gQ5rUou2AUV2BGptyLy85B5jUCyuXq51dnD44ovYbN_DNHGNzfLZzgAggR0SU4uabz8RS_ycC1xaybPgx11oleXZ--4hqkelEwOXOzGbL6AHGFwbKaDuxE9eYPoGlFCpyq3kwrtmfVgoXVjSzkA0piH-VloPwg7F4fGof0_vYG1UQCFclXgFWDwKJjWIBLl1NoEdl2oDv5IEPg"
+        "src": "https://cdn4.telesco.pe/file/d2408900f1.mp4?token=T8pkpIKSDNTWdxQF7hZbkhCmRbB1PmKcY9MnIPhtL8io1YwLF0SyUIaWr8Q4NXBwOhoFEE2hbTJ3jLIFzpEYeZy24xJ8vyNNu9AAVJFNilUyboxH_4sQWQKtNTGq0LwE4DmKKEk3Qpr-crqIIJgjYajgAqeK4AAhC2AJ845SS2yzG1BZvEvEXV-obe52d9Y-PxyCOykRSJt2BTK7s708TYhnlcKaGZTe5sCgz4z6us-8QNQyIw2SG3Rg6-G_239J1qfJ0tNfYplT_8c87lbzquLNaP5YICOcKBNC3-VmzJeADfzeFeE5lJkCe4Q0dSVr35zxki1RE5_4cyCZCS0YJg"
       },
       {
         "thumb": "/channel/1d0b6072fa50aeb3.webp",
         "duration": "0:20",
-        "src": "https://cdn4.telesco.pe/file/9132464e69.mp4?token=h7PLpnL8-qOS48qhPp16tMAqpV_gi1JtdlbyNIC7znreCrWclUF-RCAiQp_1iSgORhtQ1p7htaeI2yHiLsONmofDKoG2Q5o04-0Ff-A4ejYAa_JC53BArvYCFcePhcmZPBEwirORHx6mJyv-FkEunakZH6YBWUfrj5p6rg-63679GBHvMkkg-ASKUf2bSLBnWUU-gVxG-V5SDv09H7kaDeqFvGqjuB-Jh5xr2usJnqxPs2Zx14dLyk2C_KdYsxadNeQQARs5-cSP3T4DJBnsAsiJfnGxFVidA3fARnPt3T4OjTqMHft5JgrkRzM5njjIl9Zji3Cwhqwu-eEMY1sezQ"
+        "src": "https://cdn4.telesco.pe/file/9132464e69.mp4?token=MTyygCN6u5Ey5V3SO4hssGJq5iStCtUdyuT7qr0hMidYcnclNhrSbR09k5hlvm6dnP-XNNWlam2_VwuAiXNS4tK3QaDP37ABEFAlxGZMtcCKzQzbooTrtBoLkUMQIaafFppyQ9hqPzRSK2S9GswKe7Slet_slNY5tYEep1PmfoOc3Ew8Z1uVX3n4Wo9_LkNob5VkzNGNoOH39XjmyZPIoN7VcP7cgL703cy70uZrx3aQGiOpEqfJLeJS1QM0WVtM-9ymO2SpfrMDhP3Cl0Fm_mcfzwRSNGGaXk4yAS8Q3YnVc_q6VYiU0jvOGBbwxAILA1AGxp9SzM52GIxXP57CgA"
       },
       {
         "thumb": "/channel/0926e61a0d04f646.webp",
         "duration": "0:10",
-        "src": "https://cdn4.telesco.pe/file/2ee766fb55.mp4?token=aruUrPFUx6zYqGQbEZpIgTQQccY0JwvEFnEk3gM5uCc9VWZFUghQMqwaXs0fRZ_Pcwe7a1VftaKvIilPGOWpC_N43w2xZ56tEacYz6Y9ojnionbJQ5CCfChwOdlEJTzOBp9IhgCSdYoFqORjpK1FJYIOhQu8gOoC_DJLRDZ9kU1OwIbxF4GGA239bDKXGabzjg-hrp-kKH-vvMVFo73JUAJGtcnmQLFHexwdrpGs3rr8-1xqxI27yZbDsFyXa5WQdIva2GHPBiDTvtygJdbccfWbHYgsN7cEWJUeACbl1qOj1stomPtC2u-DUBzOuBdI1jtCaRZdhtPXcozyZQECyw"
+        "src": "https://cdn4.telesco.pe/file/2ee766fb55.mp4?token=ojAwcuCmlveMfIaw5b20FLJIowOBwV_pelZtMKhlAkrwW7iobGjjrURIRokcXuuLo6R4z0rrO0sYC9b-RqG5v16ViKD-37TlhsF6VvL249SLaUl6JKVeHHC2U6HiaWZnGHxNFjIskPsXu-zPH9l9b4La0xjG-xBfyhsyIXPVQkEvNs9VxCX-bnyaP50InzL_MQNZs4UiB0b2El-fUoQl0-WFKgt1KbM5Sch_U5psjJ54VbEh5bwEbrczCkLn_ObB_cv5I294a_QLK9Z7XA0OleonmPf51uvBV2lvzRistmY43oEcs5X0HVwRb714DeL8Wze6rfy5Akshz-dku7-z5g"
       },
       {
         "thumb": "/channel/84b7665112a50413.webp",
         "duration": "0:40",
-        "src": "https://cdn4.telesco.pe/file/28d8dca2b0.mp4?token=ABN28C2FgqZc7bbP9rcVaF8KMvwRgWowtwwm7IEOk2iaqgCj0lB22UmODRxfSIohPr_beQNERMgXE0LhZj6SYY-gwjwFdsjh0Zq382j78jXchYqS5BxcNeuUS4D1i5XXB9s1yr-qLtWgTArHdzqFevUrElNDGmyfHCuHUsa2Q-QIq-ZI0DUgSI3WFqcJs459Pb969yMiSLBaHH7nHNyICo9SNEjsF6VlxEmEDaCXGu8c93xfL7cQIwHi4djsat2MhbTtJ8YKFkNh5ZyMtqY6oH528RfZsED3pSe4LZZmMSYG-kgsznfhi3T4bi54QBybI1BF-4ol5eoozkynYUwjpg"
+        "src": "https://cdn4.telesco.pe/file/28d8dca2b0.mp4?token=b2JQupLwpHpDx67qvBrZVqC7JiCftwqhMUHYMmjK6LnOpuU53pyoKbOJgT_YFgj45KG4oDkL0D6v6UZQp1YUDfxcQiC3nU1eCw1sj4dUokU2B_bAwW17wPNj-gWNFBAZOYbsY43I3C_eRhniK7R4n7wEEkqk7HgvwoZIVJLsdVmUHplUUbEuokZNdAHPlSpQAKbJhRuKAFU5NyUL_1d3xMeXvQBsrvnmRfkMg-NoYgBT1B99H9G2x766w22dqenP7lmxwvDt3aI8CK2BH3HycceQXS9R2T95ewqi13603MDpERdzZB6ajWbdrH1HSfFXSq0ZrODuMetfea1CcKEAKQ"
       }
     ],
     "forward": {
@@ -6146,7 +6146,7 @@
       {
         "thumb": "/channel/2cb124c0b3c38f98.webp",
         "duration": "0:27",
-        "src": "https://cdn4.telesco.pe/file/9684ef7685.mp4?token=SsFxPNow8qCvtsqWpqcu69UfTUQu6jU3BxH4uQCGgP7rxbOIEmCOJUHIXDrGf_WFyy7zZuOtiTW27jVDpZcLYTHl-6mO1ofzg6eNs57nxFsM_JObRxMUVKrMdmbfiYZhAgxza7eZnXzr8rekmvLbrGi9YGWIlVvp1ZxFbKsoHs5fHyJQ8hewMnm8WG1cV-eEDrHustmMlRI5OWYaCCPpNK3B8egVETrRiAD33W59YbRb66WInlOL1mGltItNhi4SpkJgdvxR_OhY9gOXg9tooP6SJO8bjVSMPEU_pHHbyh6Iiv4cTZg-ZQlp1HyG5O-vSGeuv2WwhAs3LtxbrXh3ObeKQpKH5XrVrOh5kldLnhATn0DlckW5J6fT9GZNazrYy8sip863e6ed-EbYGumTB9fqiJ4CUAyHT2JLHCPTOICvImfW4jebMg6Oxx_UXcJuomCJ930XLF5RfAqOiHXdO5CAaKc6BUG8LcvNXa4ZKgYeS94IAGjljIhH2sqv2KA4FChTdoLFZFpV1aKxrbG_hA5RVQxrg3G9Ns6kB3erEn-NX1Qz7PNMP8d1GQIpRxWeFraz9RJuGyagrdjUsy_Aq-56jDB3E7uUH0icamuZUsReWwcGOGQRWXK-s7GpCR_7sTsP7rO8-0g0UKW5nolFVgk0ZdPZseYqqM1Wp4AVYWU"
+        "src": "https://cdn4.telesco.pe/file/9684ef7685.mp4?token=WLhevVGgkbSi0T54Webq7oIfr9FL9abS7dhwsfcWbZS-U04tLu8fF8zB7RJ6Bj_jQvsvVHfKuWuU1j-ml5M8kGhdYZ6PMz5d7EUIsvLW-RNW5BtC-8W29FoJvpsS-p-fw24vKqKEIuQUGjkpLqH3CJNqftpDXBFVaqgpTTK0EIK2FQUjY-frQ_AMqx40ZcdmCBkyiJN8F_AtmxN7MYDHUNuNld00oZyzgxfAkNMldF0vsMtc45H5vmoVkB5y1SPqHx4Jz0LUz4pcP_XjwtopjJf4c9a8T1tGXX_jYjZwOUXGlMo6z3D2EN3GzSu_sWZ70w_VsXoQjdnCFPXIk38nRpk_7oe7aUCl1hTwMKXrM06mM3Sp4fVfflEz5Bj79w4DEZyvcBrJn2WqrgOHK1tVbrewPzkuDyA1GIrmr5Vw-QDjxx7wtGTY2Q-Fugn0rEDu5hgX1m_T3q7tOFkO39cxjfrQksTpcVLjwETeneIid-Uzftbc91jOJa0KOMJKdh-zuVMTRBvp26BPbhmejj2EXf81cyBsZHDpYKyYsvROlF1wLYM--8RsqyCCr8YVcl525h5td4Re6y05I9lscmfa5uZt0GQT-1zNCPwGHpFaRZW5MIz9D8e0yqL0EbNi8Apd5NUKVALsr0F65nD7OiJqWwsw7dBbd9p3EHm1S0eynBU"
       }
     ],
     "views": "123",
@@ -6168,7 +6168,7 @@
       {
         "thumb": "/channel/614a396311e80499.webp",
         "duration": "0:12",
-        "src": "https://cdn4.telesco.pe/file/9a32eb6349.mp4?token=p6ilbY2J5F4eM3T31WoOEV8jgvnPfPB2B-Sh2ce4HjnP6TuX9azO50braTptvZfPJLC9Zn5Mxhm846Cp5p24-0Sz_oDnnUJMvQLAsevFy75A_492PL0nYzYGY5fbSRWsbEhcI4YsmfkwnVqnSnbjd3XY0dNTsLx9SFIfUXRC6MvRCau2yGNE8Nd6yTKgk7ICzcJKYHDOFog43ebeBdSc-ixVRXqXy7yGNzhTDiMlV0ANlkX7qmG8xpEnR14Oq5MqpFij1qId1MZ5wORCQeuZMDUXztoPeFzrCfU4VygYES4qBaQGSSyCBTMnTUTS7tmtXba2LQYoDP8skeJb_zrUvg"
+        "src": "https://cdn4.telesco.pe/file/9a32eb6349.mp4?token=YpP8fEz6nP7J0TnYRllgo0uYBUPhF7_4eUq5hympKcbolwq41CxG3pkQ98CLy69p3F7ZXZfx3IiMkaLp_7g8XHkdNuvs-WRKESdMUuGAt0LA8UM_ec9PHBFOfst0ylBPWRHC5cU2ZJM24154fsi4NZ1QGeNrUbJUjGT3xZgHAKRdcIOwWzCmUeguhfMuE0vWMBwRDbTHURAMyXeJqOpPk463lURF-aCVFIMilrMRpSsReQCd3cQTafmybrnbxBpG_xmNglXAzoyaRCJNBQ6wp5Q_VFdqgxm1d8sO5fHZC0bVwJtkVL5nmNYjcnUm2F3xjYg2C1jO_FNsUVqpGJ-U_g"
       }
     ],
     "views": "136",
@@ -6475,7 +6475,7 @@
       {
         "thumb": "/channel/e7e2cf1e0d7783c0.webp",
         "duration": "0:19",
-        "src": "https://cdn4.telesco.pe/file/a4bd162760.mp4?token=sXVHq9exbJH57pjR5Kpfh-Bn4ZlIZcj0umIDfKmXjRzso6Ig0q6U33Bn9cQG7hntwrs3onULSQDDGgc5WmjlgPo8zSTMNmKgRptSzB7XoFlM77ep8-WtQwtqNGBw4WAeevd4ewLA196KB0d_3HbCMemVcga8MNk5eBWGgHpmqI1mZVWExc9Dw-jZPIzKKYuYyZubo4bgCGRAZzoPuMmwK52udVMypqqdq8u-UaXcs9d4G188BmWUjPrRr8bK3A-o7ov53pF1jjvFC_Xzxs9DfPZPzW5ab3wlVvokv-l9j6dmnWZyXSIJLUy8W2_GnHyy-QuR5aXCHkB1zYMnU3qrFA"
+        "src": "https://cdn4.telesco.pe/file/a4bd162760.mp4?token=J_xDmznvdjExB8TKfyQlMaVPHj_ttmd_sC0fSnjzlFqFoW327rBXHdi2f2MypNKq5yAE3arTL_zzNtgdwTzRETZn4HpnDrAJnzQwxvlBXo0KSsLPq46_KWBijiDWkhhizGbmFer5PZMY1QakgQ9EPNeaf-zW6qgBD1Ud8QxKOVnLGJjVF8GuB7gPzldBjuwM00jlOXfqflGflrRl0oE2CDvzlDr173tEm5tBcTy2W4bOhfsZMfChETqTF7E3rxe4rIaICaRJAWLrOVhCI3Repb-Em9cG-N2lM4W-l0XfPUNoS1YBFciNTIHBaDpLtwpZsGH4nFzfb_fggpeJCk3djw"
       }
     ],
     "views": "104",
@@ -6519,7 +6519,7 @@
       {
         "thumb": "/channel/3ca117eebb1c8ff6.webp",
         "duration": "0:41",
-        "src": "https://cdn4.telesco.pe/file/17b1939b05.mp4?token=Q0vq9B55alYC7A35mAhLBEjLgfe5g3eQrSgQvsn_cxKzU2FrLM29Qd1AB1N9ywjF4Kk4V7_MZ0ai-2UQBJxnP0Yj7lD3Uel-0PZ9fiT3kk1cP5Px0iFUpuV4F2U3czBYF1uK6V_OFm2KicIWPX1C7YJhglF_9lnzwntI3I1ejMue95PcUpt1VxUcobsS-c2J19bIMs7YIl0Qhsw4SQRQEsdE85_BwlyaFkDLjFKlsfMTOdDIHZPqKuTxG7hTiIT5frlG7QUeiFMucyG1iwtLvEViJnIAFUNmNVToqeZYrLeLV8N61qVVtknZgtERLj3ChoCNDzssM4wsG3DlXGe1g2O-R5nj9w-iv1zLBemuc4luOnygjAuBI211xyUm9et8QWpT4h3a5m23p2oY__oPeXB5R3DWgVlN-UcqxEAdkvzottyxEQ0Z8ZRsN59-DXjhtfczd-SrQelrCAFTIHhDfklXwOvOJzkQfjaDLoLGP6Q7Q0YfNReIwtrem2tz1_N4om5sIzyPw2BtwzRV3PsZeuL-lwDNU9ZD9R9HJJ4UCzJi11nVGM9CV4ciRhNycWJDvGHA4LVi1ycLwAXa8ujLufGpXN46MbE-8t62iUY0074jFvxpwQ7fIgnXDCK6ncVaZZKQQMlD5wOyospeaW925R7dVmlDC7EVeFZmqMtuOWU"
+        "src": "https://cdn4.telesco.pe/file/17b1939b05.mp4?token=Q0vq9B55alYC7A35mAhLBEjLgfe5g3eQrSgQvsn_cxKzU2FrLM29Qd1AB1N9ywjF4Kk4V7_MZ0ai-2UQBJxnP0Yj7lD3Uel-0PZ9fiT3kk1cP5Px0iFUpuV4F2U3czBYF1uK6V_OFm2KicIWPX1C7YJhglF_9lnzwntI3I1ejMue95PcUpt1VxUcobsS-c2J19bIMs7YIl0Qhsw4SQRQEsdE85_BwlyaFkDLjFKlsfMTOdDIHZPqKuTxG7hTiIT5frlG7QUeiFMucyG1iwtLvEViJnIAFUNmNVToqeZYrLeLV8N61qVVtknZgtERLj3ChoCNDzssM4wsG3DlXGe1gxFIXAad2IvLyJ1BHi_qKNp6rfV28BYS3gSRlxpTSLx_neviyGg1eL2F6-z8Se6ZUn4uKjlMXKH7XD1Vm5yodUiCpztrklxbJ4Ez_834EDS-WEKe7e10fAM-JvL6pAteG8gPaW4eKw3YmgzmSCVVthB4HGjJoWniujsmmRFuFs9lzzCv9oE1TTAqlBzLc6SXSfha6UkUXXRDqOwbrBwe6hVRCWkoW5GGH-PiSWyB6I4wcMtxTgjQkfrC-krX6bUPJCgxlQjaqbDfDk2t_b1gTffKrsYJN8tcpf8pNzfGkWdLN4LJxkpUwRsA-SzbvtsgUfHfFAADLr08t6OtSSn4Bv4"
       }
     ],
     "views": "137",
@@ -6829,7 +6829,7 @@
       {
         "thumb": "/channel/64f6e26cdaab7f16.webp",
         "duration": "0:21",
-        "src": "https://cdn4.telesco.pe/file/317208de12.mp4?token=ZyUJOz5Jjhqml-Z9_N7TH_NFYBjMX3LVsg6-0VLiWHKwezNDfcHxXY_uIB4Y-lLVd03HMyxaP8f7l9ev6khAsxNIqTHwAtqY_kuBJjv_59MkmDXn9zcdi7TxJomzYmuwkGJyNA1q8XcevzvUsOoXvVGL4TE_7ih1Nal2YitZKHSf5o11povSKMybmW27qGVRYEEqBOjh1VLa4r3i8H2DXMNHi4u2QlijlGWDkaKtJTIf7mjeaItuWPX0uJI0ktanfU0T5KYwkX_UKWo0pLD7uegOOGskMCf14bLMVhf7qin73CvogeGniLMg3eGKnXdatlg-VyPr0YAuxg79Gdm-Mg"
+        "src": "https://cdn4.telesco.pe/file/317208de12.mp4?token=nV7bIVBEbeITiwXK5ZoztOYsXI4rXxeKeGQopjwMOJPw3GpHKPOk3ESD5YmBMIsZs8BbLW4WHmOWjrOLdfy0EiAH27oM5x3vNN4d4zWQH0qtLhpm8HSSRT5z3S9wbhe6NYpG2QQuBO_5U9xM6rL6NNIdDUVJombAOnFnjlHogDCSseqmuPD_qraM7S7o9-IOwNbAxIqkelE9y53LazrGBB3PbJHiJXU3fikUOdQZXi127DRPhr0_CvYFqAAF0u2Ln9kH2Gz6K2VTTJhfu15g13Mi4f5rD7NO4JLNKfogES0IFBup5VHBLzcQCphSgMexC-Md7raBwygm4I1Xd380sg"
       }
     ],
     "views": "104",
@@ -6931,7 +6931,7 @@
     "videos": [
       {
         "thumb": "/channel/74e92cb2b463f141.webp",
-        "src": "https://cdn4.telesco.pe/file/d7b57ef4c0.mp4?token=Fqd9rZJwbFb1zCdPgqv3sDZFbQZuU-uR3TWceoB_pJC2hS_1NQDQuwfR7DyJAO8YKBmjRvHWHx3wJ2G584zbrVdlAMxt5G7u8FYQvNuJfpXjGd9ZOt7pt-Qmb2uS1nysItBM-ojEjt-vMqdXZ7dY-zosrXC1Abd1guR2VccE5-9XCz5S6WPvJgevi3c7JmsWWHFCb96JfseMV-pGVAUYwNIJE57UNqg68RZxCukDz3H7ZYpY_cTIbKb0imGbOUyYzNf3oksIXJAl87HRk2xHi5m_13qeAwP_k-HnckWG28eK7b-rXtsEQWnrUsp7uMaN5UDPHe01vwhRczZ8YL1K9g"
+        "src": "https://cdn4.telesco.pe/file/d7b57ef4c0.mp4?token=iVx2eJToe1jBJ7NKfdLUvRLUUUgyibrLF6Us8n-0Z5v-n4oN2joOZuNmrPU8zvCAT5Cw2w9PII8O46rKXCbTZwsGe7jl7XS3CbiZ4XKIiHyVDeNQ_LzMxWl8k5XqbJ2FCGZ8pKpBClPBfg1Zs6kRRLNZwz0TIQ3AKORm3RrePG1u7eMrVX1CP6ZYE0l8hOo3J1C7o8vFajve86We8InM0YW3TdOfj04F-LCocKxXYOUWIoOPg0e7XjGp3ZeTaJWU5fSrtS9jPIns2ZFmCZYqcZs9z_lw4Clmg2FTwnvikJK5akMUTy18NmXDK81Lag0VAmFeDQXFuKss_fz5B0mbOA"
       }
     ],
     "reply": {
@@ -7468,7 +7468,7 @@
       {
         "thumb": "/channel/4ae5ed12bb4ec443.webp",
         "duration": "1:23",
-        "src": "https://cdn4.telesco.pe/file/5c9deaffae.mp4?token=ez4esGl2X3k9UeyR09z1xjPY3196DlZijaDkBue6MaJ8UOeJwFKR9YJ_yPFpDHeIgj_2o4p7LB0zZbYm8PE68u83YHgom16UClZPYHMXrRPo1PDVd8CeJRoOPdM4laY8NAVmCZbrlcL1VJL6YYmOQ3L01eToaJx6QJjPRp-0vs6KZoZP6jG-w3oqzJqXhlk46Hx8oE18FwC2LQyYuBC5Q65mfB5YfJz38DOiTNLGFLIvXAdoJeZcxJgMr74PwOMCA_Gwk-Tkq6h6tGQxOZkLr0GcUhPYMRyzLMODpYdIJ1vYpIn9s6B9qTApHo149I6_ZgNBvdqO-wtoHMgQgjyJFKPPot-lES3axfR3qPDdL8nSr3oqlP8_ZTbANX_mMYloqi8xRF7-oF1jfA5NmRm_O5mg0_9pOs4uwYX0DdPVkVX1gh3bK6sWyHowyGM25lVIg3fdZy6uhbieISmGSS-oLyM0oKydIWCDfAmVZNMiEveLIZ0V9WdNGH_r4ckVEox6ta-u457FtBjrTxjZoUA450NQLXvVOO4kEZeaBRuzaR6Ja_3BrqQ_BBknNP-g8ql5v7ijseJs88Fi91Z_B9GB2dWaMaigQXGq3RUVshJHYNBEBNlhER_Vv78lZvk4Cd_sK-j5U-IyPYq5niAkI5W8AOv27jA0SlhXfqP5SbG97KI"
+        "src": "https://cdn4.telesco.pe/file/5c9deaffae.mp4?token=DVabr65MTToVfE-O5S2FNz_hOT2UDSq0b0FzzHssQJ7_O-A26DcXoZ8hq8ZGMHXbbmsi-gSP6zZbUsQSL0D6p8jmv9FP6Hx_mW5C9rTKoeHCU40vtGB7A3dkAwzWbVtV5ehq6HaH00PieDe10mbf-wo9PkoDmgyZ3Ba-5Hwz02sX6S-3ClfNO8pZSXJXrY0l1KEDMRZHEPHBCzOzd-7rMVPm1K_A71HJdtzarsHEggTn37gHDwThTzryfMk0ltt-O_WIqpddi4jFzH7RE7t1N-OL2v_GY8TNtVm2SoXwvjWuc4seaDx9k0l64H9MKt8dfPTyAff8pX3bOmtMqjcSKbz4nWSReHBLf0gBg2rYf7_zjxplzzjCS-kUnSQyRFgwBpbfGR4FAVBflggDMVFj2aADM6u1RjugsQ-Ole9AA2feq5vgwgczl0RbIP5HyVrUYzAffSyncdmmyEHis6pagT69fVex2wtH01QSYk-LHmXXFbE6oA1X6YF6c6ju5rMbLLSYs1i5iMcYRSqusmaLtKhGWQ1pRQDigqrUSfH_Xn43aVIqKMZZneTTEZnwmVrNw9BkSKAymokWyAovhRjBzWE_BIXAblUJOUKW_XxSWl0kaou0dwzRmzdzeL8hauMGb3AHcZOlKyVsDj13zsO0Gh9Rspp_QOLvH7FDFI6rwCw"
       }
     ],
     "forward": {
@@ -7494,7 +7494,7 @@
       {
         "thumb": "/channel/b1cab9b42f089300.webp",
         "duration": "0:07",
-        "src": "https://cdn4.telesco.pe/file/891a964bc5.mp4?token=D0p2NMLeqPPuF2Pj9xPTgQmxykZT3o5lSyyi8yjz86VnW6mVR5LpfubOjXG7tm2g73Go4yn2mQ9HtqgQltVRS2mctt29-u75rK9Dn2btpS4LpvZPR_vwQWP8kl7kD8Ze1JZcv5ZWQM0rgyVUlPIm32wQ0sDA-q7Bs8QEh5BEVOIA28Mv-bstDC4s9iuxFY3SOuZs36J-Mgi0_mxyHBGnVlE7d3qtQCqRU5caPJuhIoTlSqrigO9MtEwtuRtRCSEWJL7_nic7xxW2GeSGWhzr49sQ7rOGhKLQVC6fbOeEFxK_qNL5ND52FK86M4Dwaj9g0cDuYT87i1biSI7jPmTMXg"
+        "src": "https://cdn4.telesco.pe/file/891a964bc5.mp4?token=KYV4wxiz0NQgszi-lU17QU_9yxEjXKIwKFSdVbj2Xi-3atEenLtFLPzzRzkb9zbCSlZ9tBc4BrRZyUYBTPiAg1m3IDiPBjbMxwc-6SbvOeoeb7q_tEpQeCQ_d6yPBzKGyh0ZtVHmPGSDksRsqQDkE4nWnqjaUAt7nwZ0hir8drCU8c1ReX__PEE3YRIC45jzuW2tX3yzb_XkcoA1USvk6kKuk34Gf31Qj8BiC4UVeH4OK3FiXnVm14CtW_7kdbshHWb6519Phmi4z21xn5GRRca0_pAGHA-Y56Urxr5piP0dHzxKdWTq21LlwlQWnVDVUluluMEGCESPXdLOcbzxEA"
       }
     ],
     "views": "97",
@@ -7555,7 +7555,7 @@
       {
         "thumb": "/channel/271aa684e560d5ca.webp",
         "duration": "0:07",
-        "src": "https://cdn4.telesco.pe/file/4c40976d60.mp4?token=rdpQ1BHMyvczVVIsXeI_yLEyHQw0PYigOJfbSMqY7AddknGz-c-BswiTUC1r5n8L_ydOZGjI1q49EX33MQqAc9ahWwDbTeORr97Xs4_DGHOWij1ZwNpA3rweSgxiEXb1UhVio-wC_d44oCd2b-dnKupvDjxp1rEyfMByWFIgDzwOFnzGdDaDvB-tDMR4yu6PQ3NyM6jFZZtNRwWK_reAlgOZkQX_HMMC-nyrbI3bSzCLG9QwZg7RP9Y6nxSGHXtWQynedZ5vgMR73UMXDxbxFhVjOe3wRF2Iiai_jdw2bWQSjFwG0PzFzYeAw1Ba_KJ_5I6VsHq8NTshTaLxMBe5DQ"
+        "src": "https://cdn4.telesco.pe/file/4c40976d60.mp4?token=T9UfFQBMf9ITTz5F0oprYOZlaPsEkt5ZM-918T3llg08lj7RbmouMU84_VF_ufHWICKDE41mrTuZoxt1_KoT2JADCuShLW5IGLA3UMRAH5GsDzxsIi02S-3CbePhh4TzifIqir6XUeKA-HaUStSXSwQNf6Zg9gQLcwDA-of-i2EDD1yzh04fTXIVyZeRPUMekB3aVEuiRyxuiGfuRdNShtx7XH2tZXlccjjzlFavy1_x2aCLyUaKvk-qdVC1_Lwx74aCz6iX-Kc3MFzaIe5a093ScvOTts5xLFdqWTbVL-pDK4IqEPS9pqaVdjcDndhzR2GTWdFeM7KRMw9HkjHluQ"
       }
     ],
     "forward": {
@@ -7751,7 +7751,7 @@
       {
         "thumb": "/channel/4e3aca1133cf2d66.webp",
         "duration": "0:05",
-        "src": "https://cdn4.telesco.pe/file/7d5177aaf2.mp4?token=BaRX4sWxpl8I68Y2DItdlGbCqofPTBrel3H2_Z_ceUWd1YWdsV15ttN5JeNVlfY5ec85bB_D3btuJ9yTImKBdarH73LUJrdH56YKxRfZHo38b_PBOOllorXnpeLpWvB1xhV6E9cmstiv0XHUWMmIcH-mZGqgtFc5AmA1rtXtEqj96nkKZKlvE_Q_w5GnIFIQ7yGlUefW0J8rsKRGofxm5SdgebNRZkuEAgIvPgxeNB9gt74Gnk2BATT4uXsieILOwEPhQLrDvUnpSYR8iMDEkllH3eKaxC_Igsa-auccan91LgbfUaipqJMkj3nP4Ozr1QYFSmlCS-ljsEqzqjUZNA"
+        "src": "https://cdn4.telesco.pe/file/7d5177aaf2.mp4?token=U2--F7BwpWl0_t4w1UIbVWk4RGwwuqqKduB8YcE_8XtOJLXEIhmLlMtgqGoL2zU-V4B57aFjVNtm8ySABMYfAa-ft4GJwwUHtEvBoW0S987x1bzclyKjj32UkgDBJQBJxp6u0CF_6e1JScwOUayebURtbcZnzADKG-sYUTwS5GyqZQZbDhHkL4UqwKBNr9DP_qzO010Fpb1-8FhTxKBUOU0iVAFP1qLgZ8JI09aiFY7sP1khhDHMKO7s_VkQtEwWAghAz4WHLfsWVaa3Cm9CZCeSLKyd_waf57tF1WRY8M0nu1sd-EFZfLHBFIECXa-yLVuZPKrXT-3IpofN6Lno5w"
       }
     ],
     "reply": {
@@ -7780,7 +7780,7 @@
       {
         "thumb": "/channel/e0e073fecd24f1b5.webp",
         "duration": "0:12",
-        "src": "https://cdn4.telesco.pe/file/dc26107915.mp4?token=Rlk7jgTixh9EigBLNs1iXXl9FpwqCvgaQarKVMS00RuFQ9MHIcw1et73OTUb3MUq4ZzhDGygkZzlG_WjGtxdzqAomqmjJW5YXwvwI8E2bbiNckPpSXKInfzvhbQWnC2QnOInVFonAUCISsRzs8Igcm_vRyKNE1xIxuAjvUGhIyX3sMPHMnTpA0IPCiOygAkXrrumSwKs-oSFppjdIOzcA29PPSQzJhHeWBlNK13e62rKGVi8APwpqtl5thvjjugP4PoY-gR0vvledYYwzL2z9KX8xHhrFdDGbKwwVVM7Mw6cstlaHCr343Uy8lAT3Xj_bjY3tVdYty3zE7cMoQ1CJg"
+        "src": "https://cdn4.telesco.pe/file/dc26107915.mp4?token=UB04GsGSUHRF19SU190UWCORH2Bt57kthely-mqTEEfEEWU_7OVuOwVZIUq0Zw2reNQSG8QOP-RHUBBXVd66a2LtbybyVw0pJs-R-VlIwc4zzmQQunzKXZh-F_L74OoFPczRyUO6Li8H-YirD-yWeybXQGo-CJ6RYSIA-BdX5DUQyDXlcIUqtVim-Y75aiBFmvjOOysWLs7muib6EXjYaJb-UYEGO42KXbHkhG1Y0BnCHm56wIF0LAIKRbE1w0y636PzwuTdvnkJWwO2BDHXumg7eEQuX7uoZeRLopdM45gVacml1IBVBhMLUt-e2MsuiZdvmUqF_q-VstoqEcwokw"
       }
     ],
     "views": "113",
@@ -7804,7 +7804,7 @@
       {
         "thumb": "/channel/24a073caa2176bc0.webp",
         "duration": "0:17",
-        "src": "https://cdn4.telesco.pe/file/8b0e479f14.mp4?token=rWxtp3y-wGgPJ0QBalsquqQUSjYP1v0gSwy5xaLMlEDOMgjrrkkwguA6v2g_bPlLBGGpqwOLtLxylCzI7YfyZC2X6Ik6RsnZlD-1lCZUTbB_n5jzTvYek7mXNRrGBrkcO50Wg2UaLFFh7W3PKBUt-bsERdWoyG0np-XJw-TABTN9eTJkUPTyp6GwWEaZAjlj6owHEUlNyZ3iywX4jzP_026ZEfckKuP_eFfqeYwP8VFYelZeYpXEKlQL51gCKN528W96eQy8MLzyLH8APRWOk76_UCvihodoGX60C__mwKupxhuo9RyaHF09jfqrj3ccvyWA8IR7tdYR8he4aQxnZw"
+        "src": "https://cdn4.telesco.pe/file/8b0e479f14.mp4?token=PNPYhwrNy4G1Zv8pl3n5S715B2JA2Vf_Ml-2hI-LfjtBj_tRWbdg8o57B_P4rr_dNAQEaVr6rwL0eh_EfDMvCKwNLRsj5c98YxozbY5sdkItZJh2K79BZ1e-ie1qnFRwV-xNOv5_MfCOdrpcOYSeH-Nb2hY0ilFUTPPRkzY63NfDq2uteu-2SHlfwtZwUrmekbQ5SDse58AUFz1ycRKMsr7CFnSVHOVR_rypxRE01_UtAQAGKe5JSpYMUj23mFIJTupMR03_7wBsHRverlRvj3Uns3-noU_EBRkjJbfiTNJy7c-P6DPW__X1D72964fqLtVPPWOkO2ZOo3dGMDTc8Q"
       }
     ],
     "views": "107",
@@ -8000,12 +8000,12 @@
       {
         "thumb": "/channel/0ecd8c060232b8d8.webp",
         "duration": "0:10",
-        "src": "https://cdn4.telesco.pe/file/e7bcfd174a.mp4?token=uXmeTWnSPrLq7Ci0u8ztfmOTSMeYA7tncsqrQrMBmjtohEwwHiFWwnzb362gkU_dme9jbab1Z4dZh8Qm8AGgUpDNcdPt1JjdjKoyYdpIIRB5hWsW4sY2Lt1fZgYkFr6pmvEtpmzaCpGjlLvWOy4tWGDjRMNwBvFBk7xHESkyHRWId9mujRhJHROB9iBX3Mgi-SyVsjIk1Vy8o8e-PHqKgzkjEUbGRZ2r29OQJhYOWAtFIQPmCDCBog0N4jqkxa5FkCF3XD9H4xutgihKboP7NUIUzXLUL6bSU_54IvfoHb0z7dG5W3POl1cblHpLAPqzKOSMvQeaqPQ2KCJ8vL9qGQ"
+        "src": "https://cdn4.telesco.pe/file/e7bcfd174a.mp4?token=SO77P4eJPrv_owRrf9KfuItWaZrsDCQDLFKv2DHZbS-JuvaNUg3e-ShZMrfOtRRNtc3sBQG5szSWrb7Q1gV898_AqBPa_LRgGL4E21q0s8QsBHsrszhEaSy0lsKoGf-Gdp-9ySIKVTobcbKohZ3bUvjpfzHqcpt7AY--r_6gh1ifKzjSgx9BrEidYjkHuSQiZzFOoRc2HSi4_V1FcotO5mFJS7yFgPDLdjl5Tgz6BYehU-JVeqj58APTkbvSxsKc2BxWSj35IXMLjiTSYFWCQqJJO-3QQiXwQ7snRcpixs6cfWwtSbLFc9tDKB9M_7v89WabHsmbP7YPi_ZZzjnKGg"
       },
       {
         "thumb": "/channel/5607719d68062ef3.webp",
         "duration": "0:10",
-        "src": "https://cdn4.telesco.pe/file/90614174c2.mp4?token=m-YtOd-LuzzfIBStWjAeCwV9R1UbXsMFh1nqudmRt1ErSdp3wXLPRu3U70p6PAUHym16FsV9jm1PBzdjUj-DaZThbvtujC4vBHqsAPMYRceTJIkBV_tNkyMkLYDFNrdbzAp1pLQJN427UPKz2MkYD8o9qMdqB-txwVx1lsyeNsR6PUugzFVIuraSpYFobzQJKZ0P1-YbspMufqGV3_K2_OQlKHvh2X0RxJ0Pa-NV9BDrm5FtqNE0oCMdRub67rwXiAR74RMiYwMFhUS0yvbs1QoeX_jRokPw4jmY-fW7tqB6WPSlhZ1Sur4fNa-V8lBWp_XF1Hb_-oelxVOi_Z3ijg"
+        "src": "https://cdn4.telesco.pe/file/90614174c2.mp4?token=HnX3hWaFKTupR4dVgja1WIOwtD_GnQSpyFmqxouTG-sKb9oMY0OMG7NIIr9lH94K-QODMmv6yhmV6aCkx_KWR9c3KkBwz7zkI5EQFuk9hotKm6Zz_RKrxvii4YD9PIDEOpqi1GiIe8d8U3BJjd4utHPuZO2H4eK2DvFJLwAhra9t9oIgBFw6KtCcqx8iXKYX0P1uUcnBQsTjw12YULO8znsGKgjNfYLTUg61xruaqizxKzVuWRiq4Lr8_sHBM07nUefan11RtfsQII0HfUVxeOpJjWYBQ5F66JyMEzBoEra0NXA-bbsKVFEmz748r_MfvWbn3AYQtLRcII3t0j9moQ"
       }
     ],
     "views": "145",
@@ -8630,7 +8630,7 @@
       {
         "thumb": "/channel/2487ac314434e94e.webp",
         "duration": "0:21",
-        "src": "https://cdn4.telesco.pe/file/05b051c7bd.mp4?token=IW42KYmlSl4QtdEW5JKJ17Eu36zQ9GI4T_6fxNLJqiRAQvXmdW7pmGP1VXOhtgYIcbDZEI-mYSsutRjH0XLX3R6eS4-gHFoWFgr9P5LpLVMK9bXHLj4bxpTA2zGMeuweLA9bdJLjYn7_BBBqLT8TIWuvHVec1YUwSIQXniq8_bGlPLvoyGQN9zXu3MBpLy1i-tW4dC0kJpCo8eiQnrixkISe4FC6EoeepV4xUMjQ2xh1OW15aNBL7c9QAfO_e1ElMulqGI4OYwNydlTpA8SmrMj4kpD_oIaodtwg3bgYjMHTSmbY5G0_6eVyPG5W-JNkeBoqPvLovq_LIDpfACwL9Q"
+        "src": "https://cdn4.telesco.pe/file/05b051c7bd.mp4?token=gMERY-5nOJJ1dg6XZCCwfbO-v05j2IDpP0q_UmIFfXbKL_2hdDWvIElKUTGVrDorPqBLwFvnjs7CXQwaclpP47QSJdM_1CvppBug5VJ6lHzgtuJ7dizqoDOtdOOkrMJoJE_ldkj_Gg_IUdfCGy1th203B20gcRWWF5Ktg3PjVy7DJLjd0MIEWnHlRtIOX3z1mRDBCxqKsF57hdj-AnHrleiCdNpgsJVEWrvs6os7NkHJImJJhXw7MXjOdli3vOrzbgJDlGsXFtf-FNAlJv9VNGNAuSobfIol1hMC4d-tAJSwht6y82GmQZTvtlB0NkBaqWe20dTNsy-XhOlDkzkJXw"
       }
     ],
     "views": "91",
@@ -8762,12 +8762,12 @@
       {
         "thumb": "/channel/fe0d10b01c08f7d7.webp",
         "duration": "0:07",
-        "src": "https://cdn4.telesco.pe/file/c977a7f005.mp4?token=krFPzKrwG3Zn5OLidrnGTvI-lexM6E1m__qbJPNtrBFCVjEN6Emb8Kb20XG1sZX4RhXjQQBATsqUQnCTNgartQVGUlBgog-H2wm7hC3QfMfR0e-Npl34hDccDikm-J4JeMphFjg3W-V7coXNKZPF9q1CS6hk1j8-IvnIc_mmmh2Ym6Vhkau1nIBJnCDazQ94O9NauC-9qp0f21ZtpQVkTVo3NCk2fH8b1xjGeNjdQ7zD-C3fWgM-OOgOEkt2eheB3vy6JU9_X9DO2qQGsuE9ARa5X7IhH9kVq_MPNfxicHmySSsSjzeSWCLnUx6pWqwpSuzys_WP88AxAFx6Hzoo2w"
+        "src": "https://cdn4.telesco.pe/file/c977a7f005.mp4?token=e7RcIe6q0csftp7tha4j59xyvSLWRRrZYMLFrpth6wox9WU7xzD4k_ZncP-Xwz0tOivh2atA9Id1paJTXWLUCkZQ0d0BOXTP3hpH-vXEQQPQuU34O3qdbh9ekcMnR8DhXPpDhMbmVZQ4aMZqeX_m8i9To7gzQbEHaej37UvmX6GU0GTABKQL_BC0WccE7zmsPX4NV8nTMwMQIU3vrt4hVd89P46M8le-ThTVzJ5s_13ylUnwGfo9vukG0tC5QPvGTiZ1OT134n4tF94elFzX7AgDZCOyEhiwtNKbpnPeHN0psZzJRPeYKgMn65VQNgInZpea10Bt8Gq3dvZK1zXM8g"
       },
       {
         "thumb": "/channel/9c456d0c3363b092.webp",
         "duration": "0:13",
-        "src": "https://cdn4.telesco.pe/file/4a37893bed.mp4?token=QBW4S5qvL05AshkiI9NuR_bQs_TXbti51gBSa5eXPf4MH9kdXyogs9DRElBLMBOvxFwN9n9lMUZs_MF9JsBAppkFrcxo1alyp3uEM7DAe2VCEATsu8sbrACYcY5X8bcct-JYL7DgADVXXjKciM59UJxwqlhegsJPG6k6u9UGjS4o9kAGuGnwpdLTZ3gbokMyT6FmpwHO4hjlcwuPsa5RC0RrFinylXWEf8C8Bxc-KRXr7pKJhR4Z-1dV8lWowv0SZBKc3VUPq3kMZfZBPsYofmf_txbupzoAejQaDtcTA3IOoauPJ1-OTPmATq8KexX8EFGAc6-5OgL14qP_kQatnA"
+        "src": "https://cdn4.telesco.pe/file/4a37893bed.mp4?token=WMvSMWQ6gKxTf9LOxIBLgPBbaVpe2RkvwY0A0rI8wXg_PhPxmaqiC0F98N2kQvyOX8GZCFmOMTG5BXld1v5IQ6qM_Uw9t4fhZKGc1QG0mYdPWrq-tT-rybGT3CvTruCuTc3kKnXsG2nES0GCu2oeQOXfFAJQ3qSn33tl4_fTgHoqPOHTjpR7bKsU9oyzSy8deWMYvmFGYRQrl15ThXgsKo8Fe1g8IOIwsUa6b-6zfKlnds1dBHXROshaWH1WZvfPy5RxbwaFOi-wPzMpGq_wTxNNoHDaEosxYDfNIFbS4BFWOYwqqKPIz0NoHW6udPdwMxapjOIzPq5O3HFkyEdHoQ"
       }
     ],
     "views": "115",
