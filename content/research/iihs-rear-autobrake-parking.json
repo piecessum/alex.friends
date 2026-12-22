@@ -127,5 +127,10 @@
     1024,
     684
   ],
-  "coverStyle": "collage-5"
+  "coverStyle": "collage-5",
+  "telegram": {
+    "messageId": 74,
+    "postedAt": "2026-12-22T05:00:18.249Z",
+    "cover": "/research/iihs-rear-autobrake-parking-5bc40427.webp"
+  }
 }
