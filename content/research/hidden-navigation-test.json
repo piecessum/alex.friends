@@ -98,5 +98,10 @@
     1024,
     684
   ],
-  "coverStyle": "collage-5"
+  "coverStyle": "collage-5",
+  "telegram": {
+    "messageId": 75,
+    "postedAt": "2026-12-23T05:00:18.451Z",
+    "cover": "/research/hidden-navigation-test-d5fbf8ca.webp"
+  }
 }
