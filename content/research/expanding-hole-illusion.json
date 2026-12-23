@@ -20,7 +20,12 @@
       "type": "image",
       "url": "https://www.frontiersin.org/files/Articles/877249/xml-images/fnhum-16-877249-g001.webp",
       "caption": "Та самая иллюзия. По наблюдениям авторов, эффект сильнее, когда картинка занимает весь экран.",
-      "source": "Laeng, Nabil и Kitaoka, Frontiers in Human Neuroscience, 2022, рис. 1, CC BY"
+      "source": "Laeng, Nabil и Kitaoka, Frontiers in Human Neuroscience, 2022, рис. 1, CC BY",
+      "src": "/research/figures/expanding-hole-illusion-1-e75617fc.webp",
+      "size": [
+        1600,
+        1002
+      ]
     },
     {
       "type": "heading",
@@ -39,7 +44,12 @@
       "type": "image",
       "url": "https://www.frontiersin.org/files/Articles/877249/xml-images/fnhum-16-877249-g003.webp",
       "caption": "Слева семь вариантов чёрного пятна. Справа те же пиксели после перемешивания. У каждой пары одинаковая средняя яркость.",
-      "source": "Laeng, Nabil и Kitaoka, Frontiers in Human Neuroscience, 2022, рис. 3, CC BY"
+      "source": "Laeng, Nabil и Kitaoka, Frontiers in Human Neuroscience, 2022, рис. 3, CC BY",
+      "src": "/research/figures/expanding-hole-illusion-2-51007394.webp",
+      "size": [
+        950,
+        2067
+      ]
     },
     {
       "type": "text",
@@ -57,7 +67,12 @@
       "type": "image",
       "url": "https://www.frontiersin.org/files/Articles/877249/xml-images/fnhum-16-877249-g009.webp",
       "caption": "По горизонтали — отрезки по полсекунды, по вертикали — средний диаметр зрачка в миллиметрах. Чёрные точки обозначают рисунки с чёрным овалом, красные — с цветным или белым.",
-      "source": "Laeng, Nabil и Kitaoka, Frontiers in Human Neuroscience, 2022, рис. 9, CC BY"
+      "source": "Laeng, Nabil и Kitaoka, Frontiers in Human Neuroscience, 2022, рис. 9, CC BY",
+      "src": "/research/figures/expanding-hole-illusion-3-6053a06d.webp",
+      "size": [
+        1350,
+        1263
+      ]
     },
     {
       "type": "text",
@@ -89,5 +104,18 @@
     "license": "CC BY",
     "source": "Frontiers in Human Neuroscience",
     "mode": "full"
-  }
+  },
+  "coverCredit": {
+    "source": "Frontiers in Human Neuroscience",
+    "author": "Akiyoshi Kitaoka, Bruno Laeng, Shoaib Nabil",
+    "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2022.877249/full",
+    "license": "CC BY"
+  },
+  "coverSubjectPrompt": "image:https://www.frontiersin.org/files/Articles/877249/xml-images/fnhum-16-877249-g001.webp#full",
+  "cover": "/research/expanding-hole-illusion-16316970.webp",
+  "coverSize": [
+    1024,
+    684
+  ],
+  "coverStyle": "collage-5"
 }
