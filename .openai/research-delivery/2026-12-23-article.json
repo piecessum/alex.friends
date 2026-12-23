@@ -2,6 +2,7 @@
   "kind": "article",
   "day": "2026-12-23",
   "slug": "hidden-navigation-test",
-  "state": "sending",
-  "at": "2026-12-23T05:00:14.268Z"
+  "state": "sent",
+  "at": "2026-12-23T05:00:14.268Z",
+  "messageId": 75
 }
