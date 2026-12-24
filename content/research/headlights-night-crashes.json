@@ -37,13 +37,23 @@
       "type": "image",
       "url": "https://www.iihs.org/media/b90ecd82-66c4-43b0-9652-148eeac7eec9/F_vCpQ/News/2021/101421%20headlights/hyundai-kona-good.jpg",
       "caption": "Hyundai Kona с фарами, которым IIHS поставил высшую оценку. Свет захватывает дальний участок дороги.",
-      "source": "IIHS, 2021, Hyundai Kona — Good-rated headlights"
+      "source": "IIHS, 2021, Hyundai Kona — Good-rated headlights",
+      "src": "/research/figures/headlights-night-crashes-1-7626a767.webp",
+      "size": [
+        1600,
+        764
+      ]
     },
     {
       "type": "image",
       "url": "https://www.iihs.org/media/0436c8d8-cdb0-43fb-98c3-8d19e5874786/5x9Xug/News/2021/101421%20headlights/hyundai-kona-poor.jpg",
       "caption": "Hyundai Kona с фарами, получившими низшую оценку. Для сравнения — тот же участок полигона.",
-      "source": "IIHS, 2021, Hyundai Kona — Poor-rated headlights"
+      "source": "IIHS, 2021, Hyundai Kona — Poor-rated headlights",
+      "src": "/research/figures/headlights-night-crashes-2-6822f1fd.webp",
+      "size": [
+        1600,
+        764
+      ]
     },
     {
       "type": "text",
@@ -123,5 +133,12 @@
       "md": "В [научной публикации 2022 года](https://www.iihs.org/research-areas/bibliography/ref/2239) Брамбелоу отдельно разобрал результаты заездов на полигоне. С частотой ночных ДТП сильнее всего была связана дальность света на поворотах — и ближнего, и дальнего. Для некоторых видов аварий случаев оказалось слишком мало, чтобы уверенно судить о размере разницы."
     }
   ],
-  "date": "2026-12-25T08:00:00+03:00"
+  "date": "2026-12-25T08:00:00+03:00",
+  "coverSubjectPrompt": "ai:A modern automotive LED headlight assembly with chrome reflectors and black housing, three-quarter view, fully visible",
+  "cover": "/research/headlights-night-crashes-2503948d.webp",
+  "coverSize": [
+    1024,
+    684
+  ],
+  "coverStyle": "collage-5"
 }
