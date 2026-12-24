@@ -117,5 +117,10 @@
     1024,
     684
   ],
-  "coverStyle": "collage-5"
+  "coverStyle": "collage-5",
+  "telegram": {
+    "messageId": 76,
+    "postedAt": "2026-12-24T05:00:17.259Z",
+    "cover": "/research/expanding-hole-illusion-16316970.webp"
+  }
 }
