@@ -24,5 +24,20 @@
   ],
   "slug": "2026-12-26",
   "date": "2026-12-26T08:00:00+03:00",
-  "title": "Неделя в исследованиях: 21–25 декабря"
+  "title": "Неделя в исследованиях: 21–25 декабря",
+  "cover": "/research/week-2026-12-26-02f7a1b0.webp",
+  "coverSize": [
+    1024,
+    684
+  ],
+  "coverFrom": [
+    "/research/virtual-long-arm-a76e32b5.webp",
+    "/research/iihs-rear-autobrake-parking-5bc40427.webp",
+    "/research/hidden-navigation-test-d5fbf8ca.webp",
+    "/research/expanding-hole-illusion-16316970.webp",
+    "/research/headlights-night-crashes-2503948d.webp"
+  ],
+  "coverStyle": "pile-1",
+  "poster": "/research/digest-2026-12-26-2c97a99b.webp",
+  "posterKey": "number-corner-1#11#brain"
 }
