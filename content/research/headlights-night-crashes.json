@@ -140,5 +140,10 @@
     1024,
     684
   ],
-  "coverStyle": "collage-5"
+  "coverStyle": "collage-5",
+  "telegram": {
+    "messageId": 77,
+    "postedAt": "2026-12-25T05:00:17.227Z",
+    "cover": "/research/headlights-night-crashes-2503948d.webp"
+  }
 }
