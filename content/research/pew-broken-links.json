@@ -174,5 +174,12 @@
       "md": "За время наблюдения 6% всех собранных твитов успели пропасть и появиться снова. По версии авторов, владелец мог закрыть профиль, а потом открыть. Или платформа сняла блокировку. Из вернувшихся твитов 90% оставались доступны в последний день проверки."
     }
   ],
-  "date": "2026-12-28T08:00:00+03:00"
+  "date": "2026-12-28T08:00:00+03:00",
+  "coverSubjectPrompt": "ai:a vintage blue translucent desktop computer with a CRT monitor, three-quarter view, whole computer visible",
+  "cover": "/research/pew-broken-links-9ac8c876.webp",
+  "coverSize": [
+    1024,
+    684
+  ],
+  "coverStyle": "collage-5"
 }
