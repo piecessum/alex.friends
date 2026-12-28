@@ -41,7 +41,12 @@
       "type": "image",
       "url": "https://journals.plos.org/plosone/article/figure/image?download=&id=10.1371%2Fjournal.pone.0222564.g002&size=large",
       "caption": "Слева — шары для тренировки и основного опыта, справа — флисовые перчатки. Каждая перчатка весила 36 граммов. Цвета шаров участники не видели.",
-      "source": "Freeman и соавторы, PLOS ONE, 2019, рис. 2, CC BY"
+      "source": "Freeman и соавторы, PLOS ONE, 2019, рис. 2, CC BY",
+      "src": "/research/figures/gloves-weight-illusion-1-bdf9e692.webp",
+      "size": [
+        1370,
+        845
+      ]
     },
     {
       "type": "text",
@@ -51,7 +56,12 @@
       "type": "image",
       "url": "https://journals.plos.org/plosone/article/figure/image?download=&id=10.1371%2Fjournal.pone.0222564.g001&size=large",
       "caption": "А — установка с ящиком и монитором. B — пять цветов крестиков, каждый в двух положениях. C — порядок событий в одной попытке. Задание на экране начиналось раньше, чем шар попадал в руку.",
-      "source": "Freeman и соавторы, PLOS ONE, 2019, рис. 1, CC BY"
+      "source": "Freeman и соавторы, PLOS ONE, 2019, рис. 1, CC BY",
+      "src": "/research/figures/gloves-weight-illusion-2-b18e2daf.webp",
+      "size": [
+        1600,
+        548
+      ]
     },
     {
       "type": "heading",
@@ -70,12 +80,24 @@
       "type": "image",
       "url": "https://journals.plos.org/plosone/article/figure/image?download=&id=10.1371%2Fjournal.pone.0222564.g003&size=large",
       "caption": "Результаты четырёх серий. Чем выше точка, тем тяжелее казался шар. Звёздочками авторы отметили случаи, когда оценки в перчатках заметно отличались от оценок голыми руками.",
-      "source": "Freeman и соавторы, PLOS ONE, 2019, рис. 3, CC BY"
+      "source": "Freeman и соавторы, PLOS ONE, 2019, рис. 3, CC BY",
+      "src": "/research/figures/gloves-weight-illusion-3-6d1acf22.webp",
+      "size": [
+        1600,
+        1170
+      ]
     },
     {
       "type": "text",
       "md": "По версии авторов, через флис участникам было труднее определить размер маленького шара. Если бы перчатки мешали чувствовать сам вес, психологи ожидали бы изменений и у больших шаров.\n\nАвторы ограничивают свой вывод опытами, в которых человек не видит предмет. Ещё одна оговорка касается времени. На оценку каждого шара участникам давали около 25 секунд. За это время они могли несколько раз пересмотреть первое впечатление. Изменится ли результат, если забирать шар почти сразу, в этом опыте не проверяли."
     }
   ],
-  "date": "2026-12-29T08:00:00+03:00"
+  "date": "2026-12-29T08:00:00+03:00",
+  "coverSubjectPrompt": "ai:a charcoal gray fleece winter glove with visible stitching, three-quarter view, entire glove in frame",
+  "cover": "/research/gloves-weight-illusion-12bc2df0.webp",
+  "coverSize": [
+    1024,
+    684
+  ],
+  "coverStyle": "collage-5"
 }
