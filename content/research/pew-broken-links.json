@@ -181,5 +181,10 @@
     1024,
     684
   ],
-  "coverStyle": "collage-5"
+  "coverStyle": "collage-5",
+  "telegram": {
+    "messageId": 79,
+    "postedAt": "2026-12-28T05:00:17.622Z",
+    "cover": "/research/pew-broken-links-9ac8c876.webp"
+  }
 }
