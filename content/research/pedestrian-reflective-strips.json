@@ -28,7 +28,12 @@
       "type": "image",
       "url": "https://www.iihs.org/media/5c0a5b10-5a76-4493-8e70-f10f08dec16a/zvEVhw/News/2025/010925%20pedestrian%20conspicuity/010925-conspicuity-compare.jpg",
       "caption": "Один и тот же манекен в четырёх комплектах одежды. Вверху — белый и чёрный. Внизу слева — полоски на руках и ногах, справа — светоотражающая куртка.",
-      "source": "IIHS, 2025, Comparison of test dummy clothing"
+      "source": "IIHS, 2025, Comparison of test dummy clothing",
+      "src": "/research/figures/pedestrian-reflective-strips-1-6ef63aa7.webp",
+      "size": [
+        1120,
+        630
+      ]
     },
     {
       "type": "text",
@@ -93,5 +98,12 @@
       "md": "Почему именно Honda и Mazda не тормозили перед манекеном с полосками, исследователи пока не установили. Сколько ещё моделей ведут себя так же, тоже неизвестно. Отдельно авторы предлагают проверить, как машины реагируют на настоящую спецодежду дорожных рабочих и сотрудников экстренных служб."
     }
   ],
-  "date": "2026-12-30T08:00:00+03:00"
+  "date": "2026-12-30T08:00:00+03:00",
+  "coverSubjectPrompt": "ai:A metallic blue compact crossover SUV with illuminated headlights, front three-quarter view, entire vehicle visible",
+  "cover": "/research/pedestrian-reflective-strips-6a5cdf06.webp",
+  "coverSize": [
+    1024,
+    684
+  ],
+  "coverStyle": "collage-5"
 }
