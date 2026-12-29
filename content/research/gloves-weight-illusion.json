@@ -99,5 +99,10 @@
     1024,
     684
   ],
-  "coverStyle": "collage-5"
+  "coverStyle": "collage-5",
+  "telegram": {
+    "messageId": 80,
+    "postedAt": "2026-12-29T05:00:17.375Z",
+    "cover": "/research/gloves-weight-illusion-12bc2df0.webp"
+  }
 }
