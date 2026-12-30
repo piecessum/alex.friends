@@ -105,5 +105,10 @@
     1024,
     684
   ],
-  "coverStyle": "collage-5"
+  "coverStyle": "collage-5",
+  "telegram": {
+    "messageId": 81,
+    "postedAt": "2026-12-30T05:00:17.557Z",
+    "cover": "/research/pedestrian-reflective-strips-6a5cdf06.webp"
+  }
 }
