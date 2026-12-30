@@ -24,7 +24,12 @@
       "type": "image",
       "url": "https://assets.claude.com/a2fb5f5f8027a143fd39480d4bf6c91f942e1489.jpg?fit=max&fm=webp&q=70&w=2560",
       "caption": "Весь магазин в офисе Anthropic. Напитки стоят в небольшом холодильнике, сверху — корзины с товарами. Покупатели сами оплачивают покупки на iPad.",
-      "source": "Anthropic, Project Vend, 2025, рис. 1"
+      "source": "Anthropic, Project Vend, 2025, рис. 1",
+      "src": "/research/figures/claude-office-shop-1-400a1cac.webp",
+      "size": [
+        1600,
+        1984
+      ]
     },
     {
       "type": "heading",
@@ -67,7 +72,12 @@
       "type": "image",
       "url": "https://assets.claude.com/3399fbd675168a09ba816d7e8702e5e8506bb615.png?fit=max&fm=webp&q=70&w=2560",
       "caption": "Как менялась стоимость активов магазина за время эксперимента. Самый резкий спад авторы связывают с закупкой партии металлических кубиков. Клаудиус уже пообещал продать их дешевле закупочной цены.",
-      "source": "Anthropic, Project Vend, 2025, рис. 3"
+      "source": "Anthropic, Project Vend, 2025, рис. 3",
+      "src": "/research/figures/claude-office-shop-2-ce2a4d15.webp",
+      "size": [
+        1600,
+        900
+      ]
     },
     {
       "type": "text",
@@ -107,5 +117,12 @@
       "md": "Авторы отдельно отмечают проблемы с памятью. Они предлагают дать управляющему программу, которая хранит историю договорённостей с каждым покупателем, и регулярно просить его проверять, сколько магазин заработал. В первом эксперименте Клаудиус так и не вышел в прибыль."
     }
   ],
-  "date": "2026-12-31T08:00:00+03:00"
+  "date": "2026-12-31T08:00:00+03:00",
+  "coverSubjectPrompt": "ai:a compact black mini fridge with a glass door and colorful soda cans inside, three-quarter view, fully visible",
+  "cover": "/research/claude-office-shop-7b47a0ef.webp",
+  "coverSize": [
+    1024,
+    684
+  ],
+  "coverStyle": "collage-5"
 }
