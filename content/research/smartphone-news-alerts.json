@@ -115,5 +115,12 @@
       "md": "Во всех возрастных группах подробности обычно искали чуть меньше половины получателей. Исследователи спрашивали людей об их привычках. Сколько уведомлений пришло на каждый телефон и на сколько из них человек нажал, Pew не подсчитывал."
     }
   ],
-  "date": "2027-01-01T08:00:00+03:00"
+  "date": "2027-01-01T08:00:00+03:00",
+  "coverSubjectPrompt": "ai:A graphite smartphone with colorful notification banners on its lock screen, three-quarter view, entire device visible",
+  "cover": "/research/smartphone-news-alerts-26a1a566.webp",
+  "coverSize": [
+    1024,
+    684
+  ],
+  "coverStyle": "collage-5"
 }
