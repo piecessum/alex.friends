@@ -24,5 +24,20 @@
   ],
   "slug": "2027-01-02",
   "date": "2027-01-02T08:00:00+03:00",
-  "title": "Неделя в исследованиях: 28 декабря — 1 января"
+  "title": "Неделя в исследованиях: 28 декабря — 1 января",
+  "cover": "/research/week-2027-01-02-69082530.webp",
+  "coverSize": [
+    1024,
+    684
+  ],
+  "coverFrom": [
+    "/research/pew-broken-links-9ac8c876.webp",
+    "/research/gloves-weight-illusion-12bc2df0.webp",
+    "/research/pedestrian-reflective-strips-6a5cdf06.webp",
+    "/research/claude-office-shop-7b47a0ef.webp",
+    "/research/smartphone-news-alerts-26a1a566.webp"
+  ],
+  "coverStyle": "pile-1",
+  "poster": "/research/digest-2027-01-02-dc8e656e.webp",
+  "posterKey": "number-corner-1#12#interfaces"
 }
