@@ -2,6 +2,7 @@
   "kind": "article",
   "day": "2027-01-01",
   "slug": "smartphone-news-alerts",
-  "state": "sending",
-  "at": "2027-01-01T05:00:13.997Z"
+  "state": "sent",
+  "at": "2027-01-01T05:00:13.997Z",
+  "messageId": 83
 }
