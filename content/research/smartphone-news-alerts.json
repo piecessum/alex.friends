@@ -122,5 +122,10 @@
     1024,
     684
   ],
-  "coverStyle": "collage-5"
+  "coverStyle": "collage-5",
+  "telegram": {
+    "messageId": 83,
+    "postedAt": "2027-01-01T05:00:16.929Z",
+    "cover": "/research/smartphone-news-alerts-26a1a566.webp"
+  }
 }
